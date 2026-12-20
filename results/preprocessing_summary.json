@@ -1,0 +1,10 @@
+{
+    "original_images": 13233,
+    "processed_images": 13233,
+    "failed_images": 0,
+    "image_size": [
+        160,
+        160
+    ],
+    "identities_processed": 5749
+}

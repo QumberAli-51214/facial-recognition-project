@@ -1,0 +1,13 @@
+{
+    "random_seed": 42,
+    "total_identities": 5749,
+    "eligible_identities": 1680,
+    "single_image_identities": 4069,
+    "train_identities": 1176,
+    "validation_identities": 252,
+    "test_identities": 252,
+    "train_images": 6702,
+    "validation_images": 1360,
+    "test_images": 1102,
+    "identity_overlap": false
+}
