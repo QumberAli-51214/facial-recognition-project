@@ -1,4 +1,4 @@
-# End-to-End Facial Recognition System on LFW
+End-to-End Facial Recognition System on LFW
 
 ## 1. Project Summary
 
