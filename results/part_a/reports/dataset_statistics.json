@@ -1,0 +1,15 @@
+{
+    "total_identities": 5749,
+    "total_images": 13233,
+    "failed_images": 0,
+    "average_images_per_identity": 2.301791615933206,
+    "median_images_per_identity": 1.0,
+    "minimum_images_per_identity": 1,
+    "maximum_images_per_identity": 530,
+    "single_image_identities": 4069,
+    "multiple_image_identities": 1680,
+    "image_dimensions": {
+        "(250, 250)": 13233
+    },
+    "identities_with_zero_images": 0
+}
