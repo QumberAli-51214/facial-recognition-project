@@ -1,0 +1,49 @@
+Device: cuda
+Loaded checkpoint: /content/face_project/models/best_model.pth
+Best epoch: 27
+Loading LFW images for val...
+val: 621 images, 24 identities, augmentation=False
+Loading LFW images for test...
+test: 621 images, 24 identities, augmentation=False
+
+Extracting validation embeddings...
+Extracting test embeddings...
+
+Test embedding shape: (621, 128)
+Test identities: 24
+
+========== FACE VERIFICATION ==========
+Test pairs: 192510
+Verification threshold: 0.8893
+Test accuracy: 73.03%
+Test AUC: 0.7667
+Precision: 0.1844
+Recall: 0.6473
+F1 score: 0.2870
+
+Confusion Matrix:
+[[130148  46222]
+ [  5693  10447]]
+
+Classification Report:
+                  precision    recall  f1-score   support
+
+Different Person       0.96      0.74      0.83    176370
+     Same Person       0.18      0.65      0.29     16140
+
+        accuracy                           0.73    192510
+       macro avg       0.57      0.69      0.56    192510
+    weighted avg       0.89      0.73      0.79    192510
+
+
+Calibrating identification threshold on validation data...
+Validation gallery identities: 18
+Validation unknown identities: 6
+Test gallery identities: 18
+Test unknown identities: 6
+
+========== FACE IDENTIFICATION ==========
+Identification threshold: 0.2541
+Known query accuracy: 28.02%
+Unknown rejection rate: 87.20%
+Overall identification accuracy: 52.53%

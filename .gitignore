@@ -1,10 +1,11 @@
-.venv/
+﻿.venv/
+data/
 __pycache__/
 *.py[cod]
+*.zip
+backend/gallery.json
 .ipynb_checkpoints/
-/data/
 .env
-.DS_Store
 
-# Processed dataset images
-results/preprocessed/
+backend/gallery.json
+*.zip

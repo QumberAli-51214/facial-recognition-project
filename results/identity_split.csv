@@ -1,1681 +1,4325 @@
-identity,image_count,split
-Aaron_Peirsol,4,train
-Aaron_Sorkin,2,test
-Abdel_Nasser_Assidi,2,train
-Abdoulaye_Wade,4,train
-Abdullah,4,validation
-Abdullah_Gul,19,test
-Abdullah_al-Attiyah,3,train
-Abdullatif_Sener,2,validation
-Abel_Pacheco,4,train
-Abid_Hamid_Mahmud_Al-Tikriti,3,train
-Adam_Sandler,4,train
-Adam_Scott,2,train
-Adel_Al-Jubeir,3,train
-Adolfo_Aguilar_Zinser,3,test
-Adolfo_Rodriguez_Saa,2,test
-Adrian_McPherson,2,train
-Adrian_Nastase,2,validation
-Adrien_Brody,12,train
-Ahmad_Masood,2,train
-Ahmed_Chalabi,5,validation
-Ahmet_Necdet_Sezer,2,train
-Ai_Sugiyama,5,train
-Aicha_El_Ouafi,3,train
-Aitor_Gonzalez,2,test
-Akbar_Hashemi_Rafsanjani,3,train
-Akhmed_Zakayev,3,train
-Al_Davis,2,train
-Al_Gore,8,train
-Al_Pacino,3,train
-Al_Sharpton,7,train
-Alan_Ball,2,validation
-Alan_Greenspan,5,train
-Alan_Mulally,2,train
-Alastair_Campbell,5,train
-Albert_Costa,6,train
-Alberto_Fujimori,2,train
-Alberto_Ruiz_Gallardon,2,train
-Albrecht_Mentz,2,train
-Aldo_Paredes,2,train
-Alec_Baldwin,4,test
-Alejandro_Atchugarry,2,train
-Alejandro_Avila,3,train
-Alejandro_Toledo,39,train
-Aleksander_Kwasniewski,4,test
-Alex_Barros,2,train
-Alex_Penelas,2,train
-Alex_Sink,3,train
-Alexander_Downer,4,train
-Alexander_Losyukov,4,validation
-Alexander_Rumyantsev,2,train
-Alexandra_Stevenson,3,validation
-Alexandra_Vodjanikova,2,test
-Ali_Abbas,2,train
-Ali_Khamenei,3,train
-Ali_Naimi,8,test
-Alice_Fisher,2,train
-Alicia_Silverstone,2,validation
-Alimzhan_Tokhtakhounov,2,train
-Alison_Lohman,2,train
-Allen_Iverson,2,train
-Allison_Janney,2,train
-Allyson_Felix,5,test
-Alvaro_Noboa,3,train
-Alvaro_Silva_Calderon,4,train
-Alvaro_Uribe,35,test
-Amanda_Beard,2,test
-Amanda_Bynes,4,train
-Amanda_Coetzer,2,train
-Amber_Tamblyn,2,train
-Amelia_Vega,7,train
-Amelie_Mauresmo,21,train
-Amer_al-Saadi,4,train
-Amram_Mitzna,2,train
-Ana_Guevara,7,validation
-Ana_Palacio,8,train
-Anastasia_Myskina,3,train
-Anders_Ebbeson,3,train
-Anders_Fogh_Rasmussen,4,train
-Andre_Agassi,36,validation
-Andrei_Mikhnevich,2,validation
-Andrew_Bunner,2,train
-Andrew_Cuomo,2,validation
-Andrew_Niccol,2,train
-Andrew_Weissmann,3,train
-Andy_Hebb,2,train
-Andy_Roddick,15,validation
-Angela_Bassett,6,train
-Angela_Lansbury,2,train
-Angela_Merkel,5,test
-Angelina_Jolie,20,train
-Angelo_Reyes,4,validation
-Anibal_Ibarra,3,train
-Ann_Veneman,11,train
-Anna_Kournikova,12,test
-Anna_Nicole_Smith,2,train
-Anne_Krueger,3,train
-Anne_McLellan,3,test
-Anneli_Jaatteenmaki,2,train
-Annette_Bening,2,train
-Annette_Lu,3,train
-Anthony_Fauci,2,train
-Anthony_Hopkins,2,train
-Anthony_LaPaglia,2,validation
-Antonio_Banderas,5,validation
-Antonio_Palocci,8,validation
-Antonio_Trillanes,3,train
-Antony_Leung,4,train
-Anwar_Ibrahim,2,train
-Arantxa_Sanchez-Vicario,2,train
-Ari_Fleischer,13,train
-Arianna_Huffington,4,validation
-Ariel_Sharon,77,train
-Arlen_Specter,3,train
-Arminio_Fraga,6,train
-Arnaud_Clement,2,test
-Arnold_Palmer,3,train
-Arnold_Schwarzenegger,42,validation
-Arnoldo_Aleman,5,validation
-Aron_Ralston,2,test
-Arsinee_Khanjian,2,validation
-Art_Hoffmann,2,test
-Art_Howe,4,train
-Arturo_Gatti,3,train
-Arye_Mekel,2,train
-Asa_Hutchinson,2,validation
-Ashanti,5,train
-Ashton_Kutcher,3,train
-Atal_Bihari_Vajpayee,24,train
-Augustin_Calleri,4,train
-Augusto_Pinochet,2,train
-Augusto_Roa_Bastos,2,test
-Aung_San_Suu_Kyi,2,test
-Azra_Akin,4,train
-Barbara_Brezigar,2,train
-Barbara_Walters,4,train
-Barbra_Streisand,3,test
-Barrett_Jackman,2,train
-Barry_Alvarez,2,train
-Barry_Zito,2,test
-Bashar_Assad,4,validation
-Begum_Khaleda_Zia,2,validation
-Ben_Affleck,7,test
-Ben_Curtis,3,test
-Ben_Glisan,2,train
-Ben_Howland,4,train
-Benazir_Bhutto,5,test
-Benjamin_Netanyahu,5,test
-Bernard_Landry,4,train
-Bernard_Law,5,validation
-Bernard_Lord,2,train
-Bernardo_Segura,2,validation
-Bertie_Ahern,5,train
-Bertrand_Bonello,2,train
-Beth_Jones,2,train
-Betsy_Smith,2,validation
-Bijan_Darvish,3,train
-Bijan_Namdar_Zangeneh,2,train
-Biljana_Plavsic,3,train
-Bill_Belichick,2,train
-Bill_Callahan,3,train
-Bill_Clinton,29,train
-Bill_Frist,9,test
-Bill_Gates,17,train
-Bill_Graham,9,test
-Bill_McBride,10,validation
-Bill_Nelson,2,train
-Bill_Parcells,2,train
-Bill_Paxton,4,validation
-Bill_Simon,15,train
-Bill_Sizemore,2,train
-Billy_Crystal,6,train
-Billy_Graham,2,train
-Billy_Sollie,2,train
-Binyamin_Ben-Eliezer,7,train
-Blythe_Danner,2,train
-Blythe_Hartley,2,test
-Bo_Pelini,2,train
-Bo_Ryan,2,train
-Bob_Beauprez,2,test
-Bob_Colvin,2,train
-Bob_Dole,3,train
-Bob_Geldof,2,train
-Bob_Graham,6,train
-Bob_Hope,8,train
-Bob_Huggins,4,train
-Bob_Stoops,7,train
-Bobby_Goldwater,2,test
-Bobby_Robson,2,train
-Bode_Miller,2,train
-Bono,3,test
-Boris_Becker,6,train
-Boris_Berezovsky,2,test
-Boris_Yeltsin,2,train
-Brad_Garrett,4,validation
-Brad_Johnson,5,train
-Branko_Crvenkovski,3,train
-Brendan_Hansen,2,train
-Brian_Cowen,2,train
-Brian_Griese,2,test
-Brian_Heidik,2,train
-Brian_Mulroney,2,validation
-Brian_Wells,2,validation
-Bridget_Fonda,3,train
-Bridgette_Wilson-Sampras,3,train
-Brigitte_Boisselier,2,validation
-Britney_Spears,14,train
-Brooke_Shields,2,test
-Bruce_Springsteen,4,train
-Bruce_Van_De_Velde,2,train
-Bruce_Weber,2,test
-Bud_Selig,4,validation
-Bulent_Ecevit,6,train
-Butch_Davis,2,validation
-Byron_Scott,2,train
-Calista_Flockhart,6,train
-Cameron_Diaz,6,train
-Camilla_Parker_Bowles,2,train
-Candice_Bergen,3,test
-Candie_Kung,4,train
-Carl_Reiner,2,validation
-Carla_Del_Ponte,5,train
-Carla_Myers,2,validation
-Carlo_Ancelotti,3,validation
-Carlos_Bianchi,2,validation
-Carlos_Ghosn,2,test
-Carlos_Manuel_Pruneda,3,train
-Carlos_Menem,21,train
-Carlos_Mesa,2,train
-Carlos_Moya,19,test
-Carlos_Ortega,3,test
-Carlos_Quintanilla_Schmidt,2,train
-Carlos_Ruiz,3,train
-Carlos_Vives,4,train
-Carly_Fiorina,3,train
-Carmen_Electra,6,test
-Carol_Burnett,2,train
-Carol_Moseley_Braun,2,validation
-Carolina_Kluft,3,train
-Carolina_Moraes,2,train
-Caroline_Kennedy,3,train
-Carolyn_Dawn_Johnson,3,train
-Carrie-Anne_Moss,5,train
-Carson_Daly,2,train
-Carson_Palmer,4,train
-Cate_Blanchett,4,train
-Catherine_Deneuve,5,validation
-Catherine_Zeta-Jones,11,train
-Cathy_Freeman,2,test
-Cecilia_Bolocco,3,train
-Celine_Dion,8,train
-Celso_Amorim,2,train
-Cesar_Gaviria,8,train
-Cesar_Maia,2,train
-Chakib_Khelil,2,train
-Chan_Gailey,3,train
-Chanda_Rubin,5,test
-Chang_Dae-whan,2,train
-Charles_Bronson,3,test
-Charles_Grassley,2,train
-Charles_Kartman,2,train
-Charles_Mathews,2,train
-Charles_Moose,13,validation
-Charles_Schumer,2,test
-Charles_Taylor,9,train
-Charlie_Zaa,2,train
-Charlotte_Rampling,2,train
-Charlton_Heston,6,train
-Chen_Liang_Yu,2,validation
-Chen_Shui-bian,5,validation
-Cherie_Blair,4,train
-Chick_Hearn,3,validation
-Chita_Rivera,2,validation
-Choi_Sung-hong,5,train
-Chok_Tong_Goh,2,train
-Chris_Bell,2,train
-Chris_Byrd,2,validation
-Chris_Cooper,2,train
-Chris_Rock,2,train
-Chris_Tucker,2,train
-Christian_Fittipaldi,2,train
-Christian_Longo,3,train
-Christian_Wulff,2,train
-Christina_Aguilera,4,train
-Christine_Baumgartner,5,test
-Christine_Ebersole,2,train
-Christine_Gregoire,4,test
-Christine_Todd_Whitman,6,train
-Christopher_Patten,2,validation
-Christopher_Reeve,4,train
-Christopher_Walken,4,train
-Chuck_Amato,2,train
-Chuck_Yeager,2,train
-Chung_Mong-hun,2,test
-Chung_Mong-joon,2,train
-Cindy_Crawford,3,train
-Cindy_Margolis,2,train
-Ciro_Gomes,5,train
-Claire_Danes,3,train
-Claire_Hentzen,2,train
-Claire_Leger,2,train
-Clara_Harris,5,train
-Clare_Short,4,train
-Claudia_Pechstein,5,train
-Claudia_Schiffer,3,validation
-Clay_Aiken,6,train
-Clint_Eastwood,6,validation
-Colin_Farrell,9,train
-Colin_Jackson,2,train
-Colin_Montgomerie,5,train
-Colin_Powell,236,train
-Conan_OBrien,4,train
-Conchita_Martinez,3,train
-Condoleezza_Rice,11,train
-Constance_Marie,3,test
-Coretta_Scott_King,3,train
-Corinne_Coman,2,train
-Costas_Simitis,6,validation
-Courtney_Love,2,validation
-Cristina_Fernandez,2,test
-Cristina_Saralegui,2,train
-Cruz_Bustamante,5,train
-Cyndi_Thompson,2,train
-Dai_Bachtiar,2,validation
-Daisy_Fuentes,4,test
-Dalai_Lama,2,train
-Dale_Earnhardt_Jr,4,train
-Damon_van_Dam,2,test
-Dan_Morales,3,test
-Dan_Wheldon,2,train
-Daniel_Day-Lewis,3,train
-Daniel_Radcliffe,4,test
-Daniela_Hantuchova,2,train
-Darrell_Issa,2,validation
-Darrell_Porter,2,test
-Darren_Clarke,2,test
-Daryl_Hannah,2,train
-Dave_Campo,3,train
-David_Anderson,5,validation
-David_Beckham,31,test
-David_Bell,2,train
-David_Caraway,2,validation
-David_Caruso,3,train
-David_Coulthard,2,train
-David_Dodge,2,train
-David_Heyman,2,train
-David_Heymann,5,train
-David_Hyde_Pierce,4,train
-David_Kelley,2,train
-David_Leahy,2,train
-David_Myers,2,train
-David_Nalbandian,14,test
-David_Spade,2,train
-David_Stern,4,train
-David_Trimble,5,train
-David_Wells,7,train
-David_Wolf,2,train
-Dean_Barkley,4,train
-Debbie_Reynolds,4,train
-Debra_Brown,2,train
-Debra_Messing,3,train
-Demetrius_Ferraciu,2,train
-Demi_Moore,4,train
-Denise_Johnson,2,validation
-Dennis_Erickson,2,train
-Dennis_Hastert,6,train
-Dennis_Kozlowski,2,test
-Dennis_Kucinich,7,train
-Dennis_Powell,2,validation
-Denzel_Washington,5,train
-Derek_Jeter,4,train
-Derek_Lowe,2,train
-Desiree_Lemosi,2,train
-Dexter_Jackson,2,train
-Diana_Krall,6,train
-Diana_Munz,3,train
-Diana_Taurasi,2,validation
-Diane_Green,2,train
-Dianne_Feinstein,3,train
-Dick_Cheney,14,train
-Dick_Clark,3,train
-Dick_Latessa,2,validation
-Dick_Vermeil,2,train
-Dino_de_Laurentis,2,train
-Dolly_Parton,2,train
-Dolma_Tsering,2,train
-Dominik_Garcia-Lorido,2,train
-Dominique_de_Villepin,15,train
-Don_Nickles,2,train
-Don_Siegelman,4,validation
-Donald_Evans,2,validation
-Donald_Fehr,4,train
-Donald_Pettit,3,train
-Donald_Rumsfeld,121,validation
-Donatella_Versace,3,test
-Donna_Shalala,2,train
-Doris_Roberts,3,validation
-Doris_Schroeder,4,train
-Dorthy_Moxley,2,train
-Doug_Collins,2,train
-Doug_Duncan,2,train
-Doug_Melvin,3,train
-Drew_Barrymore,2,train
-Duane_Lee_Chapman,2,train
-Dwayne_Johnson,2,train
-Ed_Rosenthal,3,train
-Ed_Smart,3,train
-Eddie_Sutton,2,train
-Eddy_Merckx,2,test
-Edie_Falco,2,validation
-Edmund_Hillary,3,train
-Edmund_Stoiber,13,train
-Eduard_Shevardnadze,5,test
-Eduardo_Duhalde,14,train
-Edward_James_Olmos,2,train
-Edward_Kennedy,3,train
-Edward_Lu,6,train
-Edward_Norton,2,validation
-Edward_Said,2,train
-Edwin_Edwards,3,validation
-Edwina_Currie,4,train
-Eileen_Coparropa,3,train
-Elena_Bovina,3,train
-Eliane_Karp,4,train
-Elijah_Wood,3,train
-Elin_Nordegren,2,train
-Elinor_Caplan,2,train
-Elisabeth_Schumacher,2,train
-Elizabeth_Dole,4,train
-Elizabeth_Hurley,5,train
-Elizabeth_Shue,2,test
-Elizabeth_Smart,5,validation
-Elizabeth_Taylor,2,validation
-Ellen_DeGeneres,2,test
-Ellen_Engleman,2,test
-Elsa_Zylberstein,6,train
-Elton_John,7,test
-Elvis_Presley,2,validation
-Emanuel_Ginobili,5,validation
-Emile_Lahoud,2,validation
-Emily_Robison,2,train
-Emma_Thompson,3,test
-Emma_Watson,5,train
-Emmanuelle_Beart,3,train
-Emmit_Smith,2,train
-Enrique_Bolanos,5,train
-Eric_Clapton,2,validation
-Eric_Hinske,2,train
-Eric_Robert_Rudolph,3,test
-Eric_Rosser,2,train
-Erik_Morales,3,test
-Erika_Christensen,2,train
-Erika_Harold,5,test
-Erin_Runnion,4,train
-Ernesto_Zedillo,2,train
-Ernie_Els,4,train
-Ernie_Eves,2,validation
-Ernie_Fletcher,2,validation
-Ethan_Hawke,4,test
-Eunice_Barber,2,train
-Eva_Dimas,2,train
-Evan_Rachel_Wood,3,test
-Evander_Holyfield,2,train
-Eve_Pelletier,2,train
-Fabiola_Zuluaga,2,train
-Fabrice_Santoro,3,train
-Farouk_al-Sharaa,3,train
-Faye_Dunaway,3,test
-Fayssal_Mekdad,4,train
-Federico_Trillo,3,test
-Felipe_Perez_Roque,4,test
-Felix_Mantilla,2,train
-Ferenc_Madl,2,test
-Fernando_Gonzalez,9,train
-Fernando_Henrique_Cardoso,8,train
-Fernando_Vargas,4,train
-Fidel_Castro,18,train
-Filippo_Inzaghi,3,test
-Flavia_Delaroli,2,train
-Flor_Montulo,2,train
-Fran_Drescher,2,train
-Frances_Fisher,2,train
-Francis_Ford_Coppola,2,validation
-Francis_George,2,train
-Francis_Mer,2,train
-Francisco_Flores,4,validation
-Franco_Dragone,2,train
-Frank_Cassell,3,train
-Frank_Dunham_Jr,2,validation
-Frank_Griswold,2,validation
-Frank_Lautenberg,2,train
-Frank_Solich,5,test
-Frank_Stallone,2,train
-Franko_Simatovic,2,train
-Franz_Beckenbauer,2,test
-Franz_Fischler,4,train
-Franz_Muentefering,4,train
-Fred_Eckhard,3,train
-Fred_Funk,2,validation
-Fred_Thompson,3,train
-Freddy_Garcia,2,train
-Fujio_Cho,6,validation
-GL_Peiris,4,test
-Gabriel_Batistuta,2,test
-Gabriel_Valdes,2,train
-Gao_Qiang,2,train
-Garry_Kasparov,2,validation
-Garry_Trudeau,2,test
-Gary_Bergeron,2,train
-Gary_Carter,3,test
-Gary_Doer,3,validation
-Gary_Forsee,2,validation
-Gary_Locke,2,train
-Gary_Williams,2,validation
-Gary_Winnick,2,train
-Gene_Robinson,5,train
-Geno_Auriemma,2,test
-Geoff_Hoon,7,train
-George_Brumley,2,train
-George_Clooney,9,train
-George_Foreman,2,train
-George_Galloway,4,train
-George_HW_Bush,13,train
-George_Karl,2,validation
-George_Lopez,5,train
-George_P_Bush,2,train
-George_Papandreou,4,train
-George_Pataki,5,train
-George_Robertson,22,train
-George_Roy_Hill,2,train
-George_Ryan,4,train
-George_Tenet,2,train
-George_Voinovich,3,train
-George_W_Bush,530,train
-Georgi_Parvanov,2,train
-Geraldine_Chaplin,4,train
-Gerard_Depardieu,2,validation
-Gerardo_Gambala,2,train
-Gerhard_Schroeder,109,validation
-Gerry_Adams,8,train
-Gerry_Parsky,2,test
-Gian_Marco,3,test
-Gianna_Angelopoulos-Daskalaki,3,validation
-Gil_de_Ferran,5,test
-Gilberto_Rodriguez_Orejuela,4,test
-Gillian_Anderson,2,validation
-Gisele_Bundchen,2,train
-Giuseppe_Gibilisco,4,train
-Glafcos_Clerides,4,train
-Gloria_Allred,2,test
-Gloria_Macapagal_Arroyo,44,train
-Gloria_Trevi,4,train
-Goh_Kun,2,train
-Goldie_Hawn,7,test
-Gonzalo_Sanchez_de_Lozada,12,train
-Goran_Persson,2,train
-Gordon_Brown,13,train
-Gordon_Campbell,2,train
-Grady_Irvin_Jr,2,validation
-Grant_Hackett,5,train
-Gray_Davis,26,train
-Greg_Gilbert,2,train
-Greg_Ostertag,2,train
-Greg_Owen,2,train
-Greg_Rusedski,4,test
-Gregg_Popovich,5,train
-Gregory_Geoffroy,2,train
-Gregory_Hines,2,validation
-Gro_Harlem_Brundtland,2,train
-Guido_Westerwelle,2,train
-Guillaume_Soro,2,test
-Guillermo_Canas,4,validation
-Guillermo_Coria,30,validation
-Guillermo_Ortiz,2,train
-Gunter_Pleuger,7,train
-Gus_Van_Sant,3,train
-Gustavo_Kuerten,3,train
-Guy_Hemmings,2,train
-Guy_Ritchie,2,validation
-Gwendal_Peizerat,3,train
-Gwyneth_Paltrow,6,train
-Habib_Rizieq,5,train
-Hal_Gehman,5,train
-Hal_Sutton,2,train
-Halle_Berry,16,validation
-Hamid_Karzai,22,validation
-Hamzah_Haz,2,train
-Hanan_Ashrawi,2,train
-Hannah_Stockbauer,2,train
-Hans_Blix,39,train
-Hans_Eichel,3,train
-Harbhajan_Singh,2,train
-Harrison_Ford,12,train
-Harry_Belafonte,2,test
-Harry_Kalas,2,train
-Harry_Schmidt,4,train
-Harvey_Weinstein,2,train
-Hashim_Thaci,2,train
-Hassan_Nasrallah,2,train
-Hassan_Wirajuda,2,train
-Hayley_Tullett,2,train
-Heath_Ledger,4,test
-Heather_Mills,4,test
-Hector_Babenco,3,train
-Hee-Won_Han,3,train
-Heidi_Fleiss,4,train
-Heidi_Klum,5,train
-Heinz_Feldmann,3,train
-Heizo_Takenaka,9,validation
-Helen_Clark,4,train
-Henrique_Meirelles,2,train
-Herb_Sendek,4,train
-Hermann_Maier,2,test
-Herta_Daeubler-Gmelin,2,train
-Hichiro_Naemura,2,validation
-Hideki_Matsui,2,validation
-Hilary_Duff,3,train
-Hillary_Clinton,14,train
-Hilmi_Ozkok,2,train
-Hipolito_Mejia,4,train
-Hisao_Oguchi,2,validation
-Hitomi_Soga,5,train
-Holly_Hunter,7,train
-Hootie_Johnson,2,train
-Horst_Koehler,3,train
-Hosni_Mubarak,9,train
-Howard_Dean,12,validation
-Howard_Schultz,2,train
-Howard_Smith,2,train
-Hu_Jintao,15,train
-Hugh_Grant,9,test
-Hugo_Chavez,71,train
-Hun_Sen,4,validation
-Iain_Duncan_Smith,4,train
-Ian_McKellen,3,train
-Ian_Thorpe,10,train
-Iban_Mayo,2,train
-Ibrahim_Jaafari,2,train
-Igor_Ivanov,20,train
-Ilan_Ramon,3,test
-Imad_Moustapha,2,train
-Inam-ul-Haq,2,train
-Inocencio_Arias,2,train
-Intisar_Ajouri,3,validation
-Isabella_Rossellini,3,validation
-Isabelle_Huppert,2,test
-Isaiah_Washington,2,train
-Ishaq_Shahryar,2,test
-Ismail_Merchant,2,validation
-Iva_Majoli,2,train
-JJ_Redick,2,train
-JK_Rowling,6,train
-Jack_Grubman,2,train
-Jack_Nicholson,3,train
-Jack_Straw,28,train
-Jackie_Chan,13,train
-Jacqueline_Obradors,2,train
-Jacques_Chirac,52,train
-Jacques_Rogge,10,train
-Jada_Pinkett_Smith,2,train
-Jake_Gyllenhaal,5,train
-James_Blake,14,train
-James_Butts,2,train
-James_Caan,3,train
-James_Cameron,3,train
-James_Cunningham,3,train
-James_Franco,2,test
-James_Gandolfini,3,test
-James_Ivory,2,train
-James_Jones,2,train
-James_Kelly,11,train
-James_Kopp,4,train
-James_Maguire,2,train
-James_McGreevey,4,train
-James_Morris,2,train
-James_Parker,2,validation
-James_Schultz,2,train
-James_Smith,2,train
-James_Traficant,3,train
-James_Wolfensohn,5,test
-Jamie_Villafane,2,train
-Jamling_Norgay,2,validation
-Jan-Michael_Gambill,3,train
-Jan_Ullrich,6,validation
-Jane_Fonda,2,train
-Jane_Kaczmarek,2,train
-Jane_Pauley,2,validation
-Janet_Napolitano,4,train
-Janet_Thorpe,2,train
-Janica_Kostelic,2,train
-Jason_Alexander,2,train
-Jason_Jennings,2,train
-Jason_Kidd,10,test
-Jason_Lezak,2,train
-Javier_Solana,10,train
-Javier_Weber,3,test
-Jay_Garner,6,train
-Jay_Leno,3,validation
-Jay_Rasulo,2,train
-Jayson_Williams,3,test
-Jean-Claude_Braquet,2,train
-Jean-Claude_Juncker,2,train
-Jean-Claude_Trichet,2,train
-Jean-David_Levitte,10,train
-Jean-Francois_Pontal,3,train
-Jean-Marc_de_La_Sabliere,2,validation
-Jean-Pierre_Raffarin,7,train
-Jean-Sebastien_Giguere,2,test
-Jean_Brumley,2,train
-Jean_Carnahan,2,train
-Jean_Charest,17,validation
-Jean_Chretien,55,train
-Jeanne_Moreau,2,train
-Jeb_Bush,12,train
-Jeff_Van_Gundy,3,train
-Jefferson_Perez,2,train
-Jeffrey_Archer,2,train
-Jeffrey_Immelt,2,validation
-Jeffrey_Jones,2,train
-Jeffrey_Scott_Postell,2,validation
-Jelena_Dokic,8,train
-Jennifer_Aniston,21,train
-Jennifer_Capriati,42,validation
-Jennifer_Connelly,4,train
-Jennifer_Garner,12,train
-Jennifer_Keller,4,train
-Jennifer_Lopez,21,train
-Jennifer_Reilly,2,validation
-Jennifer_Rodriguez,2,validation
-Jennifer_Thompson,2,train
-Jeong_Se-hyun,9,test
-Jeremy_Greenstock,24,train
-Jeremy_Shockey,2,train
-Jerry_Falwell,2,train
-Jerry_Regier,4,train
-Jerry_Springer,4,validation
-Jesse_Harris,3,train
-Jesse_Jackson,9,train
-Jesse_James_Leija,2,test
-Jesse_Ventura,3,train
-Jessica_Alba,2,train
-Jessica_Lange,2,train
-Jessica_Lynch,2,train
-Jia_Qinglin,2,test
-Jiang_Zemin,20,test
-Jim_Carrey,3,train
-Jim_Edmonds,2,test
-Jim_Furyk,6,train
-Jim_Hahn,4,train
-Jim_Harrick,2,validation
-Jim_OBrien,3,test
-Jim_Tressel,4,train
-Jimmy_Carter,9,train
-Jimmy_Kimmel,2,train
-Jiri_Novak,11,train
-Jo_Dee_Messina,2,train
-Joan_Claybrook,2,train
-Joan_Laporta,9,validation
-Job_Cohen,2,train
-Jodie_Foster,3,test
-Joe_Calzaghe,2,train
-Joe_Dumars,2,train
-Joe_Gatti,2,train
-Joe_Lieberman,13,train
-Joe_Mantello,2,train
-Joe_Nichols,4,test
-Joe_Torre,4,test
-Joerg_Haider,2,train
-John_Abizaid,9,train
-John_Allen_Muhammad,11,train
-John_Ashcroft,53,train
-John_Banko,2,train
-John_Blaney,2,train
-John_Bolton,17,train
-John_Brady,2,train
-John_Cusack,2,train
-John_Edwards,8,test
-John_F_Kennedy_Jr,2,validation
-John_Garamendi,2,test
-John_Howard,19,test
-John_Jumper,2,train
-John_Kerry,17,train
-John_Malkovich,3,test
-John_Manley,7,train
-John_Mayer,3,validation
-John_McCain,7,train
-John_McCallum,2,train
-John_McCormack,2,train
-John_McEnroe,2,train
-John_Negroponte,31,test
-John_Paul_II,11,train
-John_Reid,3,train
-John_Reilly,2,train
-John_Rigas,2,train
-John_Rosa,3,train
-John_Rowland,2,train
-John_Ruiz,2,train
-John_Snow,17,train
-John_Spencer,2,train
-John_Stallworth,2,train
-John_Stockton,5,validation
-John_Swofford,3,train
-John_Taylor,2,train
-John_Timoney,2,train
-John_Travolta,7,train
-John_Walsh,2,train
-John_Warner,4,train
-John_Wolf,2,train
-Johnny_Carson,2,train
-Johnny_Depp,2,train
-Johnny_Tapia,3,train
-Johnny_Unitas,2,test
-Johnson_Panjaitan,2,train
-Jolanta_Kwasniewski,2,train
-Jon_Corzine,3,train
-Jon_Gruden,7,train
-Jon_Voight,3,train
-Jonathan_Edwards,8,validation
-Jonathan_Mostow,2,test
-Jong_Thae_Hwa,2,validation
-Jong_Wook_Lee,4,train
-Jorge_Arce,2,train
-Jorge_Batlle,3,test
-Jorge_Castaneda,2,train
-Jorge_Rodolfo_Canicoba_Corral,2,train
-Jorge_Valdano,2,validation
-Joschka_Fischer,19,train
-Jose_Canseco,3,validation
-Jose_Dirceu,2,train
-Jose_Manuel_Durao_Barroso,6,train
-Jose_Maria_Aznar,23,train
-Jose_Mourinho,2,train
-Jose_Sarney,3,train
-Jose_Serra,9,validation
-Jose_Theodore,2,validation
-Jose_Viegas_Filho,2,train
-Joseph_Biden,5,train
-Joseph_Blatter,2,train
-Joseph_Deiss,3,train
-Joseph_Estrada,4,train
-Joseph_Ralston,2,train
-Juan_Carlos_Ferrero,28,train
-Juan_Ignacio_Chela,3,validation
-Juan_Manuel_Marquez,3,train
-Juan_Pablo_Montoya,8,validation
-Juan_Valencia_Osorio,2,validation
-Juanes,3,train
-Jude_Law,2,train
-Judi_Dench,2,train
-Judy_Genshaft,2,train
-Juergen_Peters,2,train
-Julia_Tymoshenko,3,train
-Julianna_Margulies,2,train
-Julianne_Moore,19,train
-Julie_Gerberding,15,train
-Julie_Taymor,2,train
-Julio_Iglesias_Jr,2,train
-Junichiro_Koizumi,60,train
-Justin_Gatlin,2,train
-Justin_Guarini,3,validation
-Justin_Leonard,4,test
-Justin_Timberlake,8,train
-Justine_Henin,3,train
-Justine_Pasek,7,train
-Kalpana_Chawla,5,train
-Kamal_Kharrazi,6,test
-Karen_Mok,2,test
-Karin_Stoiber,2,test
-Kate_Capshaw,2,validation
-Kate_Hudson,9,train
-Kate_Winslet,4,train
-Katherine_Harris,4,train
-Kathleen_Glynn,2,train
-Kathleen_Kennedy_Townsend,4,train
-Kathryn_Bigelow,2,train
-Kathy_Winters,2,train
-Katie_Harman,3,validation
-Keanu_Reeves,12,train
-Keira_Knightley,2,test
-Keith_Bogans,3,train
-Kelli_White,2,train
-Kelly_Clarkson,3,validation
-Kelvin_Sampson,3,train
-Kemal_Dervis,3,validation
-Ken_Macha,3,train
-Ken_Watanabe,2,train
-Kenneth_Bowersox,3,train
-Kenneth_Branagh,2,train
-Kenneth_Evans,2,train
-Kent_Rominger,2,train
-Kevin_Costner,8,validation
-Kevin_Spacey,5,test
-Kevin_Stallings,2,train
-Kieran_Prendergast,2,train
-Kifah_Ajouri,2,validation
-Kiki_Vandeweghe,2,train
-Kim_Clijsters,14,train
-Kim_Dae-jung,8,train
-Kim_Jin-sun,2,test
-Kim_Jong-Il,4,train
-Kim_Ryong-sung,11,train
-Kim_Yong-il,3,train
-Kimi_Raikkonen,3,train
-King_Abdullah_II,5,train
-Kirk_Ferentz,2,train
-Kirk_Johnson,3,validation
-Kjell_Magne_Bondevik,3,train
-Klaus_Zwickel,2,train
-Kobe_Bryant,3,validation
-Kofi_Annan,32,train
-Kosuke_Kitajima,2,train
-Kristanna_Loken,5,train
-Kristen_Breitweiser,3,train
-Kristin_Davis,3,train
-Kurt_Busch,2,train
-Kurt_Russell,2,train
-Kurt_Warner,5,train
-Kwon_Yang-sook,3,train
-LK_Advani,3,train
-Laila_Ali,3,train
-Lana_Clarkson,2,validation
-Lance_Armstrong,18,test
-Lance_Bass,5,train
-Larry_Bowa,2,train
-Larry_Brown,7,train
-Larry_Coker,4,train
-Larry_Ellison,3,test
-Larry_Johnson,2,train
-Larry_Lindsey,2,train
-Larry_Lucchino,2,train
-Larry_Thompson,4,test
-Lars_Von_Trier,3,test
-Latrell_Sprewell,2,train
-Laura_Bush,41,validation
-Laura_Hernandez,2,train
-Laura_Linney,4,train
-Lauren_Hutton,2,train
-Lauren_Killian,2,train
-Laurent_Gbagbo,2,validation
-Laurent_Jalabert,2,train
-Lawrence_MacAulay,2,validation
-LeAnn_Rimes,2,train
-LeBron_James,5,validation
-Lea_Fastow,2,test
-Leander_Paes,2,test
-Lech_Walesa,2,train
-Lee_Hoi-chang,4,train
-Lee_Jun,2,train
-Lee_Soo-hyuck,3,test
-Lee_Tae-sik,2,validation
-Leland_Chapman,2,train
-Len_Jenoff,2,train
-Lennox_Lewis,3,train
-Lenny_Wilkens,3,train
-Leon_LaPorte,2,train
-Leonard_Hamilton,2,train
-Leonardo_DiCaprio,9,train
-Leonid_Kuchma,6,train
-Lesley_McCulloch,3,validation
-Leslie_Ann_Woodward,2,train
-Leslie_Caldwell,3,test
-Leslie_Moonves,2,train
-Leszek_Miller,3,train
-Li_Peng,9,train
-Li_Zhaoxing,8,train
-Liam_Neeson,3,validation
-Lili_Taylor,2,train
-Lily_Tomlin,2,train
-Lim_Dong-won,2,train
-Lina_Krasnoroutskaya,2,train
-Lindsay_Benko,2,validation
-Lindsay_Davenport,22,train
-Lindsey_Graham,2,train
-Lino_Oviedo,3,train
-Lionel_Richie,2,train
-Lisa_Gottsegen,2,test
-Lisa_Ling,2,train
-Lisa_Marie_Presley,4,train
-Lisa_Raymond,2,validation
-Liu_Mingkang,2,train
-Liza_Minnelli,7,train
-Lleyton_Hewitt,41,train
-Lloyd_Ward,2,train
-Lon_Kruger,2,train
-Lord_Hutton,2,train
-Lou_Piniella,3,train
-Luciano_Pavarotti,3,validation
-Lucio_Gutierrez,13,train
-Lucy_Liu,5,train
-Ludivine_Sagnier,5,train
-Luis_Ernesto_Derbez_Bautista,6,train
-Luis_Figo,4,train
-Luis_Gonzalez_Macchi,5,train
-Luis_Horna,6,train
-Luiz_Felipe_Scolari,2,train
-Luiz_Inacio_Lula_da_Silva,48,validation
-Luke_Walton,2,test
-Lyle_Vanclief,2,validation
-Lynn_Abraham,2,train
-Lynn_Redgrave,3,train
-Lynne_Cheney,3,train
-Mack_Brown,2,test
-Madeleine_Albright,3,train
-Madonna,5,train
-Magdalena_Maleeva,3,train
-Maggie_Smith,2,train
-Magui_Serna,2,train
-Mahathir_Mohamad,14,train
-Mahmoud_Abbas,29,train
-Makhdoom_Amin_Fahim,3,train
-Manfred_Stolpe,2,train
-Manuel_Poggiali,2,test
-Marat_Safin,3,train
-Marc-Andre_Fleury,2,train
-Marc_Grossman,4,train
-Marcelo_Ebrard,3,train
-Marcelo_Rios,5,train
-Marcelo_Salas,3,train
-Marco_Antonio_Barrera,6,train
-Marcus_Gronholm,2,train
-Margaret_Thatcher,2,train
-Maria_Luisa_Mendonca,2,train
-Maria_Shriver,8,train
-Maria_Soledad_Alvear_Valenzuela,5,test
-Mariah_Carey,7,train
-Mariana_Pollack,3,train
-Mariangel_Ruiz_Torrealba,3,test
-Marie-Reine_Le_Gougne,2,train
-Marieta_Chrousala,3,train
-Marilyn_Monroe,2,train
-Marina_Anissina,2,validation
-Mario_Cipollini,2,train
-Mario_Dumont,2,train
-Mario_Kreutzberger,2,train
-Marisa_Tomei,2,train
-Marissa_Jaret_Winokur,2,test
-Mark_Cuban,2,validation
-Mark_Dacey,2,validation
-Mark_Geragos,2,train
-Mark_Gottfried,3,train
-Mark_Hamister,2,test
-Mark_Heller,2,validation
-Mark_Hurlbert,5,train
-Mark_Philippoussis,11,train
-Mark_Richt,3,test
-Mark_Schweiker,2,train
-Mark_Wahlberg,4,train
-Mark_Warner,2,train
-Markus_Naslund,2,validation
-Marlene_Weingartner,2,train
-Martha_Beatriz_Roque,2,train
-Martha_Bowen,2,train
-Martha_Burk,4,train
-Martha_Lucia_Ramirez,4,validation
-Martha_Stewart,5,train
-Martin_Brodeur,2,train
-Martin_Cauchon,2,train
-Martin_Hoellwarth,2,train
-Martin_McCauley,2,train
-Martin_McGuinness,5,train
-Martin_Scorsese,7,test
-Martin_Sheen,2,train
-Martin_Verkerk,3,train
-Martina_Hingis,3,train
-Martina_McBride,5,train
-Marty_Mornhinweg,3,train
-Marwan_Barghouthi,2,train
-Mary-Kate_Olsen,3,train
-Mary_Carey,4,train
-Mary_Landrieu,3,train
-Mary_Steenburgen,3,train
-Mary_Tyler_Moore,2,validation
-Masahiko_Nagasawa,2,train
-Masum_Turker,3,train
-Mathias_Reichhold,3,train
-Matt_Damon,4,train
-Matt_Dillon,3,train
-Matt_Doherty,3,train
-Matthew_Broderick,4,train
-Matthew_Perry,7,train
-Maureen_Fanning,2,train
-Max_Mayfield,2,test
-Megan_Mullally,3,train
-Megawati_Sukarnoputri,33,train
-Meghann_Shaughnessy,2,test
-Mel_Brooks,2,train
-Mel_Gibson,2,train
-Melanie_Griffith,3,test
-Melissa_Etheridge,2,validation
-Meryl_Streep,15,train
-Mesut_Yilmaz,2,train
-Mian_Khursheed_Mehmood_Kasuri,4,test
-Michael_Ballack,3,train
-Michael_Bloomberg,20,train
-Michael_Caine,4,test
-Michael_Capellas,2,train
-Michael_Chang,8,train
-Michael_Chiklis,5,train
-Michael_Douglas,6,train
-Michael_J_Sheehan,2,test
-Michael_Jackson,12,test
-Michael_Jordan,4,train
-Michael_Keaton,2,validation
-Michael_Kostelnik,2,train
-Michael_Leavitt,2,test
-Michael_Moore,3,test
-Michael_Patrick_King,2,train
-Michael_Phelps,5,train
-Michael_Powell,5,validation
-Michael_Schumacher,18,train
-Michael_Sullivan,2,train
-Michael_Winterbottom,3,validation
-Michel_Duclos,2,train
-Michel_Temer,2,validation
-Michel_Therrien,2,train
-Michelle_Branch,2,train
-Michelle_Collins,2,train
-Michelle_Kwan,8,test
-Michelle_Pfeiffer,3,validation
-Michelle_Rodriguez,2,train
-Michelle_Yeoh,5,train
-Mick_Jagger,5,train
-Miguel_Contreras,2,train
-Miguel_Estrada,2,train
-Mike_Babcock,2,train
-Mike_Brey,2,train
-Mike_Helton,2,test
-Mike_Holmgren,2,train
-Mike_Krzyzewski,6,validation
-Mike_Martz,7,train
-Mike_Miller,2,validation
-Mike_Montgomery,2,test
-Mike_Myers,7,validation
-Mike_Price,2,train
-Mike_Scioscia,2,test
-Mike_Tyson,4,test
-Mike_Weir,11,validation
-Mikhail_Gorbachev,2,train
-Mikhail_Kasyanov,4,train
-Mikhail_Wehbe,4,validation
-Mikhail_Youzhny,3,train
-Mikulas_Dzurinda,2,test
-Milo_Djukanovic,3,train
-Milo_Maestrecampo,3,train
-Minnie_Driver,2,train
-Mireya_Moscoso,5,train
-Miroljub,2,train
-Mitchell_Daniels,4,validation
-Mitoji_Yabunaka,2,train
-Miyako_Miyazaki,2,validation
-Mohamed_Benaissa,2,test
-Mohamed_ElBaradei,8,train
-Mohammad_Khatami,10,train
-Mohammed_Al-Douri,15,train
-Mohammed_Baqir_al-Hakim,3,validation
-Monica_Bellucci,4,train
-Monica_Lewinsky,3,train
-Monica_Seles,6,train
-Monique_Garbrecht-Enfeldt,3,validation
-Morgan_Freeman,2,train
-Moshe_Katsav,4,train
-Muammar_Gaddafi,2,train
-Muhammad_Ali,10,test
-Muhammad_Saeed_al-Sahhaf,5,train
-Mukesh_Ambani,3,train
-Munir_Akram,2,train
-Nabil_Shaath,3,train
-Nadia_Petrova,5,validation
-Nadine_Vinzens,2,train
-Naji_Sabri,8,train
-Nan_Wang,4,validation
-Nancy_Demme,2,train
-Nancy_Pelosi,15,train
-Nancy_Reagan,2,train
-Nancy_Sinatra,2,train
-Nanni_Moretti,2,train
-Naomi_Campbell,2,train
-Naomi_Watts,22,train
-Naoto_Kan,4,train
-Nasser_al-Kidwa,2,train
-Nastassia_Kinski,2,train
-Natalie_Cole,3,validation
-Natalie_Coughlin,6,train
-Natalie_Maines,5,test
-Natasha_McElhone,3,train
-Nathalie_Baye,4,train
-Nathan_Lane,2,validation
-Nebojsa_Pavkovic,2,validation
-Nelson_Mandela,4,train
-Neri_Marcore,2,train
-Nestor_Kirchner,37,train
-Nia_Vardalos,5,train
-Nicanor_Duarte_Frutos,11,validation
-Nicholas_Byron,2,validation
-Nicholas_Tse,2,train
-Nick_Nolte,5,train
-Nicolas_Cage,4,test
-Nicolas_Escude,2,validation
-Nicolas_Lapentti,2,test
-Nicole_Kidman,19,train
-Nikki_Reed,2,train
-Noah_Wyle,3,train
-Noelle_Bush,4,train
-Nora_Bendijo,2,train
-Norah_Jones,15,train
-Norm_Coleman,7,test
-Norman_Jewison,2,test
-Norodom_Sihanouk,3,test
-Nursultan_Nazarbayev,2,train
-OJ_Simpson,2,train
-Oleksandr_Moroz,2,test
-Olesya_Bonabarenko,2,train
-Olivia_Newton-John,2,train
-Omar_Sharif,4,train
-Oprah_Winfrey,4,train
-Orlando_Bloom,3,train
-Orrin_Hatch,2,train
-Osama_bin_Laden,4,train
-Oscar_De_La_Hoya,7,validation
-Oscar_Elias_Biscet,2,validation
-Oswaldo_Paya,5,train
-Owen_Wilson,2,test
-Oxana_Fedorova,4,test
-Ozzy_Osbourne,3,train
-Padraig_Harrington,4,train
-Pamela_Anderson,5,train
-Paradorn_Srichaphan,10,train
-Paris_Hilton,2,test
-Parris_Glendening,2,train
-Pascal_Lamy,2,train
-Pascal_Quignard,3,train
-Pat_Burns,2,train
-Pat_Cox,2,train
-Patrice_Chereau,2,test
-Patricia_Clarkson,4,train
-Patricia_Heaton,2,train
-Patrick_Ewing,2,train
-Patrick_Leahy,2,test
-Patrick_McEnroe,2,train
-Patrick_Roy,2,validation
-Patrick_Stewart,2,train
-Patti_Labelle,3,train
-Patty_Schnyder,4,train
-Paul-Henri_Mathieu,3,test
-Paul_Bremer,20,train
-Paul_Burrell,11,train
-Paul_Byrd,2,train
-Paul_Coppin,2,train
-Paul_Gascoigne,3,test
-Paul_Hogan,2,train
-Paul_Kagame,2,train
-Paul_Martin,8,train
-Paul_McCartney,7,train
-Paul_McNulty,2,validation
-Paul_ONeill,9,train
-Paul_Patton,2,train
-Paul_Pierce,2,train
-Paul_Sarbanes,3,train
-Paul_Shanley,3,train
-Paul_Tagliabue,4,train
-Paul_Wellstone,3,train
-Paul_William_Hurley,2,validation
-Paul_Wolfowitz,10,train
-Paula_Radcliffe,6,train
-Paula_Zahn,2,train
-Paulo_Cesar_Pinheiro,2,train
-Pedro_Almodovar,7,train
-Pedro_Malan,5,test
-Pedro_Solbes,4,train
-Penelope_Ann_Miller,2,validation
-Penelope_Cruz,3,train
-Pervez_Musharraf,18,train
-Pete_Carroll,3,train
-Pete_Rose,2,validation
-Pete_Sampras,22,train
-Peter_Arnett,3,train
-Peter_Bacanovic,2,train
-Peter_Costello,2,train
-Peter_Greenaway,2,train
-Peter_Harrison,2,validation
-Peter_Hillary,2,train
-Peter_Struck,5,test
-Petria_Thomas,3,train
-Petro_Symonenko,2,train
-Phan_Van_Khai,3,train
-Phil_Gramm,2,train
-Phil_Mickelson,2,test
-Phil_Vassar,2,train
-Philippe_Noiret,2,test
-Pierce_Brosnan,15,train
-Pierre_Boulanger,2,train
-Pierre_Pettigrew,3,train
-Placido_Domingo,3,train
-Prince_Charles,5,test
-Prince_Claus,4,train
-Prince_Edward,2,train
-Prince_Harry,3,train
-Prince_Naruhito,3,train
-Prince_Willem-Alexander,3,validation
-Prince_William,2,train
-Princess_Aiko,2,train
-Princess_Anne,2,test
-Princess_Caroline,5,test
-Princess_Elisabeth,2,train
-Princess_Masako,2,train
-Priscilla_Owen,2,train
-Priscilla_Presley,2,train
-Pupi_Avati,4,validation
-Queen_Beatrix,4,train
-Queen_Elizabeth_II,13,test
-Queen_Latifah,4,test
-Queen_Rania,5,test
-Rachel_Griffiths,3,train
-Rachel_Hunter,4,test
-Rafael_Ramirez,4,validation
-Raghad_Saddam_Hussein,2,train
-Rainer_Schuettler,5,train
-Ralf_Schumacher,8,test
-Ralph_Firman,2,validation
-Ralph_Klein,2,validation
-Ralph_Lauren,2,train
-Ranil_Wickremasinghe,3,train
-Raoul_Ruiz,4,train
-Raquel_Welch,2,train
-Ray_Allen,3,validation
-Ray_Nagin,2,train
-Ray_Romano,9,validation
-Raymond_Odierno,2,train
-Rebecca_Romijn-Stamos,4,test
-Rebekah_Chantay_Revels,4,train
-Recep_Tayyip_Erdogan,30,train
-Reese_Witherspoon,4,test
-Reggie_Miller,2,train
-Renee_Zellweger,17,train
-Ricardo_Lagos,27,train
-Ricardo_Lopez_Murphy,2,train
-Ricardo_Maduro,2,validation
-Ricardo_Monasterio,2,train
-Ricardo_Sanchez,6,train
-Rich_Gannon,2,validation
-Richard_Armitage,9,train
-Richard_Branson,2,train
-Richard_Butler,2,train
-Richard_Crenna,2,test
-Richard_Gephardt,11,train
-Richard_Gere,10,train
-Richard_Haass,2,train
-Richard_Krajicek,3,train
-Richard_Myers,18,validation
-Richard_Norton-Taylor,2,train
-Richard_Sambrook,2,validation
-Richard_Shelby,2,train
-Richard_Virenque,8,test
-Richie_Adubato,2,train
-Rick_Barnes,3,train
-Rick_Carlisle,4,test
-Rick_Dinse,3,validation
-Rick_Perry,6,train
-Rick_Pitino,4,train
-Rick_Romley,3,train
-Rick_Santorum,3,train
-Rick_Stansbury,3,train
-Rick_Wagoner,2,train
-Ricky_Barnes,2,validation
-Ricky_Martin,2,train
-Ricky_Ponting,2,train
-Rio_Ferdinand,2,train
-Rita_Grande,3,train
-Rita_Moreno,2,train
-Rita_Wilson,4,train
-Rob_Lowe,4,train
-Rob_Marshall,6,validation
-Rob_Schneider,2,train
-Robbie_Fowler,2,test
-Robbie_Williams,3,train
-Robby_Ginepri,2,validation
-Robert_Blackwill,2,test
-Robert_Blake,8,train
-Robert_Bonner,3,train
-Robert_Bullock,2,validation
-Robert_DeFraites,2,train
-Robert_De_Niro,6,validation
-Robert_Duvall,8,train
-Robert_Ehrlich,2,train
-Robert_Evans,3,validation
-Robert_Fico,2,validation
-Robert_Horan,2,test
-Robert_Kocharian,5,validation
-Robert_Mueller,5,train
-Robert_Mugabe,2,train
-Robert_Redford,8,train
-Robert_Stack,2,train
-Robert_Torricelli,3,validation
-Robert_Witt,2,validation
-Robert_Zoellick,7,test
-Roberto_Benigni,2,train
-Roberto_Carlos,4,train
-Roberto_Marinho,3,test
-Robin_Cook,2,train
-Robin_McLaurin_Williams,2,validation
-Robinson_Stevenin,2,test
-Rod_Blagojevich,2,train
-Rod_Stewart,3,train
-Rodrigo_Borja,2,test
-Roger_Clemens,2,train
-Roger_Federer,14,train
-Roger_Moore,5,train
-Rogerio_Romero,2,validation
-Roh_Moo-hyun,32,train
-Rolandas_Paksas,2,train
-Rolf_Eckrodt,2,test
-Roman_Polanski,6,train
-Romano_Prodi,7,train
-Ron_Dittemore,8,test
-Ron_Howard,2,train
-Ronald_Reagan,3,train
-Ronaldo_Luis_Nazario_de_Lima,4,train
-Roseanne_Barr,3,validation
-Rosemarie_Stack,2,train
-Roy_Jones_Jr,2,train
-Roy_Moore,6,train
-Roy_Williams,4,train
-Ruben_Studdard,2,train
-Rubens_Barrichello,12,validation
-Rudolph_Giuliani,26,train
-Rupert_Grint,3,validation
-Rupert_Murdoch,2,train
-Russell_Coutts,2,train
-Russell_Crowe,2,train
-Russell_Simmons,5,train
-Ruth_Dreifuss,2,test
-Ruth_Harlow,2,train
-S_Jayakumar,2,train
-Saburo_Kawabuchi,2,validation
-Sachiko_Yamada,4,validation
-Saddam_Hussein,23,validation
-Sadie_Frost,3,train
-Saeb_Erekat,2,test
-Sally_Field,4,test
-Sally_Kirkland,4,train
-Sally_Ride,2,train
-Salma_Hayek,13,train
-Salman_Rushdie,3,train
-Sam_Bith,3,test
-Sam_Mendes,2,train
-Sam_Torrance,3,train
-Samira_Makhmalbaf,2,train
-Sammy_Sosa,2,train
-Samuel_Waksal,4,train
-Sandra_Bullock,4,train
-Saparmurat_Niyazov,2,validation
-Sarah_Hughes,6,train
-Sarah_Jessica_Parker,6,train
-Sarah_Michelle_Gellar,3,train
-Scott_McClellan,5,train
-Scott_McNealy,2,train
-Scott_Peterson,5,train
-Scott_Ritter,2,validation
-Scott_Rudin,2,validation
-Scott_Sullivan,2,train
-Scott_Wolf,2,validation
-Sean_Astin,3,train
-Sean_Hayes,2,train
-Sean_OKeefe,5,train
-Sean_Patrick_OMalley,3,train
-Sean_Penn,3,train
-Sebastian_Saja,3,train
-Sebastien_Grosjean,4,test
-Sepp_Blatter,4,train
-Serena_Williams,52,train
-Sergei_Ivanov,5,train
-Sergey_Lavrov,11,test
-Sergio_Garcia,2,train
-Sergio_Vieira_De_Mello,11,train
-Shane_Mosley,2,test
-Shane_Warne,2,train
-Shannon_OBrien,2,train
-Sharon_Davis,2,test
-Sharon_Frey,2,train
-Sharon_Osbourne,3,test
-Sharon_Stone,5,train
-Shaukat_Aziz,2,validation
-Shaul_Mofaz,3,train
-Sheila_Copps,4,validation
-Sheila_Fraser,2,train
-Sheila_Wellstone,2,train
-Sheryl_Crow,8,train
-Shia_LaBeouf,2,train
-Shimon_Peres,8,test
-Sila_Calderon,4,validation
-Silvan_Shalom,6,train
-Silvia_Farina_Elia,3,train
-Silvio_Berlusconi,33,train
-Silvio_Fernandez,2,train
-Simon_Cowell,2,test
-Slobodan_Milosevic,4,test
-Sonia_Gandhi,4,train
-Sophia_Loren,7,train
-Sourav_Ganguly,5,train
-Spencer_Abraham,17,test
-Stacy_Dragila,2,validation
-Stan_Heath,2,train
-Stanley_McChrystal,3,train
-Stanley_Tong,2,train
-Stefano_Accorsi,2,train
-Steffi_Graf,5,train
-Stellan_Skarsgard,2,train
-Stephen_Ambrose,2,validation
-Stephen_Daldry,2,train
-Stephen_Friedman,2,test
-Steve_Backley,2,train
-Steve_Ballmer,3,train
-Steve_Lavin,6,train
-Steve_Mariucci,3,validation
-Steve_Nash,5,train
-Steve_Park,2,train
-Steve_Spurrier,2,train
-Steve_Waugh,2,test
-Steven_Hatfill,2,train
-Steven_Seagal,2,test
-Steven_Spielberg,7,validation
-Stockard_Channing,3,validation
-Strom_Thurmond,3,validation
-Sue_Wicks,2,train
-Surakait_Sathirathai,2,train
-Susan_Collins,2,train
-Susan_Sarandon,6,test
-Susie_Castillo,2,train
-Susilo_Bambang_Yudhoyono,4,train
-Suzanne_Gaudet,2,validation
-Svetlana_Koroleva,2,test
-Sylvester_Stallone,9,train
-Taha_Yassin_Ramadan,15,train
-Takashi_Sorimachi,2,test
-Tamara_Brooks,2,train
-Tammy_Lynn_Michaels,2,train
-Tang_Jiaxuan,11,train
-Tariq_Aziz,6,train
-Tassos_Papadopoulos,3,validation
-Taufik_Hidayat,3,train
-Ted_Maher,2,train
-Terje_Roed-Larsen,2,train
-Terrell_Suggs,2,test
-Terry_McAuliffe,3,validation
-Terry_Stotts,2,train
-Thabo_Mbeki,5,train
-Thaksin_Shinawatra,6,test
-Theo_Epstein,2,train
-Theodore_Tweed_Roosevelt,3,train
-Theresa_May,3,train
-Thierry_Falise,3,validation
-Thomas_Birmingham,2,train
-Thomas_Bjorn,2,train
-Thomas_Fargo,4,test
-Thomas_Malchow,2,train
-Thomas_OBrien,9,test
-Thomas_Rupprath,3,train
-Thomas_Wyman,2,validation
-Tiger_Woods,23,train
-Tim_Allen,4,train
-Tim_Chapman,2,train
-Tim_Conway,3,train
-Tim_Curry,2,train
-Tim_Duncan,4,test
-Tim_Floyd,2,test
-Tim_Henman,19,train
-Tim_Robbins,5,train
-Tippi_Hedren,2,validation
-Todd_Haynes,4,train
-Tom_Brady,2,train
-Tom_Coverdale,2,train
-Tom_Craddick,4,train
-Tom_Crean,5,train
-Tom_Cruise,10,train
-Tom_Daschle,25,test
-Tom_Glavine,2,train
-Tom_Hanks,10,train
-Tom_Harkin,5,train
-Tom_Jones,2,train
-Tom_Reilly,3,train
-Tom_Ridge,33,train
-Tom_Watson,3,train
-Tommy_Franks,16,train
-Tommy_Haas,6,train
-Tommy_Robredo,3,test
-Tommy_Thompson,10,train
-Tomoko_Hagiwara,2,train
-Toni_Braxton,3,test
-Tony_Bennett,4,train
-Tony_Blair,144,train
-Tony_Curtis,2,train
-Tony_Parker,2,train
-Tony_Shalhoub,4,test
-Tony_Stewart,6,validation
-Torri_Edwards,2,train
-Toshihiko_Fukui,3,train
-Tracee_Ellis_Ross,2,train
-Tracy_McGrady,2,train
-Trent_Lott,16,train
-Tsutomu_Takebe,2,train
-Tubby_Smith,3,train
-Tung_Chee-hwa,9,train
-Tyler_Hamilton,2,train
-Tyra_Banks,2,train
-Tyron_Garner,2,train
-Uma_Thurman,3,train
-Vaclav_Havel,9,train
-Vaclav_Klaus,2,train
-Valdas_Adamkus,2,validation
-Valentino_Rossi,6,train
-Valerie_Harper,2,train
-Valery_Giscard_dEstaing,6,validation
-Vanessa_Incontrada,4,train
-Vanessa_Redgrave,5,train
-Vanessa_Williams,3,train
-Venus_Williams,17,train
-Vicente_Fernandez,5,train
-Vicente_Fox,32,train
-Vicki_Zhao_Wei,2,train
-Victoria_Beckham,3,train
-Victoria_Clarke,5,test
-Vidar_Helgesen,2,train
-Vin_Diesel,2,train
-Vince_Carter,4,validation
-Vince_Gill,2,train
-Vincent_Brooks,7,train
-Vincent_Gallo,3,train
-Vitali_Klitschko,4,validation
-Vivica_Fox,2,train
-Vladimir_Putin,49,train
-Vladimir_Spidla,3,train
-Vladimir_Voltchkov,2,validation
-Vladimiro_Montesinos,3,test
-Vojislav_Kostunica,7,validation
-Walter_Mondale,10,train
-Wang_Yi,2,train
-Wang_Yingfan,3,train
-Warren_Beatty,2,train
-Warren_Buffett,3,validation
-Wayne_Ferreira,5,test
-Wayne_Gretzky,4,test
-Wen_Jiabao,13,train
-Wesley_Clark,2,train
-Will_Smith,2,validation
-William_Bratton,3,train
-William_Bulger,4,train
-William_Burns,2,test
-William_Donaldson,7,train
-William_Ford_Jr,7,train
-William_Hochul,2,test
-William_Macy,5,train
-William_Martin,2,train
-William_Rehnquist,2,train
-Win_Aung,4,test
-Winona_Ryder,24,train
-Wolfgang_Schuessel,4,test
-Woody_Allen,5,test
-Wu_Yi,3,train
-Xanana_Gusmao,5,train
-Xavier_Malisse,5,train
-Yann_Martel,2,test
-Yao_Ming,8,train
-Yasar_Yakis,4,validation
-Yashwant_Sinha,7,train
-Yasser_Arafat,8,test
-Yevgeny_Kafelnikov,4,test
-Yoko_Ono,6,train
-Yoriko_Kawaguchi,14,train
-Yossi_Beilin,2,test
-Yu_Shyi-kun,4,train
-Yukiko_Okudo,2,train
-Yuri_Fedotov,2,test
-Yuri_Malenchenko,2,train
-Zafarullah_Khan_Jamali,2,test
-Zarai_Toledo,2,train
-Zhang_Wenkang,2,test
-Zhang_Ziyi,4,train
-Zhu_Rongji,9,train
-Zico,3,train
-Zinedine_Zidane,6,test
-Zoran_Djindjic,4,train
+image_index,target,identity,split
+1,3434,Mahmoud Abbas,train
+23,2530,Jeremy Greenstock,train
+24,5039,Silvio Berlusconi,test
+25,1404,Donald Rumsfeld,val
+27,4057,Nestor Kirchner,train
+39,3401,Luiz Inacio Lula da Silva,test
+42,2506,Jennifer Aniston,train
+47,2453,Jean Chretien,train
+50,2721,John Howard,val
+54,1404,Donald Rumsfeld,val
+55,4773,Roh Moo-hyun,train
+57,1871,George W Bush,train
+60,3401,Luiz Inacio Lula da Silva,test
+61,2768,John Snow,train
+63,531,Bill Clinton,train
+64,1871,George W Bush,train
+68,1207,David Beckham,train
+71,2506,Jennifer Aniston,train
+74,2477,Jeb Bush,train
+79,4403,Pierce Brosnan,train
+80,2175,Hugo Chavez,train
+84,3100,Kim Ryong-sung,train
+86,5541,Vicente Fox,train
+88,3091,Kim Clijsters,train
+89,1871,George W Bush,train
+92,5354,Tiger Woods,train
+95,5065,Spencer Abraham,train
+98,2175,Hugo Chavez,train
+100,2514,Jennifer Lopez,val
+102,1933,Gloria Macapagal Arroyo,train
+106,1047,Colin Powell,train
+110,2453,Jean Chretien,train
+111,5458,Tony Blair,test
+116,2514,Jennifer Lopez,val
+120,1047,Colin Powell,train
+124,2175,Hugo Chavez,train
+125,1871,George W Bush,train
+131,1871,George W Bush,train
+133,2682,John Ashcroft,train
+135,3947,Mohammed Al-Douri,train
+139,1871,George W Bush,train
+141,4551,Recep Tayyip Erdogan,test
+142,2510,Jennifer Garner,train
+146,2175,Hugo Chavez,train
+149,1871,George W Bush,train
+151,248,Andre Agassi,train
+152,2453,Jean Chretien,train
+153,1854,George HW Bush,train
+154,2506,Jennifer Aniston,train
+159,2570,Jiang Zemin,test
+160,4089,Nicole Kidman,train
+161,3383,Lucio Gutierrez,train
+165,4333,Pete Sampras,train
+169,1047,Colin Powell,train
+171,4551,Recep Tayyip Erdogan,test
+173,4327,Pervez Musharraf,train
+174,4760,Roger Federer,val
+178,560,Bill Simon,train
+182,1404,Donald Rumsfeld,val
+183,1871,George W Bush,train
+184,1871,George W Bush,train
+188,3704,Megawati Sukarnoputri,train
+192,2725,John Kerry,test
+195,3982,Muhammad Ali,train
+196,3401,Luiz Inacio Lula da Silva,test
+198,3737,Michael Bloomberg,train
+201,5704,Yoriko Kawaguchi,train
+207,2276,Jack Straw,train
+212,5458,Tony Blair,test
+214,2514,Jennifer Lopez,val
+215,373,Ariel Sharon,train
+222,1871,George W Bush,train
+223,5458,Tony Blair,test
+227,1933,Gloria Macapagal Arroyo,train
+229,1993,Guillermo Coria,train
+230,373,Ariel Sharon,train
+231,2682,John Ashcroft,train
+234,4551,Recep Tayyip Erdogan,test
+236,4566,Renee Zellweger,train
+243,3202,Laura Bush,train
+244,3728,Meryl Streep,train
+250,2884,Juan Carlos Ferrero,train
+252,1892,Gerhard Schroeder,val
+254,1933,Gloria Macapagal Arroyo,train
+261,1404,Donald Rumsfeld,val
+262,1871,George W Bush,train
+263,4333,Pete Sampras,train
+268,2507,Jennifer Capriati,test
+273,1871,George W Bush,train
+274,3885,Mike Weir,train
+277,1871,George W Bush,train
+278,2746,John Negroponte,train
+284,248,Andre Agassi,train
+286,5569,Vladimir Putin,train
+287,1892,Gerhard Schroeder,val
+288,2846,Jose Maria Aznar,test
+290,1059,Condoleezza Rice,val
+291,2725,John Kerry,test
+293,4089,Nicole Kidman,train
+294,1964,Gray Davis,train
+297,1404,Donald Rumsfeld,val
+298,4057,Nestor Kirchner,train
+300,1047,Colin Powell,train
+304,3327,Lindsay Davenport,train
+309,1207,David Beckham,train
+310,20,Abdullah Gul,train
+312,210,Alvaro Uribe,train
+315,1059,Condoleezza Rice,val
+316,5583,Walter Mondale,val
+320,20,Abdullah Gul,train
+323,1871,George W Bush,train
+329,4773,Roh Moo-hyun,train
+330,1871,George W Bush,train
+340,2453,Jean Chretien,train
+344,3737,Michael Bloomberg,train
+345,1404,Donald Rumsfeld,val
+355,1871,George W Bush,train
+358,4116,Norah Jones,train
+361,5448,Tommy Thompson,train
+362,1404,Donald Rumsfeld,val
+369,2746,John Negroponte,train
+370,1404,Donald Rumsfeld,val
+371,4572,Ricardo Lagos,train
+374,4551,Recep Tayyip Erdogan,test
+375,2682,John Ashcroft,train
+376,531,Bill Clinton,train
+377,1047,Colin Powell,train
+383,2941,Junichiro Koizumi,train
+387,2043,Hans Blix,train
+388,5065,Spencer Abraham,train
+389,531,Bill Clinton,train
+398,4327,Pervez Musharraf,train
+399,2941,Junichiro Koizumi,train
+405,2288,Jacques Chirac,train
+407,2288,Jacques Chirac,train
+408,1347,Dick Cheney,train
+412,3166,Lance Armstrong,test
+413,5413,Tom Hanks,val
+416,4116,Norah Jones,train
+417,1404,Donald Rumsfeld,val
+418,304,Angelina Jolie,train
+420,2682,John Ashcroft,train
+429,2175,Hugo Chavez,train
+431,4012,Naomi Watts,test
+432,1871,George W Bush,train
+433,127,Alejandro Toledo,train
+436,5230,Taha Yassin Ramadan,test
+438,5458,Tony Blair,test
+439,2920,Julianne Moore,train
+443,3091,Kim Clijsters,train
+444,3401,Luiz Inacio Lula da Silva,test
+447,5039,Silvio Berlusconi,test
+451,1871,George W Bush,train
+456,706,Britney Spears,val
+458,3434,Mahmoud Abbas,train
+460,5458,Tony Blair,test
+465,2941,Junichiro Koizumi,train
+469,1933,Gloria Macapagal Arroyo,train
+470,2424,Jason Kidd,train
+472,3430,Mahathir Mohamad,test
+475,1871,George W Bush,train
+476,2288,Jacques Chirac,train
+477,1404,Donald Rumsfeld,val
+478,2288,Jacques Chirac,train
+479,2453,Jean Chretien,train
+480,2514,Jennifer Lopez,val
+481,5458,Tony Blair,test
+483,1892,Gerhard Schroeder,val
+485,3011,Keanu Reeves,train
+488,5458,Tony Blair,test
+489,2332,James Kelly,train
+499,317,Ann Veneman,train
+506,1704,Fidel Castro,train
+509,3202,Laura Bush,train
+513,1964,Gray Davis,train
+521,1892,Gerhard Schroeder,val
+522,2438,Javier Solana,train
+528,2027,Hamid Karzai,train
+529,788,Carlos Moya,train
+534,5458,Tony Blair,test
+536,1047,Colin Powell,train
+537,788,Carlos Moya,train
+539,2288,Jacques Chirac,train
+541,1047,Colin Powell,train
+542,2332,James Kelly,train
+543,1404,Donald Rumsfeld,val
+545,2941,Junichiro Koizumi,train
+547,1871,George W Bush,train
+550,3202,Laura Bush,train
+551,1047,Colin Powell,train
+552,1383,Dominique de Villepin,train
+555,2941,Junichiro Koizumi,train
+556,5441,Tommy Franks,train
+558,1871,George W Bush,train
+559,2682,John Ashcroft,train
+561,5406,Tom Cruise,train
+563,2507,Jennifer Capriati,test
+569,2043,Hans Blix,train
+573,1871,George W Bush,train
+577,2750,John Paul II,val
+581,4572,Ricardo Lagos,train
+582,373,Ariel Sharon,train
+587,3202,Laura Bush,train
+588,2941,Junichiro Koizumi,train
+593,3351,Lleyton Hewitt,val
+598,2332,James Kelly,train
+599,3947,Mohammed Al-Douri,train
+601,5230,Taha Yassin Ramadan,test
+602,2021,Halle Berry,test
+604,2688,John Bolton,train
+609,1047,Colin Powell,train
+611,4057,Nestor Kirchner,train
+613,4572,Ricardo Lagos,train
+615,3127,Kofi Annan,train
+617,1993,Guillermo Coria,train
+620,291,Andy Roddick,train
+622,2920,Julianne Moore,train
+623,223,Amelie Mauresmo,train
+624,1404,Donald Rumsfeld,val
+626,1047,Colin Powell,train
+628,4833,Rubens Barrichello,train
+631,1871,George W Bush,train
+635,3704,Megawati Sukarnoputri,train
+638,2175,Hugo Chavez,train
+648,1933,Gloria Macapagal Arroyo,train
+657,2438,Javier Solana,train
+663,2175,Hugo Chavez,train
+666,538,Bill Gates,test
+668,1871,George W Bush,train
+669,2941,Junichiro Koizumi,train
+671,3351,Lleyton Hewitt,val
+673,3127,Kofi Annan,train
+676,2922,Julie Gerberding,val
+678,1892,Gerhard Schroeder,val
+680,5039,Silvio Berlusconi,test
+683,417,Atal Bihari Vajpayee,train
+688,2510,Jennifer Garner,train
+689,1871,George W Bush,train
+690,4289,Paul Wolfowitz,test
+691,4833,Rubens Barrichello,train
+693,1047,Colin Powell,train
+694,385,Arnold Schwarzenegger,val
+696,1871,George W Bush,train
+697,5536,Venus Williams,train
+701,1871,George W Bush,train
+710,127,Alejandro Toledo,train
+714,5569,Vladimir Putin,train
+716,2846,Jose Maria Aznar,test
+717,5569,Vladimir Putin,train
+723,2155,Howard Dean,train
+724,2680,John Allen Muhammad,train
+726,1933,Gloria Macapagal Arroyo,train
+734,2682,John Ashcroft,train
+735,1866,George Robertson,train
+736,5659,Winona Ryder,test
+738,1047,Colin Powell,train
+739,1871,George W Bush,train
+742,1482,Edmund Stoiber,test
+745,4403,Pierce Brosnan,train
+751,5458,Tony Blair,test
+752,4003,Nancy Pelosi,train
+753,1871,George W Bush,train
+755,5363,Tim Henman,train
+757,1945,Gordon Brown,train
+758,1871,George W Bush,train
+760,210,Alvaro Uribe,train
+762,1871,George W Bush,train
+764,2175,Hugo Chavez,train
+767,2332,James Kelly,train
+770,2279,Jackie Chan,train
+773,786,Carlos Menem,val
+776,4551,Recep Tayyip Erdogan,test
+780,3401,Luiz Inacio Lula da Silva,test
+781,3941,Mohammad Khatami,train
+784,1482,Edmund Stoiber,test
+793,2514,Jennifer Lopez,val
+795,4592,Richard Gephardt,val
+796,4566,Renee Zellweger,train
+797,4333,Pete Sampras,train
+799,1871,George W Bush,train
+801,788,Carlos Moya,train
+806,1871,George W Bush,train
+808,1871,George W Bush,train
+811,4327,Pervez Musharraf,train
+813,786,Carlos Menem,val
+814,1871,George W Bush,train
+819,2506,Jennifer Aniston,train
+820,1871,George W Bush,train
+824,5458,Tony Blair,test
+827,2027,Hamid Karzai,train
+828,1933,Gloria Macapagal Arroyo,train
+832,2175,Hugo Chavez,train
+834,2021,Halle Berry,test
+835,248,Andre Agassi,train
+836,1404,Donald Rumsfeld,val
+837,4063,Nicanor Duarte Frutos,train
+840,385,Arnold Schwarzenegger,val
+841,3767,Michael Jackson,train
+843,1871,George W Bush,train
+846,4572,Ricardo Lagos,train
+856,5252,Tang Jiaxuan,test
+861,385,Arnold Schwarzenegger,val
+864,531,Bill Clinton,train
+870,5363,Tim Henman,train
+871,4003,Nancy Pelosi,train
+872,2155,Howard Dean,train
+881,1871,George W Bush,train
+883,373,Ariel Sharon,train
+885,2460,Jean-David Levitte,train
+888,2043,Hans Blix,train
+893,417,Atal Bihari Vajpayee,train
+900,1892,Gerhard Schroeder,val
+903,531,Bill Clinton,train
+905,1871,George W Bush,train
+907,4089,Nicole Kidman,train
+908,4241,Paul Bremer,train
+913,2276,Jack Straw,train
+918,1871,George W Bush,train
+927,2307,James Blake,val
+932,1871,George W Bush,train
+935,3327,Lindsay Davenport,train
+937,3202,Laura Bush,train
+940,52,Adrien Brody,train
+944,1059,Condoleezza Rice,val
+949,210,Alvaro Uribe,train
+952,2288,Jacques Chirac,train
+953,1871,George W Bush,train
+955,373,Ariel Sharon,train
+956,4833,Rubens Barrichello,train
+957,5413,Tom Hanks,val
+962,3794,Michael Schumacher,train
+964,52,Adrien Brody,train
+967,1047,Colin Powell,train
+969,248,Andre Agassi,train
+970,2514,Jennifer Lopez,val
+972,5230,Taha Yassin Ramadan,test
+973,3166,Lance Armstrong,test
+974,5448,Tommy Thompson,train
+975,1059,Condoleezza Rice,val
+977,2828,Joschka Fischer,train
+979,1207,David Beckham,train
+980,1252,David Nalbandian,test
+989,5408,Tom Daschle,train
+990,1866,George Robertson,train
+991,20,Abdullah Gul,train
+992,3401,Luiz Inacio Lula da Silva,test
+995,5428,Tom Ridge,test
+999,5408,Tom Daschle,train
+1010,5481,Trent Lott,val
+1011,5458,Tony Blair,test
+1012,3704,Megawati Sukarnoputri,train
+1016,5441,Tommy Franks,train
+1019,4063,Nicanor Duarte Frutos,train
+1020,3166,Lance Armstrong,test
+1021,1871,George W Bush,train
+1024,1047,Colin Powell,train
+1026,3351,Lleyton Hewitt,val
+1028,5569,Vladimir Putin,train
+1031,2828,Joschka Fischer,train
+1033,1871,George W Bush,train
+1040,2659,Joe Lieberman,train
+1042,1871,George W Bush,train
+1045,1871,George W Bush,train
+1046,1871,George W Bush,train
+1048,5458,Tony Blair,test
+1054,304,Angelina Jolie,train
+1055,5408,Tom Daschle,train
+1057,385,Arnold Schwarzenegger,val
+1071,2688,John Bolton,train
+1073,5428,Tom Ridge,test
+1077,1347,Dick Cheney,train
+1081,2510,Jennifer Garner,train
+1087,2199,Ian Thorpe,train
+1088,1871,George W Bush,train
+1094,1871,George W Bush,train
+1105,373,Ariel Sharon,train
+1107,2507,Jennifer Capriati,test
+1113,531,Bill Clinton,train
+1114,3166,Lance Armstrong,test
+1115,5569,Vladimir Putin,train
+1116,1383,Dominique de Villepin,train
+1118,1404,Donald Rumsfeld,val
+1120,4566,Renee Zellweger,train
+1121,5039,Silvio Berlusconi,test
+1122,5704,Yoriko Kawaguchi,train
+1123,2288,Jacques Chirac,train
+1125,2175,Hugo Chavez,train
+1129,52,Adrien Brody,train
+1136,4773,Roh Moo-hyun,train
+1137,3704,Megawati Sukarnoputri,train
+1138,1404,Donald Rumsfeld,val
+1139,2453,Jean Chretien,train
+1141,4241,Paul Bremer,train
+1143,1047,Colin Powell,train
+1153,5458,Tony Blair,test
+1157,3982,Muhammad Ali,train
+1158,5605,Wen Jiabao,train
+1161,1871,George W Bush,train
+1165,5230,Taha Yassin Ramadan,test
+1166,4242,Paul Burrell,train
+1170,5413,Tom Hanks,val
+1172,127,Alejandro Toledo,train
+1180,223,Amelie Mauresmo,train
+1183,1871,George W Bush,train
+1184,2288,Jacques Chirac,train
+1185,2276,Jack Straw,train
+1186,1047,Colin Powell,train
+1187,5441,Tommy Franks,train
+1192,1892,Gerhard Schroeder,val
+1194,4963,Serena Williams,val
+1196,2659,Joe Lieberman,train
+1205,373,Ariel Sharon,train
+1211,2043,Hans Blix,train
+1213,5458,Tony Blair,test
+1234,2506,Jennifer Aniston,train
+1236,560,Bill Simon,train
+1238,1940,Gonzalo Sanchez de Lozada,train
+1242,5458,Tony Blair,test
+1246,2507,Jennifer Capriati,test
+1250,5408,Tom Daschle,train
+1257,2438,Javier Solana,train
+1262,2460,Jean-David Levitte,train
+1267,2941,Junichiro Koizumi,train
+1269,5408,Tom Daschle,train
+1274,5065,Spencer Abraham,train
+1275,1993,Guillermo Coria,train
+1279,2941,Junichiro Koizumi,train
+1280,2510,Jennifer Garner,train
+1282,2175,Hugo Chavez,train
+1283,1866,George Robertson,train
+1284,2453,Jean Chretien,train
+1285,1933,Gloria Macapagal Arroyo,train
+1286,2477,Jeb Bush,train
+1289,3767,Michael Jackson,train
+1292,1047,Colin Powell,train
+1304,1047,Colin Powell,train
+1308,1892,Gerhard Schroeder,val
+1310,1047,Colin Powell,train
+1311,4963,Serena Williams,val
+1320,1047,Colin Powell,train
+1324,321,Anna Kournikova,val
+1326,3127,Kofi Annan,train
+1331,5458,Tony Blair,test
+1337,210,Alvaro Uribe,train
+1338,248,Andre Agassi,train
+1339,385,Arnold Schwarzenegger,val
+1347,2514,Jennifer Lopez,val
+1348,2570,Jiang Zemin,test
+1349,2290,Jacques Rogge,test
+1350,5065,Spencer Abraham,train
+1353,5704,Yoriko Kawaguchi,train
+1356,2768,John Snow,train
+1364,1404,Donald Rumsfeld,val
+1366,5354,Tiger Woods,train
+1367,786,Carlos Menem,val
+1371,4456,Queen Elizabeth II,train
+1375,3737,Michael Bloomberg,train
+1377,127,Alejandro Toledo,train
+1378,1871,George W Bush,train
+1379,1404,Donald Rumsfeld,val
+1380,3704,Megawati Sukarnoputri,train
+1384,2438,Javier Solana,train
+1388,304,Angelina Jolie,train
+1390,4241,Paul Bremer,train
+1392,223,Amelie Mauresmo,train
+1396,1933,Gloria Macapagal Arroyo,train
+1397,2453,Jean Chretien,train
+1400,1047,Colin Powell,train
+1401,1871,George W Bush,train
+1402,2570,Jiang Zemin,test
+1403,1871,George W Bush,train
+1405,786,Carlos Menem,val
+1407,1871,George W Bush,train
+1408,4012,Naomi Watts,test
+1412,5541,Vicente Fox,train
+1413,1047,Colin Powell,train
+1415,1871,George W Bush,train
+1416,4551,Recep Tayyip Erdogan,test
+1417,1207,David Beckham,train
+1418,3401,Luiz Inacio Lula da Silva,test
+1419,2288,Jacques Chirac,train
+1421,3704,Megawati Sukarnoputri,train
+1422,5536,Venus Williams,train
+1424,1871,George W Bush,train
+1426,1871,George W Bush,train
+1429,1404,Donald Rumsfeld,val
+1436,3434,Mahmoud Abbas,train
+1441,2288,Jacques Chirac,train
+1442,1871,George W Bush,train
+1444,317,Ann Veneman,train
+1448,4867,Saddam Hussein,train
+1453,1892,Gerhard Schroeder,val
+1457,3351,Lleyton Hewitt,val
+1463,1059,Condoleezza Rice,val
+1465,2175,Hugo Chavez,train
+1467,1404,Donald Rumsfeld,val
+1472,3351,Lleyton Hewitt,val
+1473,20,Abdullah Gul,train
+1475,1047,Colin Powell,train
+1476,2688,John Bolton,train
+1477,4333,Pete Sampras,train
+1478,2682,John Ashcroft,train
+1479,1993,Guillermo Coria,train
+1485,3327,Lindsay Davenport,train
+1487,223,Amelie Mauresmo,train
+1488,1871,George W Bush,train
+1493,5039,Silvio Berlusconi,test
+1494,5569,Vladimir Putin,train
+1496,4867,Saddam Hussein,train
+1498,5458,Tony Blair,test
+1502,1047,Colin Powell,train
+1504,2175,Hugo Chavez,train
+1505,1871,George W Bush,train
+1508,5583,Walter Mondale,val
+1509,5541,Vicente Fox,train
+1511,4963,Serena Williams,val
+1512,5458,Tony Blair,test
+1513,2175,Hugo Chavez,train
+1516,304,Angelina Jolie,train
+1519,1871,George W Bush,train
+1520,1207,David Beckham,train
+1522,3127,Kofi Annan,train
+1523,2506,Jennifer Aniston,train
+1527,5583,Walter Mondale,val
+1529,417,Atal Bihari Vajpayee,train
+1530,2768,John Snow,train
+1531,1047,Colin Powell,train
+1532,5458,Tony Blair,test
+1537,5363,Tim Henman,train
+1540,1059,Condoleezza Rice,val
+1542,1871,George W Bush,train
+1546,1404,Donald Rumsfeld,val
+1547,4003,Nancy Pelosi,train
+1548,2506,Jennifer Aniston,train
+1552,1207,David Beckham,train
+1559,2332,James Kelly,train
+1564,4963,Serena Williams,val
+1565,1871,George W Bush,train
+1567,5541,Vicente Fox,train
+1569,2307,James Blake,val
+1570,5541,Vicente Fox,train
+1571,1207,David Beckham,train
+1575,2570,Jiang Zemin,test
+1581,3704,Megawati Sukarnoputri,train
+1582,1047,Colin Powell,train
+1584,210,Alvaro Uribe,train
+1585,5458,Tony Blair,test
+1586,1047,Colin Powell,train
+1591,373,Ariel Sharon,train
+1599,1892,Gerhard Schroeder,val
+1601,3566,Mark Philippoussis,val
+1607,5659,Winona Ryder,test
+1608,373,Ariel Sharon,train
+1611,5363,Tim Henman,train
+1612,52,Adrien Brody,train
+1616,3127,Kofi Annan,train
+1619,1404,Donald Rumsfeld,val
+1622,1871,George W Bush,train
+1623,1933,Gloria Macapagal Arroyo,train
+1626,4572,Ricardo Lagos,train
+1629,1871,George W Bush,train
+1633,317,Ann Veneman,train
+1640,4187,Paradorn Srichaphan,train
+1641,20,Abdullah Gul,train
+1643,2846,Jose Maria Aznar,test
+1644,2746,John Negroponte,train
+1649,385,Arnold Schwarzenegger,val
+1652,2210,Igor Ivanov,test
+1655,1047,Colin Powell,train
+1659,5569,Vladimir Putin,train
+1661,2941,Junichiro Koizumi,train
+1662,223,Amelie Mauresmo,train
+1667,2941,Junichiro Koizumi,train
+1668,1871,George W Bush,train
+1673,3091,Kim Clijsters,train
+1687,4551,Recep Tayyip Erdogan,test
+1691,2027,Hamid Karzai,train
+1693,1871,George W Bush,train
+1696,2175,Hugo Chavez,train
+1698,1871,George W Bush,train
+1702,2276,Jack Straw,train
+1708,1404,Donald Rumsfeld,val
+1709,2688,John Bolton,train
+1715,549,Bill McBride,train
+1719,4836,Rudolph Giuliani,train
+1723,2043,Hans Blix,train
+1727,5536,Venus Williams,train
+1728,1047,Colin Powell,train
+1736,560,Bill Simon,train
+1737,3941,Mohammad Khatami,train
+1739,4333,Pete Sampras,train
+1741,2746,John Negroponte,train
+1742,3383,Lucio Gutierrez,train
+1745,5458,Tony Blair,test
+1750,3401,Luiz Inacio Lula da Silva,test
+1754,1871,George W Bush,train
+1757,1964,Gray Davis,train
+1758,2021,Halle Berry,test
+1759,4773,Roh Moo-hyun,train
+1761,2155,Howard Dean,train
+1762,4456,Queen Elizabeth II,train
+1764,4003,Nancy Pelosi,train
+1767,3401,Luiz Inacio Lula da Silva,test
+1768,3767,Michael Jackson,train
+1770,223,Amelie Mauresmo,train
+1771,3947,Mohammed Al-Douri,train
+1785,1047,Colin Powell,train
+1786,5039,Silvio Berlusconi,test
+1788,1933,Gloria Macapagal Arroyo,train
+1789,5704,Yoriko Kawaguchi,train
+1790,1964,Gray Davis,train
+1795,2453,Jean Chretien,train
+1796,1871,George W Bush,train
+1802,4089,Nicole Kidman,train
+1805,4867,Saddam Hussein,train
+1814,5704,Yoriko Kawaguchi,train
+1815,2746,John Negroponte,train
+1817,1871,George W Bush,train
+1818,5541,Vicente Fox,train
+1819,2453,Jean Chretien,train
+1827,3982,Muhammad Ali,train
+1829,5065,Spencer Abraham,train
+1837,2424,Jason Kidd,train
+1847,1047,Colin Powell,train
+1854,1047,Colin Powell,train
+1856,3127,Kofi Annan,train
+1859,1871,George W Bush,train
+1860,2570,Jiang Zemin,test
+1866,5458,Tony Blair,test
+1867,1487,Eduardo Duhalde,test
+1871,1871,George W Bush,train
+1874,1871,George W Bush,train
+1876,2332,James Kelly,train
+1882,5408,Tom Daschle,train
+1883,1892,Gerhard Schroeder,val
+1887,2768,John Snow,train
+1888,127,Alejandro Toledo,train
+1891,1404,Donald Rumsfeld,val
+1894,4836,Rudolph Giuliani,train
+1896,248,Andre Agassi,train
+1897,1871,George W Bush,train
+1900,1404,Donald Rumsfeld,val
+1901,5039,Silvio Berlusconi,test
+1904,385,Arnold Schwarzenegger,val
+1909,2424,Jason Kidd,train
+1910,1047,Colin Powell,train
+1913,2288,Jacques Chirac,train
+1915,1047,Colin Powell,train
+1916,373,Ariel Sharon,train
+1923,560,Bill Simon,train
+1925,1871,George W Bush,train
+1928,1993,Guillermo Coria,train
+1930,2725,John Kerry,test
+1932,1404,Donald Rumsfeld,val
+1933,2721,John Howard,val
+1934,3202,Laura Bush,train
+1937,2043,Hans Blix,train
+1938,4606,Richard Myers,train
+1941,3947,Mohammed Al-Douri,train
+1942,2768,John Snow,train
+1943,4012,Naomi Watts,test
+1944,1871,George W Bush,train
+1945,5569,Vladimir Putin,train
+1948,2131,Hillary Clinton,train
+1951,5458,Tony Blair,test
+1952,531,Bill Clinton,train
+1953,4289,Paul Wolfowitz,test
+1957,4187,Paradorn Srichaphan,train
+1961,1871,George W Bush,train
+1962,2452,Jean Charest,train
+1963,4836,Rudolph Giuliani,train
+1967,1993,Guillermo Coria,train
+1968,1871,George W Bush,train
+1969,1047,Colin Powell,train
+1974,4833,Rubens Barrichello,train
+1979,2746,John Negroponte,train
+1980,5458,Tony Blair,test
+1982,2276,Jack Straw,train
+1983,5458,Tony Blair,test
+1986,2746,John Negroponte,train
+1995,210,Alvaro Uribe,train
+1998,1945,Gordon Brown,train
+2001,1871,George W Bush,train
+2004,1945,Gordon Brown,train
+2009,210,Alvaro Uribe,train
+2013,1047,Colin Powell,train
+2019,4566,Renee Zellweger,train
+2022,20,Abdullah Gul,train
+2024,5039,Silvio Berlusconi,test
+2027,4606,Richard Myers,train
+2031,373,Ariel Sharon,train
+2037,2507,Jennifer Capriati,test
+2044,3127,Kofi Annan,train
+2048,373,Ariel Sharon,train
+2058,1892,Gerhard Schroeder,val
+2063,1892,Gerhard Schroeder,val
+2065,2725,John Kerry,test
+2069,5354,Tiger Woods,train
+2071,3401,Luiz Inacio Lula da Silva,test
+2072,2828,Joschka Fischer,train
+2073,3351,Lleyton Hewitt,val
+2074,5354,Tiger Woods,train
+2075,1404,Donald Rumsfeld,val
+2077,1252,David Nalbandian,test
+2080,3401,Luiz Inacio Lula da Silva,test
+2082,1871,George W Bush,train
+2087,4403,Pierce Brosnan,train
+2089,1404,Donald Rumsfeld,val
+2096,531,Bill Clinton,train
+2100,1993,Guillermo Coria,train
+2102,3704,Megawati Sukarnoputri,train
+2107,1945,Gordon Brown,train
+2108,2452,Jean Charest,train
+2110,5569,Vladimir Putin,train
+2117,1964,Gray Davis,train
+2123,1993,Guillermo Coria,train
+2124,1871,George W Bush,train
+2132,1871,George W Bush,train
+2133,4572,Ricardo Lagos,train
+2134,1047,Colin Powell,train
+2135,1892,Gerhard Schroeder,val
+2136,4963,Serena Williams,val
+2144,2027,Hamid Karzai,train
+2145,4773,Roh Moo-hyun,train
+2147,2682,John Ashcroft,train
+2152,127,Alejandro Toledo,train
+2153,1871,George W Bush,train
+2156,1871,George W Bush,train
+2157,2506,Jennifer Aniston,train
+2159,876,Charles Moose,test
+2160,1871,George W Bush,train
+2163,1871,George W Bush,train
+2169,2210,Igor Ivanov,test
+2175,2941,Junichiro Koizumi,train
+2176,2453,Jean Chretien,train
+2182,2276,Jack Straw,train
+2186,5541,Vicente Fox,train
+2188,1871,George W Bush,train
+2189,1871,George W Bush,train
+2190,1871,George W Bush,train
+2192,2721,John Howard,val
+2194,4057,Nestor Kirchner,train
+2195,4241,Paul Bremer,train
+2197,1047,Colin Powell,train
+2201,5458,Tony Blair,test
+2204,1047,Colin Powell,train
+2207,5583,Walter Mondale,val
+2208,1871,George W Bush,train
+2210,1047,Colin Powell,train
+2214,3704,Megawati Sukarnoputri,train
+2217,786,Carlos Menem,val
+2218,2884,Juan Carlos Ferrero,train
+2227,1047,Colin Powell,train
+2228,2438,Javier Solana,train
+2231,1854,George HW Bush,train
+2233,2920,Julianne Moore,train
+2234,210,Alvaro Uribe,train
+2235,3728,Meryl Streep,train
+2236,1404,Donald Rumsfeld,val
+2246,2155,Howard Dean,train
+2252,5252,Tang Jiaxuan,test
+2260,1404,Donald Rumsfeld,val
+2261,3202,Laura Bush,train
+2265,1871,George W Bush,train
+2268,1404,Donald Rumsfeld,val
+2281,2507,Jennifer Capriati,test
+2288,1383,Dominique de Villepin,train
+2293,1993,Guillermo Coria,train
+2294,4592,Richard Gephardt,val
+2301,1871,George W Bush,train
+2303,2623,Jiri Novak,train
+2308,2460,Jean-David Levitte,train
+2309,5448,Tommy Thompson,train
+2311,370,Ari Fleischer,train
+2313,210,Alvaro Uribe,train
+2314,4878,Salma Hayek,val
+2316,2307,James Blake,val
+2318,1383,Dominique de Villepin,train
+2319,538,Bill Gates,test
+2322,1871,George W Bush,train
+2324,1047,Colin Powell,train
+2326,1892,Gerhard Schroeder,val
+2327,2288,Jacques Chirac,train
+2329,1854,George HW Bush,train
+2331,1871,George W Bush,train
+2332,2276,Jack Straw,train
+2340,4089,Nicole Kidman,train
+2343,4333,Pete Sampras,train
+2349,2155,Howard Dean,train
+2350,3383,Lucio Gutierrez,train
+2352,1871,George W Bush,train
+2364,1871,George W Bush,train
+2370,1871,George W Bush,train
+2373,373,Ariel Sharon,train
+2374,4963,Serena Williams,val
+2375,20,Abdullah Gul,train
+2377,1871,George W Bush,train
+2380,1871,George W Bush,train
+2381,3704,Megawati Sukarnoputri,train
+2391,5428,Tom Ridge,test
+2393,127,Alejandro Toledo,train
+2395,3327,Lindsay Davenport,train
+2408,1047,Colin Powell,train
+2410,1940,Gonzalo Sanchez de Lozada,train
+2413,1933,Gloria Macapagal Arroyo,train
+2415,1871,George W Bush,train
+2416,786,Carlos Menem,val
+2420,3704,Megawati Sukarnoputri,train
+2423,2307,James Blake,val
+2427,1404,Donald Rumsfeld,val
+2430,1404,Donald Rumsfeld,val
+2433,1892,Gerhard Schroeder,val
+2435,3202,Laura Bush,train
+2436,1871,George W Bush,train
+2441,1047,Colin Powell,train
+2444,3728,Meryl Streep,train
+2446,4606,Richard Myers,train
+2447,5039,Silvio Berlusconi,test
+2450,2175,Hugo Chavez,train
+2451,3351,Lleyton Hewitt,val
+2452,373,Ariel Sharon,train
+2456,2682,John Ashcroft,train
+2457,3127,Kofi Annan,train
+2458,3401,Luiz Inacio Lula da Silva,test
+2459,4187,Paradorn Srichaphan,train
+2460,4012,Naomi Watts,test
+2466,1059,Condoleezza Rice,val
+2468,4003,Nancy Pelosi,train
+2476,5569,Vladimir Putin,train
+2480,1871,George W Bush,train
+2487,2514,Jennifer Lopez,val
+2494,1704,Fidel Castro,train
+2504,1871,George W Bush,train
+2507,1871,George W Bush,train
+2509,5481,Trent Lott,val
+2514,1871,George W Bush,train
+2516,3401,Luiz Inacio Lula da Silva,test
+2519,4057,Nestor Kirchner,train
+2522,2199,Ian Thorpe,train
+2523,3327,Lindsay Davenport,train
+2526,4572,Ricardo Lagos,train
+2531,3947,Mohammed Al-Douri,train
+2532,3351,Lleyton Hewitt,val
+2533,2175,Hugo Chavez,train
+2536,1047,Colin Powell,train
+2539,4057,Nestor Kirchner,train
+2543,210,Alvaro Uribe,train
+2547,1871,George W Bush,train
+2548,210,Alvaro Uribe,train
+2549,291,Andy Roddick,train
+2552,1047,Colin Powell,train
+2553,1871,George W Bush,train
+2554,1047,Colin Powell,train
+2555,127,Alejandro Toledo,train
+2558,2682,John Ashcroft,train
+2562,5039,Silvio Berlusconi,test
+2573,3401,Luiz Inacio Lula da Silva,test
+2578,4551,Recep Tayyip Erdogan,test
+2579,4572,Ricardo Lagos,train
+2580,317,Ann Veneman,train
+2582,4878,Salma Hayek,val
+2584,2570,Jiang Zemin,test
+2585,5065,Spencer Abraham,train
+2586,4089,Nicole Kidman,train
+2587,1871,George W Bush,train
+2589,1871,George W Bush,train
+2595,3401,Luiz Inacio Lula da Silva,test
+2596,2510,Jennifer Garner,train
+2599,4773,Roh Moo-hyun,train
+2606,1047,Colin Powell,train
+2615,1047,Colin Powell,train
+2616,2453,Jean Chretien,train
+2618,3011,Keanu Reeves,train
+2619,2941,Junichiro Koizumi,train
+2622,5605,Wen Jiabao,train
+2623,538,Bill Gates,test
+2624,385,Arnold Schwarzenegger,val
+2627,1871,George W Bush,train
+2630,788,Carlos Moya,train
+2631,2021,Halle Berry,test
+2632,4566,Renee Zellweger,train
+2635,3704,Megawati Sukarnoputri,train
+2636,5428,Tom Ridge,test
+2638,1252,David Nalbandian,test
+2639,4836,Rudolph Giuliani,train
+2642,1404,Donald Rumsfeld,val
+2645,5659,Winona Ryder,test
+2653,4867,Saddam Hussein,train
+2654,1940,Gonzalo Sanchez de Lozada,train
+2655,4551,Recep Tayyip Erdogan,test
+2662,1871,George W Bush,train
+2663,1047,Colin Powell,train
+2666,1871,George W Bush,train
+2668,1047,Colin Powell,train
+2671,1047,Colin Powell,train
+2673,3127,Kofi Annan,train
+2675,2659,Joe Lieberman,train
+2676,5569,Vladimir Putin,train
+2677,1871,George W Bush,train
+2678,5569,Vladimir Putin,train
+2679,5659,Winona Ryder,test
+2681,3202,Laura Bush,train
+2683,2623,Jiri Novak,train
+2687,2043,Hans Blix,train
+2688,1404,Donald Rumsfeld,val
+2690,210,Alvaro Uribe,train
+2692,3351,Lleyton Hewitt,val
+2694,2659,Joe Lieberman,train
+2697,1892,Gerhard Schroeder,val
+2705,1871,George W Bush,train
+2706,127,Alejandro Toledo,train
+2708,4867,Saddam Hussein,train
+2711,2043,Hans Blix,train
+2712,1871,George W Bush,train
+2713,3794,Michael Schumacher,train
+2714,1993,Guillermo Coria,train
+2720,210,Alvaro Uribe,train
+2722,1047,Colin Powell,train
+2726,321,Anna Kournikova,val
+2727,2175,Hugo Chavez,train
+2729,210,Alvaro Uribe,train
+2731,2941,Junichiro Koizumi,train
+2733,2452,Jean Charest,train
+2734,1871,George W Bush,train
+2736,1252,David Nalbandian,test
+2740,1871,George W Bush,train
+2741,2155,Howard Dean,train
+2749,3202,Laura Bush,train
+2755,3091,Kim Clijsters,train
+2759,291,Andy Roddick,train
+2761,2507,Jennifer Capriati,test
+2768,2682,John Ashcroft,train
+2771,4867,Saddam Hussein,train
+2774,1047,Colin Powell,train
+2778,223,Amelie Mauresmo,train
+2779,2210,Igor Ivanov,test
+2780,1347,Dick Cheney,train
+2781,2175,Hugo Chavez,train
+2783,4003,Nancy Pelosi,train
+2787,3383,Lucio Gutierrez,train
+2789,248,Andre Agassi,train
+2790,876,Charles Moose,test
+2792,1871,George W Bush,train
+2793,4187,Paradorn Srichaphan,train
+2797,3982,Muhammad Ali,train
+2799,3202,Laura Bush,train
+2801,5458,Tony Blair,test
+2803,3202,Laura Bush,train
+2804,2941,Junichiro Koizumi,train
+2805,1047,Colin Powell,train
+2806,1871,George W Bush,train
+2807,3351,Lleyton Hewitt,val
+2815,876,Charles Moose,test
+2820,2043,Hans Blix,train
+2821,2570,Jiang Zemin,test
+2825,4057,Nestor Kirchner,train
+2828,4327,Pervez Musharraf,train
+2833,373,Ariel Sharon,train
+2835,1871,George W Bush,train
+2841,1047,Colin Powell,train
+2844,3327,Lindsay Davenport,train
+2847,2725,John Kerry,test
+2849,4187,Paradorn Srichaphan,train
+2850,5230,Taha Yassin Ramadan,test
+2861,1047,Colin Powell,train
+2862,3885,Mike Weir,train
+2865,5039,Silvio Berlusconi,test
+2868,3704,Megawati Sukarnoputri,train
+2870,3947,Mohammed Al-Douri,train
+2871,3434,Mahmoud Abbas,train
+2879,1047,Colin Powell,train
+2882,3794,Michael Schumacher,train
+2885,1871,George W Bush,train
+2886,1047,Colin Powell,train
+2887,1871,George W Bush,train
+2889,4456,Queen Elizabeth II,train
+2894,4089,Nicole Kidman,train
+2897,4566,Renee Zellweger,train
+2900,5481,Trent Lott,val
+2901,248,Andre Agassi,train
+2902,1871,George W Bush,train
+2905,1404,Donald Rumsfeld,val
+2906,3127,Kofi Annan,train
+2913,1207,David Beckham,train
+2914,4089,Nicole Kidman,train
+2915,20,Abdullah Gul,train
+2924,1871,George W Bush,train
+2925,1933,Gloria Macapagal Arroyo,train
+2928,2922,Julie Gerberding,val
+2934,2941,Junichiro Koizumi,train
+2936,417,Atal Bihari Vajpayee,train
+2937,1892,Gerhard Schroeder,val
+2940,4551,Recep Tayyip Erdogan,test
+2955,5406,Tom Cruise,train
+2961,2623,Jiri Novak,train
+2962,3728,Meryl Streep,train
+2964,2027,Hamid Karzai,train
+2965,1047,Colin Powell,train
+2966,3401,Luiz Inacio Lula da Silva,test
+2969,5605,Wen Jiabao,train
+2973,1892,Gerhard Schroeder,val
+2979,4972,Sergey Lavrov,train
+2980,373,Ariel Sharon,train
+2984,876,Charles Moose,test
+2988,1404,Donald Rumsfeld,val
+2991,52,Adrien Brody,train
+2992,223,Amelie Mauresmo,train
+2994,5363,Tim Henman,train
+2995,1871,George W Bush,train
+3000,5458,Tony Blair,test
+3004,1871,George W Bush,train
+3012,2043,Hans Blix,train
+3014,1854,George HW Bush,train
+3019,5413,Tom Hanks,val
+3020,1892,Gerhard Schroeder,val
+3027,2175,Hugo Chavez,train
+3028,1871,George W Bush,train
+3030,20,Abdullah Gul,train
+3033,4551,Recep Tayyip Erdogan,test
+3039,1871,George W Bush,train
+3047,1871,George W Bush,train
+3054,5458,Tony Blair,test
+3055,1404,Donald Rumsfeld,val
+3058,2680,John Allen Muhammad,train
+3059,1871,George W Bush,train
+3060,2570,Jiang Zemin,test
+3062,1047,Colin Powell,train
+3064,5569,Vladimir Putin,train
+3069,2768,John Snow,train
+3070,1047,Colin Powell,train
+3072,1404,Donald Rumsfeld,val
+3074,210,Alvaro Uribe,train
+3076,20,Abdullah Gul,train
+3081,1383,Dominique de Villepin,train
+3084,321,Anna Kournikova,val
+3085,2530,Jeremy Greenstock,train
+3086,2530,Jeremy Greenstock,train
+3087,1871,George W Bush,train
+3090,1047,Colin Powell,train
+3095,4057,Nestor Kirchner,train
+3097,3127,Kofi Annan,train
+3098,373,Ariel Sharon,train
+3100,788,Carlos Moya,train
+3106,1047,Colin Powell,train
+3109,5408,Tom Daschle,train
+3110,3202,Laura Bush,train
+3119,3351,Lleyton Hewitt,val
+3122,4057,Nestor Kirchner,train
+3123,876,Charles Moose,test
+3128,2846,Jose Maria Aznar,test
+3130,2680,John Allen Muhammad,train
+3131,4963,Serena Williams,val
+3133,1047,Colin Powell,train
+3134,3434,Mahmoud Abbas,train
+3138,1871,George W Bush,train
+3142,3704,Megawati Sukarnoputri,train
+3144,2175,Hugo Chavez,train
+3145,4551,Recep Tayyip Erdogan,test
+3146,5065,Spencer Abraham,train
+3149,2175,Hugo Chavez,train
+3152,786,Carlos Menem,val
+3154,2570,Jiang Zemin,test
+3161,4836,Rudolph Giuliani,train
+3164,5569,Vladimir Putin,train
+3166,2055,Harrison Ford,val
+3169,5413,Tom Hanks,val
+3170,1404,Donald Rumsfeld,val
+3173,1940,Gonzalo Sanchez de Lozada,train
+3181,5569,Vladimir Putin,train
+3186,2163,Hu Jintao,train
+3187,3401,Luiz Inacio Lula da Silva,test
+3203,1404,Donald Rumsfeld,val
+3206,248,Andre Agassi,train
+3207,4063,Nicanor Duarte Frutos,train
+3208,5039,Silvio Berlusconi,test
+3209,2288,Jacques Chirac,train
+3220,2027,Hamid Karzai,train
+3223,2290,Jacques Rogge,test
+3226,2155,Howard Dean,train
+3231,1047,Colin Powell,train
+3233,4572,Ricardo Lagos,train
+3234,1871,George W Bush,train
+3236,1404,Donald Rumsfeld,val
+3239,2623,Jiri Novak,train
+3241,2507,Jennifer Capriati,test
+3242,2682,John Ashcroft,train
+3244,3794,Michael Schumacher,train
+3248,1871,George W Bush,train
+3252,2210,Igor Ivanov,test
+3253,5569,Vladimir Putin,train
+3254,3794,Michael Schumacher,train
+3258,2043,Hans Blix,train
+3264,4593,Richard Gere,val
+3267,5541,Vicente Fox,train
+3270,1383,Dominique de Villepin,train
+3272,223,Amelie Mauresmo,train
+3275,3091,Kim Clijsters,train
+3276,2682,John Ashcroft,train
+3279,52,Adrien Brody,train
+3280,2688,John Bolton,train
+3284,5065,Spencer Abraham,train
+3285,5354,Tiger Woods,train
+3286,1892,Gerhard Schroeder,val
+3287,4003,Nancy Pelosi,train
+3288,210,Alvaro Uribe,train
+3291,1871,George W Bush,train
+3301,2507,Jennifer Capriati,test
+3303,5541,Vicente Fox,train
+3308,2920,Julianne Moore,train
+3313,1047,Colin Powell,train
+3317,4773,Roh Moo-hyun,train
+3318,1047,Colin Powell,train
+3321,2199,Ian Thorpe,train
+3325,1347,Dick Cheney,train
+3327,248,Andre Agassi,train
+3340,52,Adrien Brody,train
+3343,5230,Taha Yassin Ramadan,test
+3344,1871,George W Bush,train
+3345,4089,Nicole Kidman,train
+3348,4241,Paul Bremer,train
+3350,4593,Richard Gere,val
+3356,1207,David Beckham,train
+3357,2175,Hugo Chavez,train
+3358,3704,Megawati Sukarnoputri,train
+3360,2570,Jiang Zemin,test
+3361,2507,Jennifer Capriati,test
+3366,1871,George W Bush,train
+3367,3728,Meryl Streep,train
+3368,5458,Tony Blair,test
+3369,5458,Tony Blair,test
+3379,3091,Kim Clijsters,train
+3386,1404,Donald Rumsfeld,val
+3389,1871,George W Bush,train
+3400,2055,Harrison Ford,val
+3404,1487,Eduardo Duhalde,test
+3405,2920,Julianne Moore,train
+3407,321,Anna Kournikova,val
+3419,1871,George W Bush,train
+3426,1871,George W Bush,train
+3428,4327,Pervez Musharraf,train
+3429,3401,Luiz Inacio Lula da Silva,test
+3431,4057,Nestor Kirchner,train
+3435,5039,Silvio Berlusconi,test
+3436,2175,Hugo Chavez,train
+3444,1871,George W Bush,train
+3448,1871,George W Bush,train
+3449,3202,Laura Bush,train
+3451,1871,George W Bush,train
+3455,5541,Vicente Fox,train
+3459,373,Ariel Sharon,train
+3462,127,Alejandro Toledo,train
+3469,3566,Mark Philippoussis,val
+3471,5458,Tony Blair,test
+3478,127,Alejandro Toledo,train
+3482,2941,Junichiro Koizumi,train
+3485,1871,George W Bush,train
+3488,2453,Jean Chretien,train
+3489,1404,Donald Rumsfeld,val
+3491,5458,Tony Blair,test
+3496,210,Alvaro Uribe,train
+3501,291,Andy Roddick,train
+3502,786,Carlos Menem,val
+3503,4012,Naomi Watts,test
+3504,1871,George W Bush,train
+3505,5406,Tom Cruise,train
+3506,4836,Rudolph Giuliani,train
+3508,531,Bill Clinton,train
+3511,2507,Jennifer Capriati,test
+3512,3127,Kofi Annan,train
+3513,1993,Guillermo Coria,train
+3519,1404,Donald Rumsfeld,val
+3521,5441,Tommy Franks,train
+3527,4963,Serena Williams,val
+3529,3430,Mahathir Mohamad,test
+3530,1871,George W Bush,train
+3531,1871,George W Bush,train
+3534,5448,Tommy Thompson,train
+3535,4972,Sergey Lavrov,train
+3546,5458,Tony Blair,test
+3550,3941,Mohammad Khatami,train
+3554,560,Bill Simon,train
+3555,2288,Jacques Chirac,train
+3556,2746,John Negroponte,train
+3562,1207,David Beckham,train
+3564,4606,Richard Myers,train
+3566,2507,Jennifer Capriati,test
+3568,1404,Donald Rumsfeld,val
+3571,5541,Vicente Fox,train
+3574,2514,Jennifer Lopez,val
+3575,5569,Vladimir Putin,train
+3576,20,Abdullah Gul,train
+3577,5569,Vladimir Putin,train
+3582,4878,Salma Hayek,val
+3583,1871,George W Bush,train
+3589,385,Arnold Schwarzenegger,val
+3591,1871,George W Bush,train
+3594,2027,Hamid Karzai,train
+3605,1207,David Beckham,train
+3609,1871,George W Bush,train
+3612,2922,Julie Gerberding,val
+3615,5569,Vladimir Putin,train
+3616,2682,John Ashcroft,train
+3619,1871,George W Bush,train
+3620,4057,Nestor Kirchner,train
+3621,1404,Donald Rumsfeld,val
+3628,417,Atal Bihari Vajpayee,train
+3633,4242,Paul Burrell,train
+3635,291,Andy Roddick,train
+3636,4057,Nestor Kirchner,train
+3638,2530,Jeremy Greenstock,train
+3639,1871,George W Bush,train
+3642,1047,Colin Powell,train
+3643,3327,Lindsay Davenport,train
+3645,3127,Kofi Annan,train
+3647,2438,Javier Solana,train
+3650,4327,Pervez Musharraf,train
+3654,4242,Paul Burrell,train
+3659,3434,Mahmoud Abbas,train
+3660,2570,Jiang Zemin,test
+3665,2922,Julie Gerberding,val
+3669,1871,George W Bush,train
+3671,2530,Jeremy Greenstock,train
+3680,4606,Richard Myers,train
+3681,2175,Hugo Chavez,train
+3683,2507,Jennifer Capriati,test
+3684,1047,Colin Powell,train
+3686,2506,Jennifer Aniston,train
+3687,1871,George W Bush,train
+3690,5569,Vladimir Putin,train
+3695,321,Anna Kournikova,val
+3698,3166,Lance Armstrong,test
+3702,4333,Pete Sampras,train
+3707,2884,Juan Carlos Ferrero,train
+3711,2514,Jennifer Lopez,val
+3721,531,Bill Clinton,train
+3730,2453,Jean Chretien,train
+3732,549,Bill McBride,train
+3733,1871,George W Bush,train
+3734,2210,Igor Ivanov,test
+3735,1871,George W Bush,train
+3736,5458,Tony Blair,test
+3741,1933,Gloria Macapagal Arroyo,train
+3743,1047,Colin Powell,train
+3750,5659,Winona Ryder,test
+3752,2027,Hamid Karzai,train
+3755,3947,Mohammed Al-Douri,train
+3757,1047,Colin Powell,train
+3761,538,Bill Gates,test
+3762,4333,Pete Sampras,train
+3763,2163,Hu Jintao,train
+3764,1871,George W Bush,train
+3768,4773,Roh Moo-hyun,train
+3769,1871,George W Bush,train
+3772,2276,Jack Straw,train
+3784,2175,Hugo Chavez,train
+3785,2043,Hans Blix,train
+3786,1047,Colin Powell,train
+3789,1871,George W Bush,train
+3795,1993,Guillermo Coria,train
+3796,5408,Tom Daschle,train
+3801,2682,John Ashcroft,train
+3802,1933,Gloria Macapagal Arroyo,train
+3807,5354,Tiger Woods,train
+3808,3982,Muhammad Ali,train
+3811,1252,David Nalbandian,test
+3812,5458,Tony Blair,test
+3818,1871,George W Bush,train
+3819,1892,Gerhard Schroeder,val
+3821,1487,Eduardo Duhalde,test
+3827,2276,Jack Straw,train
+3829,2920,Julianne Moore,train
+3831,1871,George W Bush,train
+3832,1207,David Beckham,train
+3840,5428,Tom Ridge,test
+3842,1854,George HW Bush,train
+3844,2884,Juan Carlos Ferrero,train
+3848,210,Alvaro Uribe,train
+3859,2941,Junichiro Koizumi,train
+3863,20,Abdullah Gul,train
+3864,1871,George W Bush,train
+3866,4593,Richard Gere,val
+3867,5039,Silvio Berlusconi,test
+3869,1047,Colin Powell,train
+3871,1892,Gerhard Schroeder,val
+3873,2682,John Ashcroft,train
+3874,1871,George W Bush,train
+3877,1871,George W Bush,train
+3878,2682,John Ashcroft,train
+3879,5536,Venus Williams,train
+3880,2514,Jennifer Lopez,val
+3881,2721,John Howard,val
+3886,1871,George W Bush,train
+3887,2514,Jennifer Lopez,val
+3888,385,Arnold Schwarzenegger,val
+3896,5065,Spencer Abraham,train
+3897,3885,Mike Weir,train
+3898,3351,Lleyton Hewitt,val
+3902,3327,Lindsay Davenport,train
+3903,3327,Lindsay Davenport,train
+3907,5458,Tony Blair,test
+3917,2027,Hamid Karzai,train
+3921,3566,Mark Philippoussis,val
+3923,1871,George W Bush,train
+3924,1047,Colin Powell,train
+3925,2453,Jean Chretien,train
+3926,1871,George W Bush,train
+3928,2424,Jason Kidd,train
+3931,2725,John Kerry,test
+3932,2920,Julianne Moore,train
+3945,2941,Junichiro Koizumi,train
+3946,1871,George W Bush,train
+3952,2659,Joe Lieberman,train
+3953,1404,Donald Rumsfeld,val
+3954,321,Anna Kournikova,val
+3962,5481,Trent Lott,val
+3967,2452,Jean Charest,train
+3968,1047,Colin Powell,train
+3969,4867,Saddam Hussein,train
+3972,1404,Donald Rumsfeld,val
+3979,4242,Paul Burrell,train
+3984,5354,Tiger Woods,train
+3987,1871,George W Bush,train
+3988,1871,George W Bush,train
+3989,1871,George W Bush,train
+3990,1404,Donald Rumsfeld,val
+3991,1892,Gerhard Schroeder,val
+3992,2688,John Bolton,train
+3994,248,Andre Agassi,train
+3998,1047,Colin Powell,train
+4002,5605,Wen Jiabao,train
+4003,210,Alvaro Uribe,train
+4006,4836,Rudolph Giuliani,train
+4009,5363,Tim Henman,train
+4011,5458,Tony Blair,test
+4014,2290,Jacques Rogge,test
+4018,531,Bill Clinton,train
+4022,1482,Edmund Stoiber,test
+4023,1252,David Nalbandian,test
+4025,2884,Juan Carlos Ferrero,train
+4027,2175,Hugo Chavez,train
+4031,20,Abdullah Gul,train
+4034,5481,Trent Lott,val
+4035,1047,Colin Powell,train
+4038,2746,John Negroponte,train
+4040,5252,Tang Jiaxuan,test
+4041,3351,Lleyton Hewitt,val
+4042,1892,Gerhard Schroeder,val
+4048,2828,Joschka Fischer,train
+4049,2288,Jacques Chirac,train
+4051,1933,Gloria Macapagal Arroyo,train
+4054,2768,John Snow,train
+4057,223,Amelie Mauresmo,train
+4060,2682,John Ashcroft,train
+4061,5458,Tony Blair,test
+4065,1047,Colin Powell,train
+4070,5541,Vicente Fox,train
+4072,2507,Jennifer Capriati,test
+4080,1871,George W Bush,train
+4084,4963,Serena Williams,val
+4086,4089,Nicole Kidman,train
+4089,2043,Hans Blix,train
+4090,4003,Nancy Pelosi,train
+4092,370,Ari Fleischer,train
+4097,1871,George W Bush,train
+4099,3091,Kim Clijsters,train
+4100,1940,Gonzalo Sanchez de Lozada,train
+4101,2043,Hans Blix,train
+4112,4012,Naomi Watts,test
+4120,1871,George W Bush,train
+4121,3401,Luiz Inacio Lula da Silva,test
+4123,3202,Laura Bush,train
+4130,3127,Kofi Annan,train
+4139,2043,Hans Blix,train
+4143,3351,Lleyton Hewitt,val
+4145,3737,Michael Bloomberg,train
+4149,1871,George W Bush,train
+4150,1871,George W Bush,train
+4152,5230,Taha Yassin Ramadan,test
+4154,1871,George W Bush,train
+4155,2682,John Ashcroft,train
+4156,1871,George W Bush,train
+4162,4057,Nestor Kirchner,train
+4163,2510,Jennifer Garner,train
+4164,321,Anna Kournikova,val
+4169,1993,Guillermo Coria,train
+4176,1487,Eduardo Duhalde,test
+4177,2682,John Ashcroft,train
+4178,127,Alejandro Toledo,train
+4181,1871,George W Bush,train
+4186,5458,Tony Blair,test
+4187,2507,Jennifer Capriati,test
+4189,3401,Luiz Inacio Lula da Silva,test
+4192,4551,Recep Tayyip Erdogan,test
+4194,1933,Gloria Macapagal Arroyo,train
+4203,2750,John Paul II,val
+4214,1871,George W Bush,train
+4216,1871,George W Bush,train
+4221,2453,Jean Chretien,train
+4226,3947,Mohammed Al-Douri,train
+4230,5441,Tommy Franks,train
+4232,786,Carlos Menem,val
+4233,5704,Yoriko Kawaguchi,train
+4234,5458,Tony Blair,test
+4237,4593,Richard Gere,val
+4238,1871,George W Bush,train
+4240,2175,Hugo Chavez,train
+4242,2828,Joschka Fischer,train
+4244,3401,Luiz Inacio Lula da Silva,test
+4245,1347,Dick Cheney,train
+4246,223,Amelie Mauresmo,train
+4255,2884,Juan Carlos Ferrero,train
+4261,4241,Paul Bremer,train
+4267,3947,Mohammed Al-Douri,train
+4268,4327,Pervez Musharraf,train
+4269,5458,Tony Blair,test
+4280,417,Atal Bihari Vajpayee,train
+4282,2027,Hamid Karzai,train
+4285,3351,Lleyton Hewitt,val
+4286,4963,Serena Williams,val
+4296,2043,Hans Blix,train
+4297,2507,Jennifer Capriati,test
+4298,706,Britney Spears,val
+4299,2043,Hans Blix,train
+4301,2175,Hugo Chavez,train
+4307,1871,George W Bush,train
+4308,2941,Junichiro Koizumi,train
+4311,1207,David Beckham,train
+4312,1892,Gerhard Schroeder,val
+4318,4551,Recep Tayyip Erdogan,test
+4323,2288,Jacques Chirac,train
+4326,5458,Tony Blair,test
+4327,560,Bill Simon,train
+4333,1047,Colin Powell,train
+4337,1964,Gray Davis,train
+4338,2175,Hugo Chavez,train
+4342,373,Ariel Sharon,train
+4343,127,Alejandro Toledo,train
+4345,1933,Gloria Macapagal Arroyo,train
+4346,4063,Nicanor Duarte Frutos,train
+4347,1047,Colin Powell,train
+4351,2021,Halle Berry,test
+4352,373,Ariel Sharon,train
+4354,1871,George W Bush,train
+4355,1933,Gloria Macapagal Arroyo,train
+4357,5428,Tom Ridge,test
+4359,3351,Lleyton Hewitt,val
+4361,1252,David Nalbandian,test
+4364,1404,Donald Rumsfeld,val
+4369,1404,Donald Rumsfeld,val
+4371,5659,Winona Ryder,test
+4375,2027,Hamid Karzai,train
+4377,2021,Halle Berry,test
+4381,1487,Eduardo Duhalde,test
+4384,1047,Colin Powell,train
+4387,2507,Jennifer Capriati,test
+4389,3401,Luiz Inacio Lula da Silva,test
+4390,4456,Queen Elizabeth II,train
+4392,2043,Hans Blix,train
+4393,3011,Keanu Reeves,train
+4397,2453,Jean Chretien,train
+4398,1866,George Robertson,train
+4399,2199,Ian Thorpe,train
+4400,1892,Gerhard Schroeder,val
+4401,4972,Sergey Lavrov,train
+4402,2746,John Negroponte,train
+4404,1047,Colin Powell,train
+4418,2279,Jackie Chan,train
+4419,1854,George HW Bush,train
+4422,5458,Tony Blair,test
+4425,3401,Luiz Inacio Lula da Silva,test
+4426,1047,Colin Powell,train
+4428,3941,Mohammad Khatami,train
+4429,2682,John Ashcroft,train
+4433,1892,Gerhard Schroeder,val
+4434,4963,Serena Williams,val
+4436,370,Ari Fleischer,train
+4438,1207,David Beckham,train
+4444,786,Carlos Menem,val
+4448,4963,Serena Williams,val
+4453,5458,Tony Blair,test
+4455,2768,John Snow,train
+4458,5458,Tony Blair,test
+4462,304,Angelina Jolie,train
+4463,5230,Taha Yassin Ramadan,test
+4464,3127,Kofi Annan,train
+4471,4063,Nicanor Duarte Frutos,train
+4472,1871,George W Bush,train
+4474,2453,Jean Chretien,train
+4475,291,Andy Roddick,train
+4481,1871,George W Bush,train
+4486,1871,George W Bush,train
+4488,3166,Lance Armstrong,test
+4489,2507,Jennifer Capriati,test
+4490,2175,Hugo Chavez,train
+4494,373,Ariel Sharon,train
+4495,5039,Silvio Berlusconi,test
+4496,5428,Tom Ridge,test
+4497,2721,John Howard,val
+4499,3704,Megawati Sukarnoputri,train
+4508,5458,Tony Blair,test
+4512,2279,Jackie Chan,train
+4513,3202,Laura Bush,train
+4517,1993,Guillermo Coria,train
+4519,3737,Michael Bloomberg,train
+4520,4012,Naomi Watts,test
+4530,3794,Michael Schumacher,train
+4531,788,Carlos Moya,train
+4533,1871,George W Bush,train
+4534,5541,Vicente Fox,train
+4538,4593,Richard Gere,val
+4542,2055,Harrison Ford,val
+4544,2828,Joschka Fischer,train
+4551,4551,Recep Tayyip Erdogan,test
+4552,5659,Winona Ryder,test
+4557,2043,Hans Blix,train
+4559,3737,Michael Bloomberg,train
+4563,2288,Jacques Chirac,train
+4565,531,Bill Clinton,train
+4566,3767,Michael Jackson,train
+4568,3127,Kofi Annan,train
+4569,4057,Nestor Kirchner,train
+4575,538,Bill Gates,test
+4577,321,Anna Kournikova,val
+4578,5039,Silvio Berlusconi,test
+4581,3383,Lucio Gutierrez,train
+4582,3202,Laura Bush,train
+4586,5659,Winona Ryder,test
+4589,3728,Meryl Streep,train
+4590,52,Adrien Brody,train
+4592,1047,Colin Powell,train
+4593,2043,Hans Blix,train
+4594,2659,Joe Lieberman,train
+4598,1871,George W Bush,train
+4599,5458,Tony Blair,test
+4602,3982,Muhammad Ali,train
+4603,1404,Donald Rumsfeld,val
+4609,4333,Pete Sampras,train
+4610,4833,Rubens Barrichello,train
+4614,1047,Colin Powell,train
+4615,2750,John Paul II,val
+4616,2460,Jean-David Levitte,train
+4617,4403,Pierce Brosnan,train
+4619,373,Ariel Sharon,train
+4620,538,Bill Gates,test
+4622,1871,George W Bush,train
+4623,1047,Colin Powell,train
+4624,2530,Jeremy Greenstock,train
+4625,531,Bill Clinton,train
+4627,1964,Gray Davis,train
+4632,1892,Gerhard Schroeder,val
+4633,1945,Gordon Brown,train
+4637,5039,Silvio Berlusconi,test
+4639,1404,Donald Rumsfeld,val
+4641,4963,Serena Williams,val
+4642,1871,George W Bush,train
+4648,5569,Vladimir Putin,train
+4649,2307,James Blake,val
+4650,3767,Michael Jackson,train
+4658,1404,Donald Rumsfeld,val
+4663,1404,Donald Rumsfeld,val
+4666,2623,Jiri Novak,train
+4668,2920,Julianne Moore,train
+4669,560,Bill Simon,train
+4670,2750,John Paul II,val
+4671,4063,Nicanor Duarte Frutos,train
+4672,4241,Paul Bremer,train
+4676,1404,Donald Rumsfeld,val
+4679,1047,Colin Powell,train
+4680,5541,Vicente Fox,train
+4681,2828,Joschka Fischer,train
+4695,1892,Gerhard Schroeder,val
+4698,4572,Ricardo Lagos,train
+4699,4972,Sergey Lavrov,train
+4702,2288,Jacques Chirac,train
+4703,3430,Mahathir Mohamad,test
+4706,4963,Serena Williams,val
+4707,2828,Joschka Fischer,train
+4708,2768,John Snow,train
+4715,4089,Nicole Kidman,train
+4717,385,Arnold Schwarzenegger,val
+4718,5408,Tom Daschle,train
+4719,5252,Tang Jiaxuan,test
+4720,5458,Tony Blair,test
+4721,788,Carlos Moya,train
+4724,5458,Tony Blair,test
+4726,4867,Saddam Hussein,train
+4727,248,Andre Agassi,train
+4730,5406,Tom Cruise,train
+4736,2477,Jeb Bush,train
+4739,3434,Mahmoud Abbas,train
+4743,1047,Colin Powell,train
+4751,4057,Nestor Kirchner,train
+4754,2746,John Negroponte,train
+4756,2941,Junichiro Koizumi,train
+4770,1871,George W Bush,train
+4773,831,Catherine Zeta-Jones,train
+4775,1871,George W Bush,train
+4779,3947,Mohammed Al-Douri,train
+4780,4833,Rubens Barrichello,train
+4785,2453,Jean Chretien,train
+4793,3737,Michael Bloomberg,train
+4794,1047,Colin Powell,train
+4795,2941,Junichiro Koizumi,train
+4801,1892,Gerhard Schroeder,val
+4804,2941,Junichiro Koizumi,train
+4805,2175,Hugo Chavez,train
+4806,1871,George W Bush,train
+4809,1047,Colin Powell,train
+4812,5458,Tony Blair,test
+4814,5363,Tim Henman,train
+4818,549,Bill McBride,train
+4820,1933,Gloria Macapagal Arroyo,train
+4821,1871,George W Bush,train
+4823,1871,George W Bush,train
+4824,3728,Meryl Streep,train
+4826,373,Ariel Sharon,train
+4827,1871,George W Bush,train
+4828,373,Ariel Sharon,train
+4834,3166,Lance Armstrong,test
+4835,706,Britney Spears,val
+4838,5458,Tony Blair,test
+4840,3434,Mahmoud Abbas,train
+4843,1933,Gloria Macapagal Arroyo,train
+4845,1047,Colin Powell,train
+4846,1404,Donald Rumsfeld,val
+4849,3011,Keanu Reeves,train
+4850,2460,Jean-David Levitte,train
+4851,4572,Ricardo Lagos,train
+4852,417,Atal Bihari Vajpayee,train
+4854,4760,Roger Federer,val
+4858,2530,Jeremy Greenstock,train
+4863,1871,George W Bush,train
+4864,370,Ari Fleischer,train
+4865,706,Britney Spears,val
+4866,417,Atal Bihari Vajpayee,train
+4874,248,Andre Agassi,train
+4880,4403,Pierce Brosnan,train
+4892,560,Bill Simon,train
+4895,1871,George W Bush,train
+4897,5569,Vladimir Putin,train
+4898,373,Ariel Sharon,train
+4900,4963,Serena Williams,val
+4902,3127,Kofi Annan,train
+4903,5569,Vladimir Putin,train
+4909,4975,Sergio Vieira De Mello,val
+4912,385,Arnold Schwarzenegger,val
+4916,2922,Julie Gerberding,val
+4917,2530,Jeremy Greenstock,train
+4931,4333,Pete Sampras,train
+4935,3434,Mahmoud Abbas,train
+4936,3401,Luiz Inacio Lula da Silva,test
+4942,5039,Silvio Berlusconi,test
+4943,2021,Halle Berry,test
+4944,3202,Laura Bush,train
+4948,3737,Michael Bloomberg,train
+4949,2570,Jiang Zemin,test
+4950,1404,Donald Rumsfeld,val
+4953,1871,George W Bush,train
+4954,4566,Renee Zellweger,train
+4962,4551,Recep Tayyip Erdogan,test
+4963,4773,Roh Moo-hyun,train
+4964,1892,Gerhard Schroeder,val
+4968,1047,Colin Powell,train
+4971,2884,Juan Carlos Ferrero,train
+4977,4606,Richard Myers,train
+4979,1871,George W Bush,train
+4980,5252,Tang Jiaxuan,test
+4982,3202,Laura Bush,train
+4985,4773,Roh Moo-hyun,train
+4990,5458,Tony Blair,test
+4991,4057,Nestor Kirchner,train
+4996,1871,George W Bush,train
+5000,2276,Jack Straw,train
+5002,1933,Gloria Macapagal Arroyo,train
+5004,1047,Colin Powell,train
+5007,4333,Pete Sampras,train
+5009,3728,Meryl Streep,train
+5017,1404,Donald Rumsfeld,val
+5018,4760,Roger Federer,val
+5025,4773,Roh Moo-hyun,train
+5027,385,Arnold Schwarzenegger,val
+5028,1892,Gerhard Schroeder,val
+5032,5481,Trent Lott,val
+5035,706,Britney Spears,val
+5038,2506,Jennifer Aniston,train
+5039,1892,Gerhard Schroeder,val
+5042,4003,Nancy Pelosi,train
+5050,4963,Serena Williams,val
+5052,788,Carlos Moya,train
+5054,5605,Wen Jiabao,train
+5060,1871,George W Bush,train
+5063,2210,Igor Ivanov,test
+5064,1404,Donald Rumsfeld,val
+5065,1871,George W Bush,train
+5072,2175,Hugo Chavez,train
+5075,2941,Junichiro Koizumi,train
+5077,1871,George W Bush,train
+5078,1871,George W Bush,train
+5079,3401,Luiz Inacio Lula da Silva,test
+5081,317,Ann Veneman,train
+5088,1993,Guillermo Coria,train
+5092,1347,Dick Cheney,train
+5104,1871,George W Bush,train
+5106,5458,Tony Blair,test
+5107,4836,Rudolph Giuliani,train
+5110,2941,Junichiro Koizumi,train
+5111,5704,Yoriko Kawaguchi,train
+5112,4089,Nicole Kidman,train
+5114,2659,Joe Lieberman,train
+5118,4116,Norah Jones,train
+5119,370,Ari Fleischer,train
+5120,5536,Venus Williams,train
+5125,373,Ariel Sharon,train
+5133,2453,Jean Chretien,train
+5135,2131,Hillary Clinton,train
+5137,4116,Norah Jones,train
+5139,1047,Colin Powell,train
+5141,5541,Vicente Fox,train
+5142,1871,George W Bush,train
+5143,3982,Muhammad Ali,train
+5147,223,Amelie Mauresmo,train
+5148,1047,Colin Powell,train
+5150,2288,Jacques Chirac,train
+5152,4867,Saddam Hussein,train
+5154,1892,Gerhard Schroeder,val
+5155,1892,Gerhard Schroeder,val
+5157,4606,Richard Myers,train
+5163,5458,Tony Blair,test
+5168,1047,Colin Powell,train
+5177,1866,George Robertson,train
+5181,1404,Donald Rumsfeld,val
+5182,1871,George W Bush,train
+5184,2131,Hillary Clinton,train
+5188,2453,Jean Chretien,train
+5196,5458,Tony Blair,test
+5204,4551,Recep Tayyip Erdogan,test
+5206,1871,George W Bush,train
+5207,2043,Hans Blix,train
+5212,5704,Yoriko Kawaguchi,train
+5218,4760,Roger Federer,val
+5219,2288,Jacques Chirac,train
+5222,248,Andre Agassi,train
+5223,1871,George W Bush,train
+5224,4867,Saddam Hussein,train
+5225,5536,Venus Williams,train
+5228,2570,Jiang Zemin,test
+5235,1871,George W Bush,train
+5236,52,Adrien Brody,train
+5238,1945,Gordon Brown,train
+5239,1993,Guillermo Coria,train
+5243,5458,Tony Blair,test
+5248,706,Britney Spears,val
+5251,3941,Mohammad Khatami,train
+5252,5363,Tim Henman,train
+5257,5569,Vladimir Putin,train
+5267,4833,Rubens Barrichello,train
+5270,2659,Joe Lieberman,train
+5275,5458,Tony Blair,test
+5276,304,Angelina Jolie,train
+5280,1871,George W Bush,train
+5284,4403,Pierce Brosnan,train
+5288,2276,Jack Straw,train
+5290,1047,Colin Powell,train
+5291,1404,Donald Rumsfeld,val
+5292,2884,Juan Carlos Ferrero,train
+5294,2682,John Ashcroft,train
+5295,5481,Trent Lott,val
+5298,560,Bill Simon,train
+5300,1871,George W Bush,train
+5303,1871,George W Bush,train
+5304,549,Bill McBride,train
+5309,1871,George W Bush,train
+5311,706,Britney Spears,val
+5313,2175,Hugo Chavez,train
+5318,2307,James Blake,val
+5325,1933,Gloria Macapagal Arroyo,train
+5326,2846,Jose Maria Aznar,test
+5327,1871,George W Bush,train
+5328,531,Bill Clinton,train
+5334,1047,Colin Powell,train
+5335,417,Atal Bihari Vajpayee,train
+5338,2721,John Howard,val
+5345,3401,Luiz Inacio Lula da Silva,test
+5347,5458,Tony Blair,test
+5348,2199,Ian Thorpe,train
+5354,1854,George HW Bush,train
+5355,5536,Venus Williams,train
+5358,3941,Mohammad Khatami,train
+5361,4012,Naomi Watts,test
+5362,5406,Tom Cruise,train
+5364,5428,Tom Ridge,test
+5367,3011,Keanu Reeves,train
+5370,5541,Vicente Fox,train
+5371,1933,Gloria Macapagal Arroyo,train
+5375,1047,Colin Powell,train
+5376,5458,Tony Blair,test
+5377,1871,George W Bush,train
+5380,1933,Gloria Macapagal Arroyo,train
+5381,373,Ariel Sharon,train
+5387,1892,Gerhard Schroeder,val
+5392,2941,Junichiro Koizumi,train
+5393,5458,Tony Blair,test
+5395,3566,Mark Philippoussis,val
+5396,1047,Colin Powell,train
+5398,1871,George W Bush,train
+5399,3127,Kofi Annan,train
+5402,1871,George W Bush,train
+5404,223,Amelie Mauresmo,train
+5405,1487,Eduardo Duhalde,test
+5406,1933,Gloria Macapagal Arroyo,train
+5408,1892,Gerhard Schroeder,val
+5409,2175,Hugo Chavez,train
+5410,1482,Edmund Stoiber,test
+5411,1871,George W Bush,train
+5412,3794,Michael Schumacher,train
+5413,2659,Joe Lieberman,train
+5415,1047,Colin Powell,train
+5416,2682,John Ashcroft,train
+5424,385,Arnold Schwarzenegger,val
+5426,4551,Recep Tayyip Erdogan,test
+5429,1871,George W Bush,train
+5431,2514,Jennifer Lopez,val
+5432,1047,Colin Powell,train
+5440,1404,Donald Rumsfeld,val
+5442,5605,Wen Jiabao,train
+5445,2682,John Ashcroft,train
+5446,4593,Richard Gere,val
+5449,1871,George W Bush,train
+5452,3327,Lindsay Davenport,train
+5455,1892,Gerhard Schroeder,val
+5456,1871,George W Bush,train
+5457,1871,George W Bush,train
+5460,1252,David Nalbandian,test
+5462,2768,John Snow,train
+5463,1871,George W Bush,train
+5467,3434,Mahmoud Abbas,train
+5471,5583,Walter Mondale,val
+5474,1871,George W Bush,train
+5479,2175,Hugo Chavez,train
+5481,5039,Silvio Berlusconi,test
+5484,1993,Guillermo Coria,train
+5486,417,Atal Bihari Vajpayee,train
+5488,2452,Jean Charest,train
+5492,3166,Lance Armstrong,test
+5493,5441,Tommy Franks,train
+5497,2884,Juan Carlos Ferrero,train
+5499,248,Andre Agassi,train
+5504,1866,George Robertson,train
+5507,2131,Hillary Clinton,train
+5512,1047,Colin Powell,train
+5514,5458,Tony Blair,test
+5515,373,Ariel Sharon,train
+5521,5408,Tom Daschle,train
+5523,373,Ariel Sharon,train
+5524,1892,Gerhard Schroeder,val
+5529,4572,Ricardo Lagos,train
+5531,4242,Paul Burrell,train
+5533,2288,Jacques Chirac,train
+5534,20,Abdullah Gul,train
+5537,3430,Mahathir Mohamad,test
+5538,4333,Pete Sampras,train
+5541,1871,George W Bush,train
+5544,2276,Jack Straw,train
+5546,2131,Hillary Clinton,train
+5547,3127,Kofi Annan,train
+5548,1047,Colin Powell,train
+5555,1854,George HW Bush,train
+5562,5428,Tom Ridge,test
+5568,2507,Jennifer Capriati,test
+5588,1892,Gerhard Schroeder,val
+5591,373,Ariel Sharon,train
+5602,4566,Renee Zellweger,train
+5608,2175,Hugo Chavez,train
+5610,3202,Laura Bush,train
+5611,1945,Gordon Brown,train
+5614,2941,Junichiro Koizumi,train
+5616,5704,Yoriko Kawaguchi,train
+5617,1892,Gerhard Schroeder,val
+5618,1404,Donald Rumsfeld,val
+5622,2846,Jose Maria Aznar,test
+5623,5458,Tony Blair,test
+5625,1871,George W Bush,train
+5628,2623,Jiri Novak,train
+5630,2290,Jacques Rogge,test
+5634,1964,Gray Davis,train
+5635,4057,Nestor Kirchner,train
+5636,3794,Michael Schumacher,train
+5638,5406,Tom Cruise,train
+5649,1047,Colin Powell,train
+5652,1871,George W Bush,train
+5656,1871,George W Bush,train
+5658,3091,Kim Clijsters,train
+5661,1482,Edmund Stoiber,test
+5662,1871,George W Bush,train
+5663,1871,George W Bush,train
+5665,321,Anna Kournikova,val
+5668,1892,Gerhard Schroeder,val
+5677,1933,Gloria Macapagal Arroyo,train
+5679,2514,Jennifer Lopez,val
+5681,1871,George W Bush,train
+5685,5458,Tony Blair,test
+5692,4773,Roh Moo-hyun,train
+5695,1047,Colin Powell,train
+5699,417,Atal Bihari Vajpayee,train
+5700,5569,Vladimir Putin,train
+5701,2922,Julie Gerberding,val
+5704,3327,Lindsay Davenport,train
+5706,2163,Hu Jintao,train
+5712,2043,Hans Blix,train
+5716,5583,Walter Mondale,val
+5725,5659,Winona Ryder,test
+5726,2043,Hans Blix,train
+5732,4773,Roh Moo-hyun,train
+5738,210,Alvaro Uribe,train
+5739,3434,Mahmoud Abbas,train
+5740,2510,Jennifer Garner,train
+5743,1047,Colin Powell,train
+5746,5605,Wen Jiabao,train
+5748,3351,Lleyton Hewitt,val
+5752,5569,Vladimir Putin,train
+5754,2175,Hugo Chavez,train
+5762,4867,Saddam Hussein,train
+5765,1047,Colin Powell,train
+5771,3127,Kofi Annan,train
+5773,3383,Lucio Gutierrez,train
+5774,3401,Luiz Inacio Lula da Silva,test
+5777,1892,Gerhard Schroeder,val
+5782,127,Alejandro Toledo,train
+5784,5354,Tiger Woods,train
+5785,4963,Serena Williams,val
+5786,4572,Ricardo Lagos,train
+5789,317,Ann Veneman,train
+5795,373,Ariel Sharon,train
+5796,1047,Colin Powell,train
+5797,2288,Jacques Chirac,train
+5803,1871,George W Bush,train
+5806,4003,Nancy Pelosi,train
+5807,1871,George W Bush,train
+5809,1871,George W Bush,train
+5812,5569,Vladimir Putin,train
+5813,248,Andre Agassi,train
+5815,1871,George W Bush,train
+5820,4773,Roh Moo-hyun,train
+5821,4833,Rubens Barrichello,train
+5833,2530,Jeremy Greenstock,train
+5834,5458,Tony Blair,test
+5835,1871,George W Bush,train
+5837,2288,Jacques Chirac,train
+5838,1047,Colin Powell,train
+5841,4116,Norah Jones,train
+5843,127,Alejandro Toledo,train
+5852,1047,Colin Powell,train
+5860,2682,John Ashcroft,train
+5863,1871,George W Bush,train
+5868,373,Ariel Sharon,train
+5874,2288,Jacques Chirac,train
+5877,1871,George W Bush,train
+5878,1871,George W Bush,train
+5880,1871,George W Bush,train
+5881,1404,Donald Rumsfeld,val
+5888,4867,Saddam Hussein,train
+5890,3704,Megawati Sukarnoputri,train
+5891,2279,Jackie Chan,train
+5894,1871,George W Bush,train
+5896,210,Alvaro Uribe,train
+5898,1871,George W Bush,train
+5900,1404,Donald Rumsfeld,val
+5904,1871,George W Bush,train
+5909,1866,George Robertson,train
+5916,1404,Donald Rumsfeld,val
+5917,2941,Junichiro Koizumi,train
+5920,1892,Gerhard Schroeder,val
+5922,2276,Jack Straw,train
+5927,1871,George W Bush,train
+5929,4833,Rubens Barrichello,train
+5930,2884,Juan Carlos Ferrero,train
+5934,3704,Megawati Sukarnoputri,train
+5935,1047,Colin Powell,train
+5936,127,Alejandro Toledo,train
+5938,2725,John Kerry,test
+5939,1704,Fidel Castro,train
+5941,1047,Colin Powell,train
+5942,1047,Colin Powell,train
+5943,373,Ariel Sharon,train
+5945,210,Alvaro Uribe,train
+5948,2721,John Howard,val
+5951,2163,Hu Jintao,train
+5954,127,Alejandro Toledo,train
+5963,3127,Kofi Annan,train
+5964,210,Alvaro Uribe,train
+5966,4289,Paul Wolfowitz,test
+5969,5569,Vladimir Putin,train
+5970,2828,Joschka Fischer,train
+5973,2288,Jacques Chirac,train
+5974,1871,George W Bush,train
+5983,1871,George W Bush,train
+5992,1871,George W Bush,train
+5994,4867,Saddam Hussein,train
+5996,1059,Condoleezza Rice,val
+5997,2477,Jeb Bush,train
+6000,4606,Richard Myers,train
+6002,531,Bill Clinton,train
+6004,1871,George W Bush,train
+6005,248,Andre Agassi,train
+6007,3351,Lleyton Hewitt,val
+6008,4089,Nicole Kidman,train
+6013,4773,Roh Moo-hyun,train
+6014,3091,Kim Clijsters,train
+6016,373,Ariel Sharon,train
+6019,5583,Walter Mondale,val
+6021,1871,George W Bush,train
+6028,5458,Tony Blair,test
+6033,1933,Gloria Macapagal Arroyo,train
+6034,1871,George W Bush,train
+6035,2477,Jeb Bush,train
+6043,1871,George W Bush,train
+6045,2175,Hugo Chavez,train
+6051,1871,George W Bush,train
+6052,2027,Hamid Karzai,train
+6054,5441,Tommy Franks,train
+6056,3127,Kofi Annan,train
+6058,127,Alejandro Toledo,train
+6060,1892,Gerhard Schroeder,val
+6067,2163,Hu Jintao,train
+6069,2163,Hu Jintao,train
+6072,2288,Jacques Chirac,train
+6074,1404,Donald Rumsfeld,val
+6079,127,Alejandro Toledo,train
+6081,2175,Hugo Chavez,train
+6083,1871,George W Bush,train
+6084,2453,Jean Chretien,train
+6086,2175,Hugo Chavez,train
+6087,1404,Donald Rumsfeld,val
+6088,1404,Donald Rumsfeld,val
+6092,1404,Donald Rumsfeld,val
+6095,3982,Muhammad Ali,train
+6097,2922,Julie Gerberding,val
+6098,1207,David Beckham,train
+6099,2175,Hugo Chavez,train
+6105,5541,Vicente Fox,train
+6107,2941,Junichiro Koizumi,train
+6108,5458,Tony Blair,test
+6111,2530,Jeremy Greenstock,train
+6119,5458,Tony Blair,test
+6120,2021,Halle Berry,test
+6122,4089,Nicole Kidman,train
+6127,385,Arnold Schwarzenegger,val
+6132,4333,Pete Sampras,train
+6134,210,Alvaro Uribe,train
+6138,1871,George W Bush,train
+6140,3202,Laura Bush,train
+6141,5039,Silvio Berlusconi,test
+6143,2027,Hamid Karzai,train
+6145,5363,Tim Henman,train
+6149,2175,Hugo Chavez,train
+6152,4773,Roh Moo-hyun,train
+6155,1892,Gerhard Schroeder,val
+6156,4760,Roger Federer,val
+6161,5536,Venus Williams,train
+6166,2477,Jeb Bush,train
+6168,52,Adrien Brody,train
+6171,560,Bill Simon,train
+6178,370,Ari Fleischer,train
+6179,4289,Paul Wolfowitz,test
+6184,2175,Hugo Chavez,train
+6187,3767,Michael Jackson,train
+6194,1871,George W Bush,train
+6198,5458,Tony Blair,test
+6199,1892,Gerhard Schroeder,val
+6201,1871,George W Bush,train
+6202,1404,Donald Rumsfeld,val
+6204,223,Amelie Mauresmo,train
+6206,1047,Colin Powell,train
+6210,4333,Pete Sampras,train
+6212,5458,Tony Blair,test
+6214,4836,Rudolph Giuliani,train
+6215,373,Ariel Sharon,train
+6219,1892,Gerhard Schroeder,val
+6222,5448,Tommy Thompson,train
+6230,1047,Colin Powell,train
+6232,2746,John Negroponte,train
+6234,2530,Jeremy Greenstock,train
+6237,4878,Salma Hayek,val
+6241,4773,Roh Moo-hyun,train
+6243,1871,George W Bush,train
+6244,2131,Hillary Clinton,train
+6245,373,Ariel Sharon,train
+6252,5536,Venus Williams,train
+6256,4187,Paradorn Srichaphan,train
+6263,4333,Pete Sampras,train
+6269,248,Andre Agassi,train
+6271,223,Amelie Mauresmo,train
+6278,2155,Howard Dean,train
+6286,2682,John Ashcroft,train
+6290,4773,Roh Moo-hyun,train
+6297,1892,Gerhard Schroeder,val
+6299,1404,Donald Rumsfeld,val
+6301,2175,Hugo Chavez,train
+6302,5354,Tiger Woods,train
+6303,1871,George W Bush,train
+6304,5408,Tom Daschle,train
+6305,1404,Donald Rumsfeld,val
+6307,4867,Saddam Hussein,train
+6313,5458,Tony Blair,test
+6319,1854,George HW Bush,train
+6320,2163,Hu Jintao,train
+6332,5605,Wen Jiabao,train
+6334,1047,Colin Powell,train
+6335,2828,Joschka Fischer,train
+6336,5481,Trent Lott,val
+6337,3351,Lleyton Hewitt,val
+6341,248,Andre Agassi,train
+6346,1933,Gloria Macapagal Arroyo,train
+6353,3327,Lindsay Davenport,train
+6360,1871,George W Bush,train
+6361,5569,Vladimir Putin,train
+6362,1871,George W Bush,train
+6369,4963,Serena Williams,val
+6371,2021,Halle Berry,test
+6372,1892,Gerhard Schroeder,val
+6379,5536,Venus Williams,train
+6380,531,Bill Clinton,train
+6383,5569,Vladimir Putin,train
+6386,2199,Ian Thorpe,train
+6387,3434,Mahmoud Abbas,train
+6389,304,Angelina Jolie,train
+6390,5230,Taha Yassin Ramadan,test
+6391,2453,Jean Chretien,train
+6395,1871,George W Bush,train
+6396,2506,Jennifer Aniston,train
+6400,2506,Jennifer Aniston,train
+6402,3430,Mahathir Mohamad,test
+6403,5458,Tony Blair,test
+6404,1871,George W Bush,train
+6405,5065,Spencer Abraham,train
+6408,2477,Jeb Bush,train
+6416,2530,Jeremy Greenstock,train
+6420,2828,Joschka Fischer,train
+6423,1404,Donald Rumsfeld,val
+6425,706,Britney Spears,val
+6432,1047,Colin Powell,train
+6446,5039,Silvio Berlusconi,test
+6451,2746,John Negroponte,train
+6455,1047,Colin Powell,train
+6457,1933,Gloria Macapagal Arroyo,train
+6458,1871,George W Bush,train
+6460,3202,Laura Bush,train
+6461,1871,George W Bush,train
+6462,4057,Nestor Kirchner,train
+6463,3011,Keanu Reeves,train
+6465,1047,Colin Powell,train
+6466,1871,George W Bush,train
+6468,2659,Joe Lieberman,train
+6478,1892,Gerhard Schroeder,val
+6479,1047,Colin Powell,train
+6484,5408,Tom Daschle,train
+6490,1871,George W Bush,train
+6514,1404,Donald Rumsfeld,val
+6519,2922,Julie Gerberding,val
+6524,4551,Recep Tayyip Erdogan,test
+6531,370,Ari Fleischer,train
+6532,1933,Gloria Macapagal Arroyo,train
+6537,1871,George W Bush,train
+6538,2175,Hugo Chavez,train
+6540,248,Andre Agassi,train
+6542,248,Andre Agassi,train
+6545,1866,George Robertson,train
+6550,2510,Jennifer Garner,train
+6551,2884,Juan Carlos Ferrero,train
+6553,531,Bill Clinton,train
+6554,4327,Pervez Musharraf,train
+6556,5458,Tony Blair,test
+6557,210,Alvaro Uribe,train
+6559,4867,Saddam Hussein,train
+6560,3202,Laura Bush,train
+6569,3166,Lance Armstrong,test
+6572,2175,Hugo Chavez,train
+6575,5354,Tiger Woods,train
+6578,1871,George W Bush,train
+6582,1871,George W Bush,train
+6588,3202,Laura Bush,train
+6590,4003,Nancy Pelosi,train
+6597,2828,Joschka Fischer,train
+6607,1871,George W Bush,train
+6613,5363,Tim Henman,train
+6614,560,Bill Simon,train
+6615,1871,George W Bush,train
+6617,4333,Pete Sampras,train
+6618,1059,Condoleezza Rice,val
+6620,2290,Jacques Rogge,test
+6624,2682,John Ashcroft,train
+6629,1892,Gerhard Schroeder,val
+6633,4241,Paul Bremer,train
+6637,2055,Harrison Ford,val
+6639,1871,George W Bush,train
+6644,3351,Lleyton Hewitt,val
+6650,2746,John Negroponte,train
+6651,1487,Eduardo Duhalde,test
+6659,3202,Laura Bush,train
+6663,1854,George HW Bush,train
+6668,1892,Gerhard Schroeder,val
+6673,5458,Tony Blair,test
+6677,2021,Halle Berry,test
+6684,2055,Harrison Ford,val
+6685,210,Alvaro Uribe,train
+6686,1871,George W Bush,train
+6691,3737,Michael Bloomberg,train
+6695,2507,Jennifer Capriati,test
+6696,2941,Junichiro Koizumi,train
+6698,1347,Dick Cheney,train
+6699,2453,Jean Chretien,train
+6701,3794,Michael Schumacher,train
+6709,1047,Colin Powell,train
+6710,1047,Colin Powell,train
+6715,3202,Laura Bush,train
+6718,5536,Venus Williams,train
+6720,2027,Hamid Karzai,train
+6721,1047,Colin Powell,train
+6722,2721,John Howard,val
+6724,3434,Mahmoud Abbas,train
+6725,1047,Colin Powell,train
+6727,1871,George W Bush,train
+6730,4327,Pervez Musharraf,train
+6736,4187,Paradorn Srichaphan,train
+6738,3794,Michael Schumacher,train
+6740,2884,Juan Carlos Ferrero,train
+6745,3704,Megawati Sukarnoputri,train
+6752,385,Arnold Schwarzenegger,val
+6757,2623,Jiri Novak,train
+6763,1704,Fidel Castro,train
+6764,2055,Harrison Ford,val
+6767,2920,Julianne Moore,train
+6773,5458,Tony Blair,test
+6774,4963,Serena Williams,val
+6779,373,Ariel Sharon,train
+6781,4057,Nestor Kirchner,train
+6782,1871,George W Bush,train
+6783,2768,John Snow,train
+6785,417,Atal Bihari Vajpayee,train
+6796,2725,John Kerry,test
+6797,1964,Gray Davis,train
+6806,3100,Kim Ryong-sung,train
+6807,1964,Gray Davis,train
+6810,5481,Trent Lott,val
+6815,1892,Gerhard Schroeder,val
+6822,4089,Nicole Kidman,train
+6825,2507,Jennifer Capriati,test
+6831,1047,Colin Powell,train
+6834,3100,Kim Ryong-sung,train
+6835,1047,Colin Powell,train
+6839,2453,Jean Chretien,train
+6845,1871,George W Bush,train
+6851,2288,Jacques Chirac,train
+6854,2884,Juan Carlos Ferrero,train
+6857,1404,Donald Rumsfeld,val
+6858,1964,Gray Davis,train
+6861,5569,Vladimir Putin,train
+6865,2210,Igor Ivanov,test
+6869,831,Catherine Zeta-Jones,train
+6887,2768,John Snow,train
+6890,5541,Vicente Fox,train
+6897,1871,George W Bush,train
+6898,2721,John Howard,val
+6899,5406,Tom Cruise,train
+6900,417,Atal Bihari Vajpayee,train
+6901,3383,Lucio Gutierrez,train
+6902,1047,Colin Powell,train
+6906,5363,Tim Henman,train
+6911,1871,George W Bush,train
+6913,52,Adrien Brody,train
+6914,5458,Tony Blair,test
+6915,4187,Paradorn Srichaphan,train
+6918,1347,Dick Cheney,train
+6923,5458,Tony Blair,test
+6926,5354,Tiger Woods,train
+6927,1047,Colin Powell,train
+6938,531,Bill Clinton,train
+6940,1933,Gloria Macapagal Arroyo,train
+6948,1347,Dick Cheney,train
+6950,1404,Donald Rumsfeld,val
+6952,1892,Gerhard Schroeder,val
+6953,1871,George W Bush,train
+6956,370,Ari Fleischer,train
+6959,5230,Taha Yassin Ramadan,test
+6960,1047,Colin Powell,train
+6962,4572,Ricardo Lagos,train
+6963,4289,Paul Wolfowitz,test
+6965,3011,Keanu Reeves,train
+6970,4592,Richard Gephardt,val
+6976,1871,George W Bush,train
+6978,248,Andre Agassi,train
+6980,5458,Tony Blair,test
+6985,2920,Julianne Moore,train
+6986,1047,Colin Powell,train
+6991,2846,Jose Maria Aznar,test
+6994,1933,Gloria Macapagal Arroyo,train
+6995,2131,Hillary Clinton,train
+6996,1487,Eduardo Duhalde,test
+6997,2043,Hans Blix,train
+7000,4773,Roh Moo-hyun,train
+7002,291,Andy Roddick,train
+7004,3091,Kim Clijsters,train
+7009,2453,Jean Chretien,train
+7010,3941,Mohammad Khatami,train
+7020,2507,Jennifer Capriati,test
+7021,223,Amelie Mauresmo,train
+7024,4333,Pete Sampras,train
+7039,3100,Kim Ryong-sung,train
+7040,3767,Michael Jackson,train
+7045,2846,Jose Maria Aznar,test
+7047,1383,Dominique de Villepin,train
+7049,1871,George W Bush,train
+7050,5536,Venus Williams,train
+7052,3737,Michael Bloomberg,train
+7054,1964,Gray Davis,train
+7055,5458,Tony Blair,test
+7058,5363,Tim Henman,train
+7059,4241,Paul Bremer,train
+7060,3434,Mahmoud Abbas,train
+7061,4773,Roh Moo-hyun,train
+7062,3351,Lleyton Hewitt,val
+7065,1871,George W Bush,train
+7066,2941,Junichiro Koizumi,train
+7067,1871,George W Bush,train
+7068,4333,Pete Sampras,train
+7069,5354,Tiger Woods,train
+7071,4833,Rubens Barrichello,train
+7076,538,Bill Gates,test
+7078,1871,George W Bush,train
+7079,2288,Jacques Chirac,train
+7082,4057,Nestor Kirchner,train
+7085,4975,Sergio Vieira De Mello,val
+7088,5458,Tony Blair,test
+7089,3166,Lance Armstrong,test
+7091,4327,Pervez Musharraf,train
+7092,1047,Colin Powell,train
+7094,3351,Lleyton Hewitt,val
+7096,5039,Silvio Berlusconi,test
+7097,1871,George W Bush,train
+7099,3166,Lance Armstrong,test
+7103,5659,Winona Ryder,test
+7104,2746,John Negroponte,train
+7106,2530,Jeremy Greenstock,train
+7109,1482,Edmund Stoiber,test
+7112,1871,George W Bush,train
+7118,5659,Winona Ryder,test
+7122,3401,Luiz Inacio Lula da Silva,test
+7125,5428,Tom Ridge,test
+7129,4975,Sergio Vieira De Mello,val
+7134,2746,John Negroponte,train
+7139,3166,Lance Armstrong,test
+7149,291,Andy Roddick,train
+7150,1945,Gordon Brown,train
+7154,5659,Winona Ryder,test
+7158,1871,George W Bush,train
+7166,1892,Gerhard Schroeder,val
+7167,1892,Gerhard Schroeder,val
+7169,4012,Naomi Watts,test
+7175,1866,George Robertson,train
+7178,5458,Tony Blair,test
+7183,4606,Richard Myers,train
+7184,2163,Hu Jintao,train
+7186,1047,Colin Powell,train
+7189,2290,Jacques Rogge,test
+7194,2452,Jean Charest,train
+7196,1892,Gerhard Schroeder,val
+7199,4836,Rudolph Giuliani,train
+7200,3327,Lindsay Davenport,train
+7204,4242,Paul Burrell,train
+7205,1964,Gray Davis,train
+7206,1047,Colin Powell,train
+7209,2725,John Kerry,test
+7210,1871,George W Bush,train
+7213,2721,John Howard,val
+7214,2199,Ian Thorpe,train
+7216,1871,George W Bush,train
+7222,4972,Sergey Lavrov,train
+7230,1871,George W Bush,train
+7234,373,Ariel Sharon,train
+7238,3100,Kim Ryong-sung,train
+7239,1207,David Beckham,train
+7244,5458,Tony Blair,test
+7249,5428,Tom Ridge,test
+7251,2941,Junichiro Koizumi,train
+7253,5458,Tony Blair,test
+7260,2155,Howard Dean,train
+7262,1047,Colin Powell,train
+7263,2941,Junichiro Koizumi,train
+7264,4456,Queen Elizabeth II,train
+7271,1487,Eduardo Duhalde,test
+7276,2506,Jennifer Aniston,train
+7277,1871,George W Bush,train
+7283,1866,George Robertson,train
+7287,788,Carlos Moya,train
+7288,4963,Serena Williams,val
+7291,1871,George W Bush,train
+7294,5448,Tommy Thompson,train
+7296,531,Bill Clinton,train
+7298,1047,Colin Powell,train
+7302,3383,Lucio Gutierrez,train
+7306,1871,George W Bush,train
+7308,373,Ariel Sharon,train
+7314,4878,Salma Hayek,val
+7316,5408,Tom Daschle,train
+7317,2210,Igor Ivanov,test
+7318,1404,Donald Rumsfeld,val
+7319,3704,Megawati Sukarnoputri,train
+7320,4963,Serena Williams,val
+7321,1892,Gerhard Schroeder,val
+7322,1933,Gloria Macapagal Arroyo,train
+7323,788,Carlos Moya,train
+7325,1871,George W Bush,train
+7328,1871,George W Bush,train
+7335,1207,David Beckham,train
+7338,20,Abdullah Gul,train
+7341,1047,Colin Powell,train
+7349,373,Ariel Sharon,train
+7350,1854,George HW Bush,train
+7352,5458,Tony Blair,test
+7359,2682,John Ashcroft,train
+7361,3401,Luiz Inacio Lula da Silva,test
+7362,5458,Tony Blair,test
+7364,1892,Gerhard Schroeder,val
+7366,1871,George W Bush,train
+7369,4963,Serena Williams,val
+7371,5536,Venus Williams,train
+7372,2452,Jean Charest,train
+7373,1871,George W Bush,train
+7374,2424,Jason Kidd,train
+7378,3351,Lleyton Hewitt,val
+7383,4963,Serena Williams,val
+7385,2507,Jennifer Capriati,test
+7388,2131,Hillary Clinton,train
+7391,1964,Gray Davis,train
+7398,210,Alvaro Uribe,train
+7400,786,Carlos Menem,val
+7402,1047,Colin Powell,train
+7403,127,Alejandro Toledo,train
+7405,1871,George W Bush,train
+7406,2288,Jacques Chirac,train
+7411,788,Carlos Moya,train
+7412,3100,Kim Ryong-sung,train
+7413,4963,Serena Williams,val
+7416,373,Ariel Sharon,train
+7422,4012,Naomi Watts,test
+7427,4327,Pervez Musharraf,train
+7428,4241,Paul Bremer,train
+7430,1871,George W Bush,train
+7431,4057,Nestor Kirchner,train
+7432,3737,Michael Bloomberg,train
+7433,4003,Nancy Pelosi,train
+7440,2131,Hillary Clinton,train
+7443,4333,Pete Sampras,train
+7445,127,Alejandro Toledo,train
+7447,5458,Tony Blair,test
+7448,1871,George W Bush,train
+7450,2941,Junichiro Koizumi,train
+7451,3383,Lucio Gutierrez,train
+7459,2721,John Howard,val
+7462,1871,George W Bush,train
+7463,4116,Norah Jones,train
+7466,2288,Jacques Chirac,train
+7469,1404,Donald Rumsfeld,val
+7471,248,Andre Agassi,train
+7476,2155,Howard Dean,train
+7477,1871,George W Bush,train
+7479,2290,Jacques Rogge,test
+7485,1047,Colin Powell,train
+7486,1871,George W Bush,train
+7489,1871,George W Bush,train
+7490,2570,Jiang Zemin,test
+7493,2688,John Bolton,train
+7498,5065,Spencer Abraham,train
+7503,531,Bill Clinton,train
+7504,2884,Juan Carlos Ferrero,train
+7505,4867,Saddam Hussein,train
+7507,304,Angelina Jolie,train
+7512,1871,George W Bush,train
+7513,2288,Jacques Chirac,train
+7516,1940,Gonzalo Sanchez de Lozada,train
+7527,5569,Vladimir Putin,train
+7530,3011,Keanu Reeves,train
+7536,2659,Joe Lieberman,train
+7539,3202,Laura Bush,train
+7540,1933,Gloria Macapagal Arroyo,train
+7542,3947,Mohammed Al-Douri,train
+7548,127,Alejandro Toledo,train
+7552,1047,Colin Powell,train
+7555,2846,Jose Maria Aznar,test
+7556,2279,Jackie Chan,train
+7557,5428,Tom Ridge,test
+7567,2506,Jennifer Aniston,train
+7568,2276,Jack Straw,train
+7573,4963,Serena Williams,val
+7577,1871,George W Bush,train
+7583,549,Bill McBride,train
+7588,1871,George W Bush,train
+7591,1704,Fidel Castro,train
+7592,2750,John Paul II,val
+7598,2659,Joe Lieberman,train
+7599,1871,George W Bush,train
+7603,1871,George W Bush,train
+7605,5039,Silvio Berlusconi,test
+7606,1871,George W Bush,train
+7607,2175,Hugo Chavez,train
+7608,2307,James Blake,val
+7611,4606,Richard Myers,train
+7613,385,Arnold Schwarzenegger,val
+7617,1892,Gerhard Schroeder,val
+7618,1207,David Beckham,train
+7620,1892,Gerhard Schroeder,val
+7621,5458,Tony Blair,test
+7624,1871,George W Bush,train
+7626,1871,George W Bush,train
+7627,2175,Hugo Chavez,train
+7629,2682,John Ashcroft,train
+7632,1871,George W Bush,train
+7633,5458,Tony Blair,test
+7635,4063,Nicanor Duarte Frutos,train
+7637,2941,Junichiro Koizumi,train
+7639,1871,George W Bush,train
+7646,1871,George W Bush,train
+7650,2846,Jose Maria Aznar,test
+7655,2131,Hillary Clinton,train
+7661,2768,John Snow,train
+7664,1871,George W Bush,train
+7668,4878,Salma Hayek,val
+7669,1871,George W Bush,train
+7673,3434,Mahmoud Abbas,train
+7674,2279,Jackie Chan,train
+7683,1871,George W Bush,train
+7686,1871,George W Bush,train
+7687,1964,Gray Davis,train
+7690,2941,Junichiro Koizumi,train
+7693,1871,George W Bush,train
+7694,3885,Mike Weir,train
+7698,2746,John Negroponte,train
+7699,5583,Walter Mondale,val
+7701,3351,Lleyton Hewitt,val
+7705,1871,George W Bush,train
+7714,1892,Gerhard Schroeder,val
+7716,2477,Jeb Bush,train
+7724,1047,Colin Powell,train
+7726,1871,George W Bush,train
+7728,3401,Luiz Inacio Lula da Silva,test
+7729,1871,George W Bush,train
+7730,1047,Colin Powell,train
+7732,4327,Pervez Musharraf,train
+7733,1892,Gerhard Schroeder,val
+7737,538,Bill Gates,test
+7738,373,Ariel Sharon,train
+7741,1047,Colin Powell,train
+7742,2453,Jean Chretien,train
+7745,2846,Jose Maria Aznar,test
+7748,5458,Tony Blair,test
+7755,4456,Queen Elizabeth II,train
+7756,5039,Silvio Berlusconi,test
+7760,1047,Colin Powell,train
+7763,2210,Igor Ivanov,test
+7769,4836,Rudolph Giuliani,train
+7770,2276,Jack Straw,train
+7772,4116,Norah Jones,train
+7779,223,Amelie Mauresmo,train
+7780,304,Angelina Jolie,train
+7782,2623,Jiri Novak,train
+7785,4760,Roger Federer,val
+7789,1892,Gerhard Schroeder,val
+7793,2570,Jiang Zemin,test
+7794,2922,Julie Gerberding,val
+7796,4289,Paul Wolfowitz,test
+7798,2276,Jack Straw,train
+7799,2507,Jennifer Capriati,test
+7800,2155,Howard Dean,train
+7801,1871,George W Bush,train
+7805,1871,George W Bush,train
+7806,4057,Nestor Kirchner,train
+7807,5481,Trent Lott,val
+7809,1207,David Beckham,train
+7810,1871,George W Bush,train
+7812,127,Alejandro Toledo,train
+7824,786,Carlos Menem,val
+7826,2043,Hans Blix,train
+7827,2507,Jennifer Capriati,test
+7829,3202,Laura Bush,train
+7830,2276,Jack Straw,train
+7831,1871,George W Bush,train
+7832,5428,Tom Ridge,test
+7833,1871,George W Bush,train
+7835,1993,Guillermo Coria,train
+7839,4963,Serena Williams,val
+7840,4566,Renee Zellweger,train
+7841,1871,George W Bush,train
+7842,3351,Lleyton Hewitt,val
+7843,1933,Gloria Macapagal Arroyo,train
+7845,4836,Rudolph Giuliani,train
+7847,5354,Tiger Woods,train
+7848,3434,Mahmoud Abbas,train
+7849,2279,Jackie Chan,train
+7851,1047,Colin Powell,train
+7853,4057,Nestor Kirchner,train
+7855,1047,Colin Powell,train
+7857,1892,Gerhard Schroeder,val
+7860,3430,Mahathir Mohamad,test
+7861,538,Bill Gates,test
+7862,1892,Gerhard Schroeder,val
+7863,1047,Colin Powell,train
+7864,248,Andre Agassi,train
+7875,2131,Hillary Clinton,train
+7882,2453,Jean Chretien,train
+7883,1940,Gonzalo Sanchez de Lozada,train
+7884,4572,Ricardo Lagos,train
+7885,1047,Colin Powell,train
+7886,4867,Saddam Hussein,train
+7894,2163,Hu Jintao,train
+7895,373,Ariel Sharon,train
+7898,2682,John Ashcroft,train
+7904,2746,John Negroponte,train
+7907,4403,Pierce Brosnan,train
+7911,1871,George W Bush,train
+7913,3351,Lleyton Hewitt,val
+7914,1207,David Beckham,train
+7917,1871,George W Bush,train
+7922,4963,Serena Williams,val
+7925,2941,Junichiro Koizumi,train
+7927,385,Arnold Schwarzenegger,val
+7928,127,Alejandro Toledo,train
+7933,2452,Jean Charest,train
+7934,1047,Colin Powell,train
+7935,5428,Tom Ridge,test
+7942,2163,Hu Jintao,train
+7944,2210,Igor Ivanov,test
+7958,3704,Megawati Sukarnoputri,train
+7959,2750,John Paul II,val
+7970,2746,John Negroponte,train
+7972,385,Arnold Schwarzenegger,val
+7975,1404,Donald Rumsfeld,val
+7980,2682,John Ashcroft,train
+7987,4963,Serena Williams,val
+7990,385,Arnold Schwarzenegger,val
+7992,1871,George W Bush,train
+7995,2452,Jean Charest,train
+7998,373,Ariel Sharon,train
+8003,5458,Tony Blair,test
+8004,20,Abdullah Gul,train
+8005,2922,Julie Gerberding,val
+8007,385,Arnold Schwarzenegger,val
+8008,2884,Juan Carlos Ferrero,train
+8011,1871,George W Bush,train
+8013,1871,George W Bush,train
+8024,1871,George W Bush,train
+8025,1404,Donald Rumsfeld,val
+8027,1892,Gerhard Schroeder,val
+8029,2276,Jack Straw,train
+8032,1871,George W Bush,train
+8033,1871,George W Bush,train
+8039,3434,Mahmoud Abbas,train
+8044,2680,John Allen Muhammad,train
+8046,385,Arnold Schwarzenegger,val
+8050,5441,Tommy Franks,train
+8059,4572,Ricardo Lagos,train
+8060,1871,George W Bush,train
+8062,1871,George W Bush,train
+8064,4592,Richard Gephardt,val
+8071,3401,Luiz Inacio Lula da Silva,test
+8072,1871,George W Bush,train
+8073,2453,Jean Chretien,train
+8074,876,Charles Moose,test
+8077,2514,Jennifer Lopez,val
+8078,1933,Gloria Macapagal Arroyo,train
+8079,3767,Michael Jackson,train
+8085,5413,Tom Hanks,val
+8089,1047,Colin Powell,train
+8091,3737,Michael Bloomberg,train
+8092,210,Alvaro Uribe,train
+8093,1892,Gerhard Schroeder,val
+8097,5541,Vicente Fox,train
+8102,706,Britney Spears,val
+8107,1404,Donald Rumsfeld,val
+8111,2530,Jeremy Greenstock,train
+8113,4456,Queen Elizabeth II,train
+8114,2307,James Blake,val
+8117,3704,Megawati Sukarnoputri,train
+8122,4606,Richard Myers,train
+8124,2288,Jacques Chirac,train
+8135,2746,John Negroponte,train
+8137,1933,Gloria Macapagal Arroyo,train
+8141,5039,Silvio Berlusconi,test
+8142,3728,Meryl Streep,train
+8144,1404,Donald Rumsfeld,val
+8145,1892,Gerhard Schroeder,val
+8146,1047,Colin Powell,train
+8147,3947,Mohammed Al-Douri,train
+8150,1383,Dominique de Villepin,train
+8152,1871,George W Bush,train
+8154,2175,Hugo Chavez,train
+8158,1482,Edmund Stoiber,test
+8161,5441,Tommy Franks,train
+8162,831,Catherine Zeta-Jones,train
+8163,373,Ariel Sharon,train
+8167,2288,Jacques Chirac,train
+8168,5354,Tiger Woods,train
+8172,5458,Tony Blair,test
+8180,2453,Jean Chretien,train
+8181,1047,Colin Powell,train
+8182,1871,George W Bush,train
+8183,531,Bill Clinton,train
+8190,4116,Norah Jones,train
+8192,370,Ari Fleischer,train
+8198,1871,George W Bush,train
+8200,1207,David Beckham,train
+8204,3737,Michael Bloomberg,train
+8210,3947,Mohammed Al-Douri,train
+8216,5354,Tiger Woods,train
+8218,1871,George W Bush,train
+8220,210,Alvaro Uribe,train
+8223,1871,George W Bush,train
+8227,1871,George W Bush,train
+8228,1047,Colin Powell,train
+8238,1047,Colin Powell,train
+8241,370,Ari Fleischer,train
+8247,1047,Colin Powell,train
+8251,4878,Salma Hayek,val
+8253,3351,Lleyton Hewitt,val
+8256,4241,Paul Bremer,train
+8257,4572,Ricardo Lagos,train
+8261,3100,Kim Ryong-sung,train
+8263,2175,Hugo Chavez,train
+8266,3704,Megawati Sukarnoputri,train
+8270,2507,Jennifer Capriati,test
+8275,5448,Tommy Thompson,train
+8277,127,Alejandro Toledo,train
+8289,4057,Nestor Kirchner,train
+8294,2210,Igor Ivanov,test
+8298,3728,Meryl Streep,train
+8305,2721,John Howard,val
+8306,788,Carlos Moya,train
+8309,5363,Tim Henman,train
+8310,1871,George W Bush,train
+8313,373,Ariel Sharon,train
+8315,1871,George W Bush,train
+8317,4551,Recep Tayyip Erdogan,test
+8323,1866,George Robertson,train
+8324,538,Bill Gates,test
+8327,788,Carlos Moya,train
+8328,2453,Jean Chretien,train
+8332,1871,George W Bush,train
+8335,417,Atal Bihari Vajpayee,train
+8340,1871,George W Bush,train
+8344,2941,Junichiro Koizumi,train
+8345,4592,Richard Gephardt,val
+8346,5541,Vicente Fox,train
+8349,1347,Dick Cheney,train
+8352,2424,Jason Kidd,train
+8353,1047,Colin Powell,train
+8355,4003,Nancy Pelosi,train
+8356,291,Andy Roddick,train
+8360,1945,Gordon Brown,train
+8361,5536,Venus Williams,train
+8363,4572,Ricardo Lagos,train
+8365,1871,George W Bush,train
+8368,1047,Colin Powell,train
+8371,3947,Mohammed Al-Douri,train
+8372,5569,Vladimir Putin,train
+8374,1871,George W Bush,train
+8379,2307,James Blake,val
+8382,2688,John Bolton,train
+8388,1892,Gerhard Schroeder,val
+8389,2682,John Ashcroft,train
+8390,5458,Tony Blair,test
+8392,2027,Hamid Karzai,train
+8393,1993,Guillermo Coria,train
+8394,3327,Lindsay Davenport,train
+8396,5458,Tony Blair,test
+8407,3011,Keanu Reeves,train
+8408,3091,Kim Clijsters,train
+8410,1945,Gordon Brown,train
+8413,4327,Pervez Musharraf,train
+8414,1871,George W Bush,train
+8420,1866,George Robertson,train
+8424,1404,Donald Rumsfeld,val
+8426,786,Carlos Menem,val
+8428,2043,Hans Blix,train
+8435,5481,Trent Lott,val
+8437,788,Carlos Moya,train
+8440,1892,Gerhard Schroeder,val
+8442,2688,John Bolton,train
+8444,3767,Michael Jackson,train
+8454,373,Ariel Sharon,train
+8458,373,Ariel Sharon,train
+8459,5536,Venus Williams,train
+8461,4773,Roh Moo-hyun,train
+8462,3434,Mahmoud Abbas,train
+8463,3351,Lleyton Hewitt,val
+8465,4327,Pervez Musharraf,train
+8467,4241,Paul Bremer,train
+8468,1871,George W Bush,train
+8470,2506,Jennifer Aniston,train
+8471,2210,Igor Ivanov,test
+8472,1404,Donald Rumsfeld,val
+8474,5252,Tang Jiaxuan,test
+8475,1871,George W Bush,train
+8480,3885,Mike Weir,train
+8481,1383,Dominique de Villepin,train
+8493,2941,Junichiro Koizumi,train
+8496,3401,Luiz Inacio Lula da Silva,test
+8501,3737,Michael Bloomberg,train
+8504,2276,Jack Straw,train
+8506,3704,Megawati Sukarnoputri,train
+8507,2530,Jeremy Greenstock,train
+8511,786,Carlos Menem,val
+8514,1871,George W Bush,train
+8516,4836,Rudolph Giuliani,train
+8518,2055,Harrison Ford,val
+8520,5065,Spencer Abraham,train
+8521,3767,Michael Jackson,train
+8522,5458,Tony Blair,test
+8525,2276,Jack Straw,train
+8529,2682,John Ashcroft,train
+8530,531,Bill Clinton,train
+8532,1866,George Robertson,train
+8534,373,Ariel Sharon,train
+8539,1404,Donald Rumsfeld,val
+8547,2055,Harrison Ford,val
+8559,1404,Donald Rumsfeld,val
+8560,4836,Rudolph Giuliani,train
+8561,2210,Igor Ivanov,test
+8563,4773,Roh Moo-hyun,train
+8568,549,Bill McBride,train
+8569,5481,Trent Lott,val
+8571,5441,Tommy Franks,train
+8572,3091,Kim Clijsters,train
+8576,2210,Igor Ivanov,test
+8578,1871,George W Bush,train
+8581,1871,George W Bush,train
+8583,2725,John Kerry,test
+8584,373,Ariel Sharon,train
+8587,2453,Jean Chretien,train
+8589,1871,George W Bush,train
+8596,1871,George W Bush,train
+8598,1047,Colin Powell,train
+8600,2477,Jeb Bush,train
+8602,1892,Gerhard Schroeder,val
+8603,2453,Jean Chretien,train
+8605,1404,Donald Rumsfeld,val
+8612,2746,John Negroponte,train
+8613,5039,Silvio Berlusconi,test
+8615,538,Bill Gates,test
+8616,1047,Colin Powell,train
+8617,2288,Jacques Chirac,train
+8618,5569,Vladimir Putin,train
+8621,5252,Tang Jiaxuan,test
+8622,538,Bill Gates,test
+8627,2682,John Ashcroft,train
+8628,1047,Colin Powell,train
+8630,2043,Hans Blix,train
+8633,1854,George HW Bush,train
+8640,4972,Sergey Lavrov,train
+8641,1871,George W Bush,train
+8642,2131,Hillary Clinton,train
+8650,560,Bill Simon,train
+8657,1892,Gerhard Schroeder,val
+8659,1940,Gonzalo Sanchez de Lozada,train
+8660,2884,Juan Carlos Ferrero,train
+8663,2570,Jiang Zemin,test
+8664,4116,Norah Jones,train
+8669,248,Andre Agassi,train
+8672,4606,Richard Myers,train
+8674,2768,John Snow,train
+8676,5583,Walter Mondale,val
+8677,1871,George W Bush,train
+8686,1487,Eduardo Duhalde,test
+8688,5659,Winona Ryder,test
+8689,2768,John Snow,train
+8690,2332,James Kelly,train
+8692,2453,Jean Chretien,train
+8693,1047,Colin Powell,train
+8696,2884,Juan Carlos Ferrero,train
+8701,2290,Jacques Rogge,test
+8705,538,Bill Gates,test
+8711,385,Arnold Schwarzenegger,val
+8713,5659,Winona Ryder,test
+8715,1892,Gerhard Schroeder,val
+8718,4089,Nicole Kidman,train
+8721,1871,George W Bush,train
+8723,2688,John Bolton,train
+8728,2027,Hamid Karzai,train
+8730,1047,Colin Powell,train
+8732,1871,George W Bush,train
+8733,3351,Lleyton Hewitt,val
+8737,4456,Queen Elizabeth II,train
+8739,4592,Richard Gephardt,val
+8740,4773,Roh Moo-hyun,train
+8753,531,Bill Clinton,train
+8754,1404,Donald Rumsfeld,val
+8756,1347,Dick Cheney,train
+8758,1871,George W Bush,train
+8759,2506,Jennifer Aniston,train
+8760,2514,Jennifer Lopez,val
+8762,1871,George W Bush,train
+8763,1871,George W Bush,train
+8766,1993,Guillermo Coria,train
+8767,373,Ariel Sharon,train
+8772,2210,Igor Ivanov,test
+8775,3794,Michael Schumacher,train
+8776,4975,Sergio Vieira De Mello,val
+8778,2460,Jean-David Levitte,train
+8782,4012,Naomi Watts,test
+8790,831,Catherine Zeta-Jones,train
+8800,3401,Luiz Inacio Lula da Silva,test
+8802,4572,Ricardo Lagos,train
+8807,5541,Vicente Fox,train
+8814,304,Angelina Jolie,train
+8817,3327,Lindsay Davenport,train
+8820,2453,Jean Chretien,train
+8822,4327,Pervez Musharraf,train
+8829,4963,Serena Williams,val
+8831,4963,Serena Williams,val
+8834,4867,Saddam Hussein,train
+8836,2452,Jean Charest,train
+8848,4012,Naomi Watts,test
+8850,2027,Hamid Karzai,train
+8851,4241,Paul Bremer,train
+8853,304,Angelina Jolie,train
+8854,1871,George W Bush,train
+8857,2746,John Negroponte,train
+8858,5458,Tony Blair,test
+8859,2941,Junichiro Koizumi,train
+8863,4057,Nestor Kirchner,train
+8865,4333,Pete Sampras,train
+8869,1704,Fidel Castro,train
+8874,2175,Hugo Chavez,train
+8878,1871,George W Bush,train
+8883,5408,Tom Daschle,train
+8886,4116,Norah Jones,train
+8897,3430,Mahathir Mohamad,test
+8898,2288,Jacques Chirac,train
+8901,1892,Gerhard Schroeder,val
+8905,1047,Colin Powell,train
+8906,2920,Julianne Moore,train
+8909,5458,Tony Blair,test
+8915,1871,George W Bush,train
+8917,5354,Tiger Woods,train
+8919,1892,Gerhard Schroeder,val
+8928,786,Carlos Menem,val
+8930,2828,Joschka Fischer,train
+8938,417,Atal Bihari Vajpayee,train
+8940,2828,Joschka Fischer,train
+8944,2506,Jennifer Aniston,train
+8948,1866,George Robertson,train
+8949,5065,Spencer Abraham,train
+8953,1047,Colin Powell,train
+8957,370,Ari Fleischer,train
+8958,1207,David Beckham,train
+8968,1404,Donald Rumsfeld,val
+8973,4003,Nancy Pelosi,train
+8974,3430,Mahathir Mohamad,test
+8981,5363,Tim Henman,train
+8988,1704,Fidel Castro,train
+8993,1940,Gonzalo Sanchez de Lozada,train
+8995,1871,George W Bush,train
+8997,4963,Serena Williams,val
+8999,3202,Laura Bush,train
+9000,5406,Tom Cruise,train
+9006,417,Atal Bihari Vajpayee,train
+9007,373,Ariel Sharon,train
+9011,1871,George W Bush,train
+9015,706,Britney Spears,val
+9017,5569,Vladimir Putin,train
+9020,2043,Hans Blix,train
+9021,3401,Luiz Inacio Lula da Silva,test
+9022,4116,Norah Jones,train
+9023,2043,Hans Blix,train
+9024,1047,Colin Powell,train
+9028,2307,James Blake,val
+9032,3434,Mahmoud Abbas,train
+9034,1871,George W Bush,train
+9035,1047,Colin Powell,train
+9036,1871,George W Bush,train
+9037,373,Ariel Sharon,train
+9039,3351,Lleyton Hewitt,val
+9049,831,Catherine Zeta-Jones,train
+9057,3202,Laura Bush,train
+9062,373,Ariel Sharon,train
+9063,1871,George W Bush,train
+9065,2506,Jennifer Aniston,train
+9066,1871,George W Bush,train
+9067,4566,Renee Zellweger,train
+9069,831,Catherine Zeta-Jones,train
+9073,4327,Pervez Musharraf,train
+9077,1047,Colin Powell,train
+9080,1871,George W Bush,train
+9083,5659,Winona Ryder,test
+9087,1047,Colin Powell,train
+9089,2507,Jennifer Capriati,test
+9095,2288,Jacques Chirac,train
+9097,5428,Tom Ridge,test
+9104,2507,Jennifer Capriati,test
+9105,4242,Paul Burrell,train
+9107,4606,Richard Myers,train
+9108,4063,Nicanor Duarte Frutos,train
+9109,1871,George W Bush,train
+9112,2438,Javier Solana,train
+9114,2680,John Allen Muhammad,train
+9116,3127,Kofi Annan,train
+9118,5569,Vladimir Putin,train
+9122,2623,Jiri Novak,train
+9127,2570,Jiang Zemin,test
+9131,1871,George W Bush,train
+9132,20,Abdullah Gul,train
+9134,373,Ariel Sharon,train
+9135,2530,Jeremy Greenstock,train
+9136,2941,Junichiro Koizumi,train
+9138,2453,Jean Chretien,train
+9148,4975,Sergio Vieira De Mello,val
+9149,1892,Gerhard Schroeder,val
+9150,1892,Gerhard Schroeder,val
+9151,1933,Gloria Macapagal Arroyo,train
+9155,1871,George W Bush,train
+9156,1871,George W Bush,train
+9157,4057,Nestor Kirchner,train
+9160,2941,Junichiro Koizumi,train
+9162,2941,Junichiro Koizumi,train
+9164,2027,Hamid Karzai,train
+9174,1047,Colin Powell,train
+9176,3351,Lleyton Hewitt,val
+9180,1866,George Robertson,train
+9181,1383,Dominique de Villepin,train
+9184,1945,Gordon Brown,train
+9185,549,Bill McBride,train
+9186,1871,George W Bush,train
+9189,876,Charles Moose,test
+9193,2453,Jean Chretien,train
+9194,3127,Kofi Annan,train
+9198,2884,Juan Carlos Ferrero,train
+9199,1871,George W Bush,train
+9200,1871,George W Bush,train
+9201,1047,Colin Powell,train
+9203,876,Charles Moose,test
+9205,5659,Winona Ryder,test
+9208,1047,Colin Powell,train
+9210,1871,George W Bush,train
+9225,2941,Junichiro Koizumi,train
+9226,5541,Vicente Fox,train
+9235,4551,Recep Tayyip Erdogan,test
+9242,1892,Gerhard Schroeder,val
+9252,1892,Gerhard Schroeder,val
+9255,2721,John Howard,val
+9256,1252,David Nalbandian,test
+9260,1482,Edmund Stoiber,test
+9261,4551,Recep Tayyip Erdogan,test
+9262,1404,Donald Rumsfeld,val
+9267,2288,Jacques Chirac,train
+9268,1871,George W Bush,train
+9271,5659,Winona Ryder,test
+9272,4760,Roger Federer,val
+9273,3737,Michael Bloomberg,train
+9278,1871,George W Bush,train
+9282,127,Alejandro Toledo,train
+9283,2746,John Negroponte,train
+9284,3011,Keanu Reeves,train
+9287,5458,Tony Blair,test
+9289,1404,Donald Rumsfeld,val
+9292,127,Alejandro Toledo,train
+9293,1892,Gerhard Schroeder,val
+9294,5039,Silvio Berlusconi,test
+9295,2725,John Kerry,test
+9296,1871,George W Bush,train
+9302,1892,Gerhard Schroeder,val
+9303,3202,Laura Bush,train
+9306,5569,Vladimir Putin,train
+9313,4057,Nestor Kirchner,train
+9320,3434,Mahmoud Abbas,train
+9326,2021,Halle Berry,test
+9328,1871,George W Bush,train
+9330,1866,George Robertson,train
+9334,291,Andy Roddick,train
+9335,1059,Condoleezza Rice,val
+9336,4012,Naomi Watts,test
+9342,2721,John Howard,val
+9343,3728,Meryl Streep,train
+9351,3127,Kofi Annan,train
+9352,1871,George W Bush,train
+9355,4867,Saddam Hussein,train
+9356,1047,Colin Powell,train
+9357,2021,Halle Berry,test
+9358,1047,Colin Powell,train
+9361,4773,Roh Moo-hyun,train
+9363,5605,Wen Jiabao,train
+9366,2514,Jennifer Lopez,val
+9377,1047,Colin Powell,train
+9380,2175,Hugo Chavez,train
+9382,2682,John Ashcroft,train
+9386,1704,Fidel Castro,train
+9387,4773,Roh Moo-hyun,train
+9392,5569,Vladimir Putin,train
+9396,2210,Igor Ivanov,test
+9399,1252,David Nalbandian,test
+9400,2021,Halle Berry,test
+9403,3704,Megawati Sukarnoputri,train
+9406,2288,Jacques Chirac,train
+9407,5039,Silvio Berlusconi,test
+9411,2682,John Ashcroft,train
+9419,786,Carlos Menem,val
+9421,1047,Colin Powell,train
+9426,3434,Mahmoud Abbas,train
+9430,2725,John Kerry,test
+9435,2846,Jose Maria Aznar,test
+9437,2682,John Ashcroft,train
+9439,4551,Recep Tayyip Erdogan,test
+9446,4963,Serena Williams,val
+9447,2721,John Howard,val
+9448,3885,Mike Weir,train
+9455,5354,Tiger Woods,train
+9458,2175,Hugo Chavez,train
+9465,1047,Colin Powell,train
+9466,1892,Gerhard Schroeder,val
+9467,1871,George W Bush,train
+9471,1892,Gerhard Schroeder,val
+9473,321,Anna Kournikova,val
+9474,2507,Jennifer Capriati,test
+9475,5458,Tony Blair,test
+9478,1871,George W Bush,train
+9479,2514,Jennifer Lopez,val
+9480,3401,Luiz Inacio Lula da Silva,test
+9481,5065,Spencer Abraham,train
+9482,1871,George W Bush,train
+9484,1047,Colin Powell,train
+9487,5458,Tony Blair,test
+9490,1871,George W Bush,train
+9491,1866,George Robertson,train
+9496,2027,Hamid Karzai,train
+9498,4963,Serena Williams,val
+9499,1207,David Beckham,train
+9502,3351,Lleyton Hewitt,val
+9503,304,Angelina Jolie,train
+9505,2846,Jose Maria Aznar,test
+9508,831,Catherine Zeta-Jones,train
+9509,4773,Roh Moo-hyun,train
+9513,2725,John Kerry,test
+9515,1871,George W Bush,train
+9516,4878,Salma Hayek,val
+9522,5458,Tony Blair,test
+9525,5354,Tiger Woods,train
+9526,2920,Julianne Moore,train
+9530,1871,George W Bush,train
+9531,3434,Mahmoud Abbas,train
+9538,1871,George W Bush,train
+9540,1047,Colin Powell,train
+9541,1871,George W Bush,train
+9542,2276,Jack Straw,train
+9545,2175,Hugo Chavez,train
+9549,5569,Vladimir Putin,train
+9557,2288,Jacques Chirac,train
+9563,1993,Guillermo Coria,train
+9564,2438,Javier Solana,train
+9566,3327,Lindsay Davenport,train
+9572,2884,Juan Carlos Ferrero,train
+9575,5458,Tony Blair,test
+9578,1047,Colin Powell,train
+9579,3947,Mohammed Al-Douri,train
+9580,3794,Michael Schumacher,train
+9581,2276,Jack Straw,train
+9582,1892,Gerhard Schroeder,val
+9584,5039,Silvio Berlusconi,test
+9588,3202,Laura Bush,train
+9589,3728,Meryl Streep,train
+9596,3794,Michael Schumacher,train
+9599,831,Catherine Zeta-Jones,train
+9602,4012,Naomi Watts,test
+9604,4606,Richard Myers,train
+9605,2846,Jose Maria Aznar,test
+9608,2453,Jean Chretien,train
+9610,5408,Tom Daschle,train
+9612,2279,Jackie Chan,train
+9613,2941,Junichiro Koizumi,train
+9614,531,Bill Clinton,train
+9615,4963,Serena Williams,val
+9617,3401,Luiz Inacio Lula da Silva,test
+9619,2682,John Ashcroft,train
+9625,5458,Tony Blair,test
+9627,2721,John Howard,val
+9628,5441,Tommy Franks,train
+9630,4551,Recep Tayyip Erdogan,test
+9632,5408,Tom Daschle,train
+9633,706,Britney Spears,val
+9635,210,Alvaro Uribe,train
+9644,1871,George W Bush,train
+9647,531,Bill Clinton,train
+9654,3202,Laura Bush,train
+9659,2288,Jacques Chirac,train
+9660,5458,Tony Blair,test
+9666,4242,Paul Burrell,train
+9675,2043,Hans Blix,train
+9678,4572,Ricardo Lagos,train
+9681,4551,Recep Tayyip Erdogan,test
+9682,1047,Colin Powell,train
+9684,1871,George W Bush,train
+9691,5354,Tiger Woods,train
+9693,3091,Kim Clijsters,train
+9695,5428,Tom Ridge,test
+9696,1871,George W Bush,train
+9698,317,Ann Veneman,train
+9700,2570,Jiang Zemin,test
+9701,531,Bill Clinton,train
+9703,127,Alejandro Toledo,train
+9706,1704,Fidel Castro,train
+9710,5569,Vladimir Putin,train
+9711,1871,George W Bush,train
+9715,4551,Recep Tayyip Erdogan,test
+9722,1866,George Robertson,train
+9723,1047,Colin Powell,train
+9725,2884,Juan Carlos Ferrero,train
+9728,1404,Donald Rumsfeld,val
+9729,1871,George W Bush,train
+9736,1933,Gloria Macapagal Arroyo,train
+9738,2477,Jeb Bush,train
+9742,4963,Serena Williams,val
+9747,2941,Junichiro Koizumi,train
+9748,4606,Richard Myers,train
+9750,2920,Julianne Moore,train
+9751,2828,Joschka Fischer,train
+9753,1945,Gordon Brown,train
+9754,373,Ariel Sharon,train
+9755,248,Andre Agassi,train
+9760,4836,Rudolph Giuliani,train
+9764,1704,Fidel Castro,train
+9769,2514,Jennifer Lopez,val
+9771,1207,David Beckham,train
+9780,4456,Queen Elizabeth II,train
+9782,5569,Vladimir Putin,train
+9787,2688,John Bolton,train
+9803,385,Arnold Schwarzenegger,val
+9808,1047,Colin Powell,train
+9815,1871,George W Bush,train
+9817,1047,Colin Powell,train
+9819,2507,Jennifer Capriati,test
+9821,2750,John Paul II,val
+9822,3327,Lindsay Davenport,train
+9824,5458,Tony Blair,test
+9825,2290,Jacques Rogge,test
+9828,2688,John Bolton,train
+9829,1871,George W Bush,train
+9830,1871,George W Bush,train
+9833,1047,Colin Powell,train
+9834,4012,Naomi Watts,test
+9835,2682,John Ashcroft,train
+9836,1871,George W Bush,train
+9850,2332,James Kelly,train
+9854,385,Arnold Schwarzenegger,val
+9868,2682,John Ashcroft,train
+9872,2682,John Ashcroft,train
+9874,4456,Queen Elizabeth II,train
+9879,1404,Donald Rumsfeld,val
+9882,1482,Edmund Stoiber,test
+9883,1047,Colin Powell,train
+9887,1871,George W Bush,train
+9888,5065,Spencer Abraham,train
+9889,3566,Mark Philippoussis,val
+9891,1207,David Beckham,train
+9894,831,Catherine Zeta-Jones,train
+9900,1871,George W Bush,train
+9906,5039,Silvio Berlusconi,test
+9908,1047,Colin Powell,train
+9910,1871,George W Bush,train
+9913,5408,Tom Daschle,train
+9918,3166,Lance Armstrong,test
+9925,4592,Richard Gephardt,val
+9933,385,Arnold Schwarzenegger,val
+9935,4566,Renee Zellweger,train
+9945,5458,Tony Blair,test
+9946,2682,John Ashcroft,train
+9947,1404,Donald Rumsfeld,val
+9948,4963,Serena Williams,val
+9953,2530,Jeremy Greenstock,train
+9958,5458,Tony Blair,test
+9960,1704,Fidel Castro,train
+9968,1404,Donald Rumsfeld,val
+9971,373,Ariel Sharon,train
+9976,5408,Tom Daschle,train
+9982,1933,Gloria Macapagal Arroyo,train
+9983,2027,Hamid Karzai,train
+9988,560,Bill Simon,train
+9990,1964,Gray Davis,train
+9991,2750,John Paul II,val
+9996,3434,Mahmoud Abbas,train
+9999,3127,Kofi Annan,train
+10001,3202,Laura Bush,train
+10002,1871,George W Bush,train
+10007,1047,Colin Powell,train
+10009,1871,George W Bush,train
+10012,1047,Colin Powell,train
+10022,4572,Ricardo Lagos,train
+10028,2682,John Ashcroft,train
+10033,1892,Gerhard Schroeder,val
+10038,4606,Richard Myers,train
+10043,304,Angelina Jolie,train
+10050,3941,Mohammad Khatami,train
+10053,4867,Saddam Hussein,train
+10054,2175,Hugo Chavez,train
+10060,3401,Luiz Inacio Lula da Silva,test
+10061,4593,Richard Gere,val
+10062,20,Abdullah Gul,train
+10068,5363,Tim Henman,train
+10075,2941,Junichiro Koizumi,train
+10076,2055,Harrison Ford,val
+10081,3202,Laura Bush,train
+10082,5441,Tommy Franks,train
+10083,1871,George W Bush,train
+10088,2846,Jose Maria Aznar,test
+10089,210,Alvaro Uribe,train
+10090,5408,Tom Daschle,train
+10093,2507,Jennifer Capriati,test
+10094,2290,Jacques Rogge,test
+10096,1892,Gerhard Schroeder,val
+10097,1207,David Beckham,train
+10100,2725,John Kerry,test
+10106,5448,Tommy Thompson,train
+10107,1940,Gonzalo Sanchez de Lozada,train
+10111,4592,Richard Gephardt,val
+10113,3100,Kim Ryong-sung,train
+10115,2506,Jennifer Aniston,train
+10117,385,Arnold Schwarzenegger,val
+10118,4057,Nestor Kirchner,train
+10123,2453,Jean Chretien,train
+10124,210,Alvaro Uribe,train
+10130,5458,Tony Blair,test
+10131,2507,Jennifer Capriati,test
+10133,2570,Jiang Zemin,test
+10137,4566,Renee Zellweger,train
+10138,1892,Gerhard Schroeder,val
+10141,5354,Tiger Woods,train
+10145,2746,John Negroponte,train
+10149,1047,Colin Powell,train
+10150,2884,Juan Carlos Ferrero,train
+10154,788,Carlos Moya,train
+10156,3885,Mike Weir,train
+10162,5481,Trent Lott,val
+10163,3885,Mike Weir,train
+10164,4289,Paul Wolfowitz,test
+10167,5481,Trent Lott,val
+10168,4327,Pervez Musharraf,train
+10170,5413,Tom Hanks,val
+10171,5252,Tang Jiaxuan,test
+10174,127,Alejandro Toledo,train
+10176,2750,John Paul II,val
+10181,4975,Sergio Vieira De Mello,val
+10188,385,Arnold Schwarzenegger,val
+10191,1871,George W Bush,train
+10192,304,Angelina Jolie,train
+10198,2920,Julianne Moore,train
+10200,2438,Javier Solana,train
+10204,1047,Colin Powell,train
+10205,3704,Megawati Sukarnoputri,train
+10209,2920,Julianne Moore,train
+10212,2688,John Bolton,train
+10213,1871,George W Bush,train
+10214,876,Charles Moose,test
+10215,127,Alejandro Toledo,train
+10216,127,Alejandro Toledo,train
+10217,5458,Tony Blair,test
+10223,1047,Colin Powell,train
+10224,2477,Jeb Bush,train
+10228,2725,John Kerry,test
+10232,223,Amelie Mauresmo,train
+10234,3351,Lleyton Hewitt,val
+10237,5354,Tiger Woods,train
+10240,1047,Colin Powell,train
+10243,5541,Vicente Fox,train
+10244,1047,Colin Powell,train
+10247,2941,Junichiro Koizumi,train
+10250,1871,George W Bush,train
+10251,2424,Jason Kidd,train
+10252,4836,Rudolph Giuliani,train
+10254,2922,Julie Gerberding,val
+10256,5458,Tony Blair,test
+10257,2768,John Snow,train
+10265,1047,Colin Powell,train
+10267,5230,Taha Yassin Ramadan,test
+10268,788,Carlos Moya,train
+10272,3351,Lleyton Hewitt,val
+10273,3383,Lucio Gutierrez,train
+10284,2682,John Ashcroft,train
+10286,2884,Juan Carlos Ferrero,train
+10287,2507,Jennifer Capriati,test
+10290,5481,Trent Lott,val
+10292,1404,Donald Rumsfeld,val
+10295,5458,Tony Blair,test
+10299,4592,Richard Gephardt,val
+10300,5458,Tony Blair,test
+10302,2452,Jean Charest,train
+10303,3566,Mark Philippoussis,val
+10305,3351,Lleyton Hewitt,val
+10309,1047,Colin Powell,train
+10310,1871,George W Bush,train
+10311,2199,Ian Thorpe,train
+10314,5458,Tony Blair,test
+10318,2279,Jackie Chan,train
+10324,5458,Tony Blair,test
+10325,5354,Tiger Woods,train
+10326,373,Ariel Sharon,train
+10327,1047,Colin Powell,train
+10328,5428,Tom Ridge,test
+10330,5408,Tom Daschle,train
+10331,2175,Hugo Chavez,train
+10333,5704,Yoriko Kawaguchi,train
+10340,291,Andy Roddick,train
+10347,4057,Nestor Kirchner,train
+10348,1933,Gloria Macapagal Arroyo,train
+10353,3166,Lance Armstrong,test
+10355,1871,George W Bush,train
+10356,3091,Kim Clijsters,train
+10362,5458,Tony Blair,test
+10367,3737,Michael Bloomberg,train
+10372,2043,Hans Blix,train
+10377,876,Charles Moose,test
+10379,1866,George Robertson,train
+10383,4972,Sergey Lavrov,train
+10385,3430,Mahathir Mohamad,test
+10386,5458,Tony Blair,test
+10387,2288,Jacques Chirac,train
+10390,3401,Luiz Inacio Lula da Silva,test
+10399,5536,Venus Williams,train
+10400,417,Atal Bihari Vajpayee,train
+10404,4963,Serena Williams,val
+10409,2530,Jeremy Greenstock,train
+10413,373,Ariel Sharon,train
+10415,2199,Ian Thorpe,train
+10416,248,Andre Agassi,train
+10420,5441,Tommy Franks,train
+10422,4593,Richard Gere,val
+10423,5704,Yoriko Kawaguchi,train
+10424,1871,George W Bush,train
+10427,4760,Roger Federer,val
+10431,2043,Hans Blix,train
+10435,2021,Halle Berry,test
+10442,417,Atal Bihari Vajpayee,train
+10448,317,Ann Veneman,train
+10455,4566,Renee Zellweger,train
+10462,5458,Tony Blair,test
+10465,1383,Dominique de Villepin,train
+10471,1871,George W Bush,train
+10475,3327,Lindsay Davenport,train
+10477,4963,Serena Williams,val
+10482,2453,Jean Chretien,train
+10483,4592,Richard Gephardt,val
+10491,2530,Jeremy Greenstock,train
+10497,3737,Michael Bloomberg,train
+10500,788,Carlos Moya,train
+10503,1871,George W Bush,train
+10504,1871,George W Bush,train
+10505,4116,Norah Jones,train
+10507,2682,John Ashcroft,train
+10508,1892,Gerhard Schroeder,val
+10510,2846,Jose Maria Aznar,test
+10511,4057,Nestor Kirchner,train
+10512,5458,Tony Blair,test
+10519,5569,Vladimir Putin,train
+10521,5363,Tim Henman,train
+10523,5458,Tony Blair,test
+10524,1993,Guillermo Coria,train
+10526,2175,Hugo Chavez,train
+10533,2530,Jeremy Greenstock,train
+10535,2460,Jean-David Levitte,train
+10536,1892,Gerhard Schroeder,val
+10539,3100,Kim Ryong-sung,train
+10541,4551,Recep Tayyip Erdogan,test
+10545,1871,George W Bush,train
+10547,4963,Serena Williams,val
+10550,2288,Jacques Chirac,train
+10551,2452,Jean Charest,train
+10554,1047,Colin Powell,train
+10555,3566,Mark Philippoussis,val
+10557,1871,George W Bush,train
+10558,3566,Mark Philippoussis,val
+10566,1047,Colin Powell,train
+10574,4403,Pierce Brosnan,train
+10577,5569,Vladimir Putin,train
+10579,2175,Hugo Chavez,train
+10580,1892,Gerhard Schroeder,val
+10590,3202,Laura Bush,train
+10592,1487,Eduardo Duhalde,test
+10600,1866,George Robertson,train
+10604,2884,Juan Carlos Ferrero,train
+10605,1047,Colin Powell,train
+10608,4760,Roger Federer,val
+10611,1047,Colin Powell,train
+10612,3351,Lleyton Hewitt,val
+10615,2920,Julianne Moore,train
+10617,5458,Tony Blair,test
+10618,1704,Fidel Castro,train
+10619,4963,Serena Williams,val
+10625,1871,George W Bush,train
+10626,1207,David Beckham,train
+10627,2507,Jennifer Capriati,test
+10633,5428,Tom Ridge,test
+10637,2424,Jason Kidd,train
+10638,1047,Colin Powell,train
+10639,2453,Jean Chretien,train
+10640,1964,Gray Davis,train
+10641,4593,Richard Gere,val
+10642,4963,Serena Williams,val
+10643,1892,Gerhard Schroeder,val
+10647,5458,Tony Blair,test
+10648,5605,Wen Jiabao,train
+10655,2453,Jean Chretien,train
+10657,3127,Kofi Annan,train
+10658,2750,John Paul II,val
+10661,1047,Colin Powell,train
+10662,2680,John Allen Muhammad,train
+10666,2507,Jennifer Capriati,test
+10668,706,Britney Spears,val
+10669,4456,Queen Elizabeth II,train
+10672,2307,James Blake,val
+10677,1892,Gerhard Schroeder,val
+10681,3794,Michael Schumacher,train
+10694,2210,Igor Ivanov,test
+10695,4456,Queen Elizabeth II,train
+10696,2055,Harrison Ford,val
+10707,4836,Rudolph Giuliani,train
+10710,1871,George W Bush,train
+10712,4963,Serena Williams,val
+10714,2460,Jean-David Levitte,train
+10715,1404,Donald Rumsfeld,val
+10717,373,Ariel Sharon,train
+10722,5458,Tony Blair,test
+10737,1871,George W Bush,train
+10739,4963,Serena Williams,val
+10740,2288,Jacques Chirac,train
+10742,2438,Javier Solana,train
+10744,1383,Dominique de Villepin,train
+10746,5428,Tom Ridge,test
+10749,3401,Luiz Inacio Lula da Silva,test
+10750,5039,Silvio Berlusconi,test
+10752,3430,Mahathir Mohamad,test
+10757,248,Andre Agassi,train
+10758,5704,Yoriko Kawaguchi,train
+10761,1871,George W Bush,train
+10766,1871,George W Bush,train
+10768,786,Carlos Menem,val
+10770,4242,Paul Burrell,train
+10776,1047,Colin Powell,train
+10780,1892,Gerhard Schroeder,val
+10786,417,Atal Bihari Vajpayee,train
+10788,1993,Guillermo Coria,train
+10791,2680,John Allen Muhammad,train
+10792,1871,George W Bush,train
+10799,2746,John Negroponte,train
+10800,1871,George W Bush,train
+10808,1404,Donald Rumsfeld,val
+10810,291,Andy Roddick,train
+10813,1207,David Beckham,train
+10816,4836,Rudolph Giuliani,train
+10819,4867,Saddam Hussein,train
+10820,1871,George W Bush,train
+10821,4116,Norah Jones,train
+10831,4867,Saddam Hussein,train
+10836,1871,George W Bush,train
+10845,5363,Tim Henman,train
+10852,2746,John Negroponte,train
+10858,1047,Colin Powell,train
+10859,2682,John Ashcroft,train
+10860,2746,John Negroponte,train
+10862,1871,George W Bush,train
+10875,3127,Kofi Annan,train
+10877,4606,Richard Myers,train
+10879,3728,Meryl Streep,train
+10880,291,Andy Roddick,train
+10883,223,Amelie Mauresmo,train
+10886,1404,Donald Rumsfeld,val
+10889,2846,Jose Maria Aznar,test
+10890,1487,Eduardo Duhalde,test
+10891,2941,Junichiro Koizumi,train
+10893,2721,John Howard,val
+10896,560,Bill Simon,train
+10899,1964,Gray Davis,train
+10907,1404,Donald Rumsfeld,val
+10908,5458,Tony Blair,test
+10915,2163,Hu Jintao,train
+10921,3401,Luiz Inacio Lula da Silva,test
+10922,2043,Hans Blix,train
+10925,3351,Lleyton Hewitt,val
+10926,1047,Colin Powell,train
+10927,5458,Tony Blair,test
+10932,1871,George W Bush,train
+10934,2750,John Paul II,val
+10944,3566,Mark Philippoussis,val
+10947,2453,Jean Chretien,train
+10948,1993,Guillermo Coria,train
+10953,2680,John Allen Muhammad,train
+10956,1871,George W Bush,train
+10964,4963,Serena Williams,val
+10967,3401,Luiz Inacio Lula da Silva,test
+10968,1871,George W Bush,train
+10971,1945,Gordon Brown,train
+10982,2846,Jose Maria Aznar,test
+10986,5583,Walter Mondale,val
+10990,5569,Vladimir Putin,train
+10991,2941,Junichiro Koizumi,train
+10994,4187,Paradorn Srichaphan,train
+10996,3794,Michael Schumacher,train
+11000,5659,Winona Ryder,test
+11006,1871,George W Bush,train
+11010,4057,Nestor Kirchner,train
+11011,5458,Tony Blair,test
+11017,2131,Hillary Clinton,train
+11020,5541,Vicente Fox,train
+11022,317,Ann Veneman,train
+11026,3351,Lleyton Hewitt,val
+11029,5541,Vicente Fox,train
+11030,5230,Taha Yassin Ramadan,test
+11032,1871,George W Bush,train
+11038,2530,Jeremy Greenstock,train
+11040,4606,Richard Myers,train
+11049,3430,Mahathir Mohamad,test
+11050,4057,Nestor Kirchner,train
+11051,4403,Pierce Brosnan,train
+11052,2920,Julianne Moore,train
+11053,1871,George W Bush,train
+11054,373,Ariel Sharon,train
+11055,4773,Roh Moo-hyun,train
+11062,1482,Edmund Stoiber,test
+11063,2682,John Ashcroft,train
+11070,4975,Sergio Vieira De Mello,val
+11072,1047,Colin Powell,train
+11075,1892,Gerhard Schroeder,val
+11077,531,Bill Clinton,train
+11082,1871,George W Bush,train
+11084,2530,Jeremy Greenstock,train
+11086,127,Alejandro Toledo,train
+11090,4572,Ricardo Lagos,train
+11091,1871,George W Bush,train
+11099,1047,Colin Powell,train
+11103,4566,Renee Zellweger,train
+11105,2506,Jennifer Aniston,train
+11126,127,Alejandro Toledo,train
+11127,291,Andy Roddick,train
+11128,1404,Donald Rumsfeld,val
+11130,2623,Jiri Novak,train
+11131,5428,Tom Ridge,test
+11136,1871,George W Bush,train
+11140,4403,Pierce Brosnan,train
+11144,3430,Mahathir Mohamad,test
+11146,1047,Colin Powell,train
+11147,1892,Gerhard Schroeder,val
+11151,1047,Colin Powell,train
+11153,4566,Renee Zellweger,train
+11172,4089,Nicole Kidman,train
+11173,4572,Ricardo Lagos,train
+11174,5659,Winona Ryder,test
+11175,2288,Jacques Chirac,train
+11177,2682,John Ashcroft,train
+11178,1933,Gloria Macapagal Arroyo,train
+11179,788,Carlos Moya,train
+11181,385,Arnold Schwarzenegger,val
+11182,2721,John Howard,val
+11184,4063,Nicanor Duarte Frutos,train
+11185,5458,Tony Blair,test
+11191,2846,Jose Maria Aznar,test
+11199,1347,Dick Cheney,train
+11202,304,Angelina Jolie,train
+11210,1047,Colin Powell,train
+11212,5441,Tommy Franks,train
+11215,1704,Fidel Castro,train
+11217,538,Bill Gates,test
+11218,706,Britney Spears,val
+11220,4456,Queen Elizabeth II,train
+11221,2920,Julianne Moore,train
+11222,1871,George W Bush,train
+11238,4241,Paul Bremer,train
+11240,2175,Hugo Chavez,train
+11242,248,Andre Agassi,train
+11243,4089,Nicole Kidman,train
+11249,291,Andy Roddick,train
+11256,52,Adrien Brody,train
+11257,1404,Donald Rumsfeld,val
+11259,788,Carlos Moya,train
+11261,2846,Jose Maria Aznar,test
+11264,385,Arnold Schwarzenegger,val
+11271,3327,Lindsay Davenport,train
+11272,2453,Jean Chretien,train
+11278,1404,Donald Rumsfeld,val
+11279,4836,Rudolph Giuliani,train
+11280,5458,Tony Blair,test
+11291,2507,Jennifer Capriati,test
+11293,3434,Mahmoud Abbas,train
+11297,1871,George W Bush,train
+11298,4760,Roger Federer,val
+11318,1871,George W Bush,train
+11319,2288,Jacques Chirac,train
+11320,3737,Michael Bloomberg,train
+11321,2477,Jeb Bush,train
+11323,2570,Jiang Zemin,test
+11324,1704,Fidel Castro,train
+11331,5252,Tang Jiaxuan,test
+11332,2682,John Ashcroft,train
+11342,1404,Donald Rumsfeld,val
+11346,385,Arnold Schwarzenegger,val
+11348,2288,Jacques Chirac,train
+11350,1871,George W Bush,train
+11352,1871,George W Bush,train
+11357,1404,Donald Rumsfeld,val
+11360,5541,Vicente Fox,train
+11366,20,Abdullah Gul,train
+11374,3202,Laura Bush,train
+11380,1047,Colin Powell,train
+11381,2043,Hans Blix,train
+11382,2175,Hugo Chavez,train
+11383,3767,Michael Jackson,train
+11384,1964,Gray Davis,train
+11387,1964,Gray Davis,train
+11389,1047,Colin Powell,train
+11392,1892,Gerhard Schroeder,val
+11394,1252,David Nalbandian,test
+11400,538,Bill Gates,test
+11401,5408,Tom Daschle,train
+11403,127,Alejandro Toledo,train
+11406,4012,Naomi Watts,test
+11407,1047,Colin Powell,train
+11410,4012,Naomi Watts,test
+11411,2175,Hugo Chavez,train
+11414,417,Atal Bihari Vajpayee,train
+11415,1892,Gerhard Schroeder,val
+11420,5406,Tom Cruise,train
+11421,2175,Hugo Chavez,train
+11427,1047,Colin Powell,train
+11429,1871,George W Bush,train
+11437,3794,Michael Schumacher,train
+11438,248,Andre Agassi,train
+11440,1964,Gray Davis,train
+11443,1871,George W Bush,train
+11444,4241,Paul Bremer,train
+11448,786,Carlos Menem,val
+11450,1482,Edmund Stoiber,test
+11451,1047,Colin Powell,train
+11453,1871,George W Bush,train
+11456,5458,Tony Blair,test
+11457,1866,George Robertson,train
+11458,2510,Jennifer Garner,train
+11459,4972,Sergey Lavrov,train
+11461,5458,Tony Blair,test
+11463,1047,Colin Powell,train
+11468,2055,Harrison Ford,val
+11469,1871,George W Bush,train
+11471,1404,Donald Rumsfeld,val
+11472,4241,Paul Bremer,train
+11473,3401,Luiz Inacio Lula da Silva,test
+11475,2163,Hu Jintao,train
+11476,1871,George W Bush,train
+11477,2175,Hugo Chavez,train
+11478,1871,George W Bush,train
+11481,3885,Mike Weir,train
+11482,385,Arnold Schwarzenegger,val
+11485,4057,Nestor Kirchner,train
+11486,5428,Tom Ridge,test
+11487,2043,Hans Blix,train
+11489,3885,Mike Weir,train
+11493,549,Bill McBride,train
+11499,4403,Pierce Brosnan,train
+11500,373,Ariel Sharon,train
+11502,1993,Guillermo Coria,train
+11505,5458,Tony Blair,test
+11518,3401,Luiz Inacio Lula da Silva,test
+11523,4773,Roh Moo-hyun,train
+11524,385,Arnold Schwarzenegger,val
+11525,1047,Colin Powell,train
+11526,373,Ariel Sharon,train
+11527,2941,Junichiro Koizumi,train
+11531,2199,Ian Thorpe,train
+11533,2307,James Blake,val
+11539,370,Ari Fleischer,train
+11540,1964,Gray Davis,train
+11541,5065,Spencer Abraham,train
+11552,3737,Michael Bloomberg,train
+11555,1871,George W Bush,train
+11564,1871,George W Bush,train
+11569,1871,George W Bush,train
+11571,4012,Naomi Watts,test
+11574,127,Alejandro Toledo,train
+11582,1871,George W Bush,train
+11584,248,Andre Agassi,train
+11585,1482,Edmund Stoiber,test
+11590,4760,Roger Federer,val
+11591,3100,Kim Ryong-sung,train
+11592,385,Arnold Schwarzenegger,val
+11596,3401,Luiz Inacio Lula da Silva,test
+11598,1871,George W Bush,train
+11599,1383,Dominique de Villepin,train
+11602,1207,David Beckham,train
+11607,2175,Hugo Chavez,train
+11612,1404,Donald Rumsfeld,val
+11614,1047,Colin Powell,train
+11619,3794,Michael Schumacher,train
+11622,4833,Rubens Barrichello,train
+11623,1871,George W Bush,train
+11625,3704,Megawati Sukarnoputri,train
+11626,1871,George W Bush,train
+11628,5659,Winona Ryder,test
+11632,1964,Gray Davis,train
+11635,3401,Luiz Inacio Lula da Silva,test
+11636,3327,Lindsay Davenport,train
+11638,1871,George W Bush,train
+11644,1047,Colin Powell,train
+11648,5230,Taha Yassin Ramadan,test
+11649,5569,Vladimir Putin,train
+11655,1704,Fidel Castro,train
+11657,5065,Spencer Abraham,train
+11659,2828,Joschka Fischer,train
+11660,1871,George W Bush,train
+11663,1047,Colin Powell,train
+11665,2846,Jose Maria Aznar,test
+11666,1871,George W Bush,train
+11670,1871,George W Bush,train
+11671,5428,Tom Ridge,test
+11673,2510,Jennifer Garner,train
+11680,1047,Colin Powell,train
+11683,3127,Kofi Annan,train
+11685,223,Amelie Mauresmo,train
+11686,2506,Jennifer Aniston,train
+11688,2884,Juan Carlos Ferrero,train
+11691,3166,Lance Armstrong,test
+11693,5413,Tom Hanks,val
+11695,2514,Jennifer Lopez,val
+11698,2746,John Negroponte,train
+11699,1871,George W Bush,train
+11701,5458,Tony Blair,test
+11705,5458,Tony Blair,test
+11706,5569,Vladimir Putin,train
+11710,3434,Mahmoud Abbas,train
+11711,1871,George W Bush,train
+11718,1404,Donald Rumsfeld,val
+11720,1704,Fidel Castro,train
+11721,5458,Tony Blair,test
+11723,1404,Donald Rumsfeld,val
+11726,4241,Paul Bremer,train
+11727,4836,Rudolph Giuliani,train
+11729,2507,Jennifer Capriati,test
+11730,3704,Megawati Sukarnoputri,train
+11731,1871,George W Bush,train
+11736,3327,Lindsay Davenport,train
+11740,2920,Julianne Moore,train
+11742,3401,Luiz Inacio Lula da Silva,test
+11746,5408,Tom Daschle,train
+11759,5039,Silvio Berlusconi,test
+11765,4972,Sergey Lavrov,train
+11769,1871,George W Bush,train
+11772,1207,David Beckham,train
+11773,4760,Roger Federer,val
+11779,2884,Juan Carlos Ferrero,train
+11781,370,Ari Fleischer,train
+11782,706,Britney Spears,val
+11785,1892,Gerhard Schroeder,val
+11789,2453,Jean Chretien,train
+11791,4333,Pete Sampras,train
+11793,1871,George W Bush,train
+11798,1871,George W Bush,train
+11800,1047,Colin Powell,train
+11802,1871,George W Bush,train
+11803,2507,Jennifer Capriati,test
+11804,385,Arnold Schwarzenegger,val
+11805,373,Ariel Sharon,train
+11808,3434,Mahmoud Abbas,train
+11809,2288,Jacques Chirac,train
+11810,1892,Gerhard Schroeder,val
+11814,2131,Hillary Clinton,train
+11815,5481,Trent Lott,val
+11817,1404,Donald Rumsfeld,val
+11824,2941,Junichiro Koizumi,train
+11828,4773,Roh Moo-hyun,train
+11829,373,Ariel Sharon,train
+11833,3127,Kofi Annan,train
+11837,4327,Pervez Musharraf,train
+11839,1993,Guillermo Coria,train
+11840,3327,Lindsay Davenport,train
+11842,2453,Jean Chretien,train
+11846,4975,Sergio Vieira De Mello,val
+11851,4878,Salma Hayek,val
+11859,5704,Yoriko Kawaguchi,train
+11860,1892,Gerhard Schroeder,val
+11867,385,Arnold Schwarzenegger,val
+11871,3885,Mike Weir,train
+11872,4963,Serena Williams,val
+11875,1871,George W Bush,train
+11876,2725,John Kerry,test
+11877,4242,Paul Burrell,train
+11881,1871,George W Bush,train
+11886,5569,Vladimir Putin,train
+11895,2163,Hu Jintao,train
+11905,5252,Tang Jiaxuan,test
+11909,5428,Tom Ridge,test
+11911,248,Andre Agassi,train
+11914,1871,George W Bush,train
+11922,2043,Hans Blix,train
+11925,1871,George W Bush,train
+11927,5458,Tony Blair,test
+11929,1404,Donald Rumsfeld,val
+11941,2922,Julie Gerberding,val
+11944,2453,Jean Chretien,train
+11946,3704,Megawati Sukarnoputri,train
+11947,4878,Salma Hayek,val
+11952,4836,Rudolph Giuliani,train
+11953,1871,George W Bush,train
+11957,373,Ariel Sharon,train
+11959,3202,Laura Bush,train
+11968,4566,Renee Zellweger,train
+11971,2507,Jennifer Capriati,test
+11974,5605,Wen Jiabao,train
+11982,1207,David Beckham,train
+11984,1871,George W Bush,train
+11987,1047,Colin Powell,train
+11988,4963,Serena Williams,val
+11989,5458,Tony Blair,test
+11995,2453,Jean Chretien,train
+11999,1892,Gerhard Schroeder,val
+12002,1047,Colin Powell,train
+12003,2175,Hugo Chavez,train
+12004,1047,Colin Powell,train
+12005,385,Arnold Schwarzenegger,val
+12009,1047,Colin Powell,train
+12010,210,Alvaro Uribe,train
+12011,385,Arnold Schwarzenegger,val
+12012,4012,Naomi Watts,test
+12014,4403,Pierce Brosnan,train
+12017,2332,James Kelly,train
+12019,2276,Jack Straw,train
+12027,1871,George W Bush,train
+12031,1871,George W Bush,train
+12032,4878,Salma Hayek,val
+12040,2452,Jean Charest,train
+12041,2682,John Ashcroft,train
+12042,3202,Laura Bush,train
+12048,4566,Renee Zellweger,train
+12053,1871,George W Bush,train
+12059,1964,Gray Davis,train
+12061,5428,Tom Ridge,test
+12063,4012,Naomi Watts,test
+12068,2460,Jean-David Levitte,train
+12079,3566,Mark Philippoussis,val
+12080,876,Charles Moose,test
+12081,5408,Tom Daschle,train
+12088,5659,Winona Ryder,test
+12089,4836,Rudolph Giuliani,train
+12093,4572,Ricardo Lagos,train
+12101,1047,Colin Powell,train
+12103,2453,Jean Chretien,train
+12104,127,Alejandro Toledo,train
+12106,4403,Pierce Brosnan,train
+12111,1871,George W Bush,train
+12116,5441,Tommy Franks,train
+12118,1871,George W Bush,train
+12124,5458,Tony Blair,test
+12125,4760,Roger Federer,val
+12126,373,Ariel Sharon,train
+12127,1871,George W Bush,train
+12128,2276,Jack Straw,train
+12130,4833,Rubens Barrichello,train
+12138,2175,Hugo Chavez,train
+12141,1871,George W Bush,train
+12151,5039,Silvio Berlusconi,test
+12153,2746,John Negroponte,train
+12154,2288,Jacques Chirac,train
+12159,5441,Tommy Franks,train
+12163,5541,Vicente Fox,train
+12164,4572,Ricardo Lagos,train
+12170,5541,Vicente Fox,train
+12175,4116,Norah Jones,train
+12176,1871,George W Bush,train
+12179,3982,Muhammad Ali,train
+12182,3401,Luiz Inacio Lula da Silva,test
+12185,2507,Jennifer Capriati,test
+12191,3127,Kofi Annan,train
+12193,549,Bill McBride,train
+12195,5458,Tony Blair,test
+12196,5458,Tony Blair,test
+12198,2332,James Kelly,train
+12200,1404,Donald Rumsfeld,val
+12201,5413,Tom Hanks,val
+12203,5428,Tom Ridge,test
+12206,3383,Lucio Gutierrez,train
+12207,5458,Tony Blair,test
+12211,385,Arnold Schwarzenegger,val
+12218,4975,Sergio Vieira De Mello,val
+12225,4760,Roger Federer,val
+12229,1871,George W Bush,train
+12230,1704,Fidel Castro,train
+12231,1871,George W Bush,train
+12233,2659,Joe Lieberman,train
+12237,5458,Tony Blair,test
+12238,4551,Recep Tayyip Erdogan,test
+12240,2941,Junichiro Koizumi,train
+12245,1047,Colin Powell,train
+12249,2721,John Howard,val
+12251,5541,Vicente Fox,train
+12252,2279,Jackie Chan,train
+12253,5448,Tommy Thompson,train
+12255,3100,Kim Ryong-sung,train
+12257,2746,John Negroponte,train
+12259,304,Angelina Jolie,train
+12260,1871,George W Bush,train
+12261,304,Angelina Jolie,train
+12262,1487,Eduardo Duhalde,test
+12266,4241,Paul Bremer,train
+12267,4836,Rudolph Giuliani,train
+12270,2453,Jean Chretien,train
+12277,2530,Jeremy Greenstock,train
+12278,876,Charles Moose,test
+12283,1871,George W Bush,train
+12284,2276,Jack Straw,train
+12287,1871,George W Bush,train
+12292,2210,Igor Ivanov,test
+12297,1993,Guillermo Coria,train
+12305,5428,Tom Ridge,test
+12307,1871,George W Bush,train
+12311,2846,Jose Maria Aznar,test
+12312,4057,Nestor Kirchner,train
+12320,1892,Gerhard Schroeder,val
+12323,5363,Tim Henman,train
+12326,4972,Sergey Lavrov,train
+12329,1933,Gloria Macapagal Arroyo,train
+12330,2680,John Allen Muhammad,train
+12339,1871,George W Bush,train
+12343,3728,Meryl Streep,train
+12344,127,Alejandro Toledo,train
+12346,2941,Junichiro Koizumi,train
+12349,4289,Paul Wolfowitz,test
+12350,2027,Hamid Karzai,train
+12351,1892,Gerhard Schroeder,val
+12352,2276,Jack Straw,train
+12354,321,Anna Kournikova,val
+12356,5428,Tom Ridge,test
+12358,2453,Jean Chretien,train
+12359,2682,John Ashcroft,train
+12360,2941,Junichiro Koizumi,train
+12361,1871,George W Bush,train
+12362,1964,Gray Davis,train
+12366,2922,Julie Gerberding,val
+12368,2452,Jean Charest,train
+12372,3383,Lucio Gutierrez,train
+12375,5458,Tony Blair,test
+12381,5458,Tony Blair,test
+12382,2828,Joschka Fischer,train
+12383,1866,George Robertson,train
+12384,1871,George W Bush,train
+12389,4289,Paul Wolfowitz,test
+12390,417,Atal Bihari Vajpayee,train
+12393,3011,Keanu Reeves,train
+12399,1964,Gray Davis,train
+12400,127,Alejandro Toledo,train
+12404,3166,Lance Armstrong,test
+12406,4836,Rudolph Giuliani,train
+12407,385,Arnold Schwarzenegger,val
+12411,2507,Jennifer Capriati,test
+12414,2884,Juan Carlos Ferrero,train
+12415,2453,Jean Chretien,train
+12418,5428,Tom Ridge,test
+12419,2021,Halle Berry,test
+12421,248,Andre Agassi,train
+12423,1252,David Nalbandian,test
+12428,1871,George W Bush,train
+12429,304,Angelina Jolie,train
+12431,4867,Saddam Hussein,train
+12438,5605,Wen Jiabao,train
+12446,5458,Tony Blair,test
+12447,2288,Jacques Chirac,train
+12449,538,Bill Gates,test
+12450,2510,Jennifer Garner,train
+12452,4012,Naomi Watts,test
+12453,2175,Hugo Chavez,train
+12454,4773,Roh Moo-hyun,train
+12455,4975,Sergio Vieira De Mello,val
+12457,1871,George W Bush,train
+12461,5659,Winona Ryder,test
+12464,2043,Hans Blix,train
+12465,385,Arnold Schwarzenegger,val
+12466,373,Ariel Sharon,train
+12470,531,Bill Clinton,train
+12474,1404,Donald Rumsfeld,val
+12476,4063,Nicanor Duarte Frutos,train
+12479,2688,John Bolton,train
+12480,3941,Mohammad Khatami,train
+12484,1940,Gonzalo Sanchez de Lozada,train
+12485,1871,George W Bush,train
+12487,5428,Tom Ridge,test
+12491,1871,George W Bush,train
+12493,2163,Hu Jintao,train
+12494,1347,Dick Cheney,train
+12495,2682,John Ashcroft,train
+12496,831,Catherine Zeta-Jones,train
+12500,4289,Paul Wolfowitz,test
+12502,560,Bill Simon,train
+12503,1871,George W Bush,train
+12510,4063,Nicanor Duarte Frutos,train
+12512,4572,Ricardo Lagos,train
+12514,4963,Serena Williams,val
+12515,2507,Jennifer Capriati,test
+12517,4003,Nancy Pelosi,train
+12523,2163,Hu Jintao,train
+12529,385,Arnold Schwarzenegger,val
+12530,2941,Junichiro Koizumi,train
+12535,1871,George W Bush,train
+12537,2175,Hugo Chavez,train
+12541,4975,Sergio Vieira De Mello,val
+12542,2680,John Allen Muhammad,train
+12551,4963,Serena Williams,val
+12552,1704,Fidel Castro,train
+12554,2279,Jackie Chan,train
+12555,4836,Rudolph Giuliani,train
+12556,2922,Julie Gerberding,val
+12558,2941,Junichiro Koizumi,train
+12560,2027,Hamid Karzai,train
+12561,3434,Mahmoud Abbas,train
+12566,321,Anna Kournikova,val
+12569,1871,George W Bush,train
+12570,1871,George W Bush,train
+12574,2922,Julie Gerberding,val
+12582,2021,Halle Berry,test
+12583,1347,Dick Cheney,train
+12585,2288,Jacques Chirac,train
+12589,5428,Tom Ridge,test
+12595,2055,Harrison Ford,val
+12597,1871,George W Bush,train
+12602,2452,Jean Charest,train
+12604,3728,Meryl Streep,train
+12605,4773,Roh Moo-hyun,train
+12611,210,Alvaro Uribe,train
+12614,2332,James Kelly,train
+12616,373,Ariel Sharon,train
+12617,1487,Eduardo Duhalde,test
+12618,1871,George W Bush,train
+12619,3704,Megawati Sukarnoputri,train
+12621,210,Alvaro Uribe,train
+12623,4187,Paradorn Srichaphan,train
+12632,5363,Tim Henman,train
+12635,1871,George W Bush,train
+12636,4593,Richard Gere,val
+12637,1871,George W Bush,train
+12638,3166,Lance Armstrong,test
+12643,2175,Hugo Chavez,train
+12647,2043,Hans Blix,train
+12648,1871,George W Bush,train
+12650,1047,Colin Powell,train
+12652,2768,John Snow,train
+12653,4333,Pete Sampras,train
+12654,786,Carlos Menem,val
+12655,373,Ariel Sharon,train
+12659,2424,Jason Kidd,train
+12663,1892,Gerhard Schroeder,val
+12664,4057,Nestor Kirchner,train
+12666,4773,Roh Moo-hyun,train
+12669,5230,Taha Yassin Ramadan,test
+12672,4963,Serena Williams,val
+12675,2424,Jason Kidd,train
+12677,1871,George W Bush,train
+12683,2688,John Bolton,train
+12685,4836,Rudolph Giuliani,train
+12686,4878,Salma Hayek,val
+12690,5569,Vladimir Putin,train
+12691,5406,Tom Cruise,train
+12693,1252,David Nalbandian,test
+12694,2941,Junichiro Koizumi,train
+12697,1871,George W Bush,train
+12700,4551,Recep Tayyip Erdogan,test
+12701,2846,Jose Maria Aznar,test
+12704,1871,George W Bush,train
+12708,248,Andre Agassi,train
+12710,3202,Laura Bush,train
+12720,2460,Jean-David Levitte,train
+12726,373,Ariel Sharon,train
+12728,1940,Gonzalo Sanchez de Lozada,train
+12732,1871,George W Bush,train
+12737,2828,Joschka Fischer,train
+12738,1871,George W Bush,train
+12741,373,Ariel Sharon,train
+12742,1993,Guillermo Coria,train
+12746,1404,Donald Rumsfeld,val
+12747,2307,James Blake,val
+12748,1404,Donald Rumsfeld,val
+12753,4241,Paul Bremer,train
+12761,5230,Taha Yassin Ramadan,test
+12762,1871,George W Bush,train
+12763,373,Ariel Sharon,train
+12767,3982,Muhammad Ali,train
+12768,2688,John Bolton,train
+12769,2453,Jean Chretien,train
+12773,3383,Lucio Gutierrez,train
+12776,1047,Colin Powell,train
+12777,5428,Tom Ridge,test
+12779,5428,Tom Ridge,test
+12782,2288,Jacques Chirac,train
+12783,2828,Joschka Fischer,train
+12787,2452,Jean Charest,train
+12788,248,Andre Agassi,train
+12791,2279,Jackie Chan,train
+12794,5458,Tony Blair,test
+12796,3351,Lleyton Hewitt,val
+12799,5408,Tom Daschle,train
+12803,3202,Laura Bush,train
+12805,786,Carlos Menem,val
+12807,1871,George W Bush,train
+12813,248,Andre Agassi,train
+12814,2725,John Kerry,test
+12816,831,Catherine Zeta-Jones,train
+12818,3430,Mahathir Mohamad,test
+12823,1383,Dominique de Villepin,train
+12825,4551,Recep Tayyip Erdogan,test
+12829,317,Ann Veneman,train
+12832,5458,Tony Blair,test
+12841,1047,Colin Powell,train
+12842,4012,Naomi Watts,test
+12849,3794,Michael Schumacher,train
+12852,5541,Vicente Fox,train
+12856,1993,Guillermo Coria,train
+12863,786,Carlos Menem,val
+12867,5541,Vicente Fox,train
+12875,531,Bill Clinton,train
+12876,2453,Jean Chretien,train
+12878,1871,George W Bush,train
+12883,2307,James Blake,val
+12884,3434,Mahmoud Abbas,train
+12885,5408,Tom Daschle,train
+12888,4963,Serena Williams,val
+12891,1871,George W Bush,train
+12894,1047,Colin Powell,train
+12900,5354,Tiger Woods,train
+12901,1871,George W Bush,train
+12902,4089,Nicole Kidman,train
+12909,2514,Jennifer Lopez,val
+12913,1047,Colin Powell,train
+12919,5413,Tom Hanks,val
+12920,1404,Donald Rumsfeld,val
+12921,1892,Gerhard Schroeder,val
+12927,3704,Megawati Sukarnoputri,train
+12929,127,Alejandro Toledo,train
+12931,1871,George W Bush,train
+12933,2688,John Bolton,train
+12934,3351,Lleyton Hewitt,val
+12939,1047,Colin Powell,train
+12943,1383,Dominique de Villepin,train
+12948,4963,Serena Williams,val
+12949,3434,Mahmoud Abbas,train
+12951,4057,Nestor Kirchner,train
+12952,2680,John Allen Muhammad,train
+12953,2884,Juan Carlos Ferrero,train
+12955,304,Angelina Jolie,train
+12959,1871,George W Bush,train
+12961,4972,Sergey Lavrov,train
+12962,3704,Megawati Sukarnoputri,train
+12971,1047,Colin Powell,train
+12972,1871,George W Bush,train
+12973,3767,Michael Jackson,train
+12975,1871,George W Bush,train
+12976,4963,Serena Williams,val
+12981,4242,Paul Burrell,train
+12989,5659,Winona Ryder,test
+12992,373,Ariel Sharon,train
+12996,317,Ann Veneman,train
+13001,2941,Junichiro Koizumi,train
+13005,549,Bill McBride,train
+13006,5569,Vladimir Putin,train
+13007,2682,John Ashcroft,train
+13017,304,Angelina Jolie,train
+13020,1871,George W Bush,train
+13021,5605,Wen Jiabao,train
+13023,2276,Jack Straw,train
+13024,3737,Michael Bloomberg,train
+13029,2746,John Negroponte,train
+13035,2279,Jackie Chan,train
+13036,4403,Pierce Brosnan,train
+13039,2210,Igor Ivanov,test
+13040,5704,Yoriko Kawaguchi,train
+13044,4878,Salma Hayek,val
+13051,4241,Paul Bremer,train
+13055,1482,Edmund Stoiber,test
+13061,2453,Jean Chretien,train
+13062,5448,Tommy Thompson,train
+13065,3011,Keanu Reeves,train
+13067,373,Ariel Sharon,train
+13071,3166,Lance Armstrong,test
+13072,2452,Jean Charest,train
+13082,417,Atal Bihari Vajpayee,train
+13085,3351,Lleyton Hewitt,val
+13093,1059,Condoleezza Rice,val
+13096,1404,Donald Rumsfeld,val
+13100,1404,Donald Rumsfeld,val
+13101,2510,Jennifer Garner,train
+13106,5536,Venus Williams,train
+13109,2288,Jacques Chirac,train
+13111,4116,Norah Jones,train
+13114,2210,Igor Ivanov,test
+13120,2155,Howard Dean,train
+13123,3566,Mark Philippoussis,val
+13127,1993,Guillermo Coria,train
+13129,373,Ariel Sharon,train
+13134,2623,Jiri Novak,train
+13136,417,Atal Bihari Vajpayee,train
+13139,3127,Kofi Annan,train
+13140,5541,Vicente Fox,train
+13145,1871,George W Bush,train
+13155,417,Atal Bihari Vajpayee,train
+13156,1404,Donald Rumsfeld,val
+13162,3401,Luiz Inacio Lula da Silva,test
+13167,2884,Juan Carlos Ferrero,train
+13170,4057,Nestor Kirchner,train
+13175,4403,Pierce Brosnan,train
+13178,4572,Ricardo Lagos,train
+13179,3704,Megawati Sukarnoputri,train
+13180,4592,Richard Gephardt,val
+13184,1854,George HW Bush,train
+13188,538,Bill Gates,test
+13190,876,Charles Moose,test
+13197,1252,David Nalbandian,test
+13201,3941,Mohammad Khatami,train
+13204,5659,Winona Ryder,test
+13206,5428,Tom Ridge,test
+13208,1892,Gerhard Schroeder,val
+13211,2043,Hans Blix,train
+13218,3430,Mahathir Mohamad,test
+13222,2276,Jack Straw,train
+13223,1871,George W Bush,train
+13224,223,Amelie Mauresmo,train
+13225,2530,Jeremy Greenstock,train
+13228,5252,Tang Jiaxuan,test
+13230,2175,Hugo Chavez,train
+13231,373,Ariel Sharon,train
+13232,2941,Junichiro Koizumi,train
