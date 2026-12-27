@@ -1,17 +1,13 @@
-"""Identification: compare a face with the enrolled people, or answer "Unknown"."""
 import base64
 import json
 import os
 import tempfile
 import threading
-
 import numpy as np
 
 METHODS = ("nearest", "centroid", "knn")
 
-
 def person_distances(query, gallery, method="nearest"):
-    """gallery: {name: [N, D] array}. Returns {name: distance to the query}."""
     result = {}
     for name, vectors in gallery.items():
         if method == "centroid":
@@ -26,7 +22,6 @@ def person_distances(query, gallery, method="nearest"):
 
 
 def identify(query, gallery, threshold, method="nearest"):
-    """Return (name, distance). name is "Unknown" when nobody is close enough."""
     if not gallery:
         return "Unknown", None
     distances = person_distances(query, gallery, method)
@@ -35,8 +30,6 @@ def identify(query, gallery, threshold, method="nearest"):
 
 
 class GalleryStore:
-    """Thread-safe gallery saved as JSON (embeddings + one small thumbnail per person)."""
-
     def __init__(self, path, dimension):
         self.path, self.dimension = path, dimension
         self.lock = threading.RLock()
@@ -53,7 +46,7 @@ class GalleryStore:
         handle, temporary = tempfile.mkstemp(dir=self.path.parent, suffix=".tmp")
         with os.fdopen(handle, "w", encoding="utf-8") as stream:
             json.dump(data, stream)
-        os.replace(temporary, self.path)          # atomic: never half-written
+        os.replace(temporary, self.path)         
 
     def add(self, name, vectors, thumbnail_jpeg):
         with self.lock:
