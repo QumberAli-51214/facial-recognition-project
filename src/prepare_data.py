@@ -1,19 +1,11 @@
-"""Download LFW (funneled), detect and crop every face, save data/lfw_faces.npz.
-
-    python -m src.prepare_data
-    python -m src.prepare_data --lfw-dir path/to/lfw_funneled
-"""
 import argparse
 from pathlib import Path
-
 import numpy as np
 from PIL import Image
-
 from src.config import CACHE_FILE, DATA_DIR
 from src.preprocess import crop_face, detect_faces
 
-FALLBACK_BOX = (68, 68, 114, 114)   # centre of a 250x250 LFW image
-
+FALLBACK_BOX = (68, 68, 114, 114)  
 
 def find_lfw(folder=None):
     if folder:
@@ -28,7 +20,6 @@ def find_lfw(folder=None):
         raise FileNotFoundError(f"LFW folder not found: {path}")
     return path
 
-
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--lfw-dir")
@@ -37,7 +28,7 @@ def main():
     images, names, files, missed = [], [], [], 0
     for number, person in enumerate(people, 1):
         photos = sorted(person.glob("*.jpg"))
-        if len(photos) < 2:          # a triplet needs an anchor AND a positive
+        if len(photos) < 2:          
             continue
         for photo in photos:
             rgb = np.asarray(Image.open(photo).convert("RGB"))
@@ -56,7 +47,6 @@ def main():
     np.savez(CACHE_FILE, images=np.stack(images), names=np.array(names), files=np.array(files))
     print(f"Saved {len(images)} faces of {len(set(names))} people to {CACHE_FILE}")
     print(f"Centre crop used for {missed} images where the detector found no central face")
-
 
 if __name__ == "__main__":
     main()
