@@ -1,11 +1,9 @@
-/* FaceDesk front end (jQuery + canvas). */
 $(function () {
   const screen = document.getElementById('screen'), ctx = screen.getContext('2d');
   const media = document.getElementById('media');
   let mode = 'image', session = 0, stream = null, socket = null, enrolStream = null;
   let shots = [], videoData = null, smooth = {}, liveFaces = [], mediaURL = null;
 
-  /* ---------- helpers ---------- */
   function message(text, type = 'danger') {
     $('#message').attr('class', 'alert alert-' + type).text(text).toggleClass('d-none', !text);
   }
@@ -24,7 +22,6 @@ $(function () {
     return 'Camera could not start: ' + error.message;
   }
 
-  /* ---------- drawing ---------- */
   function size(width, height) {
     if (screen.width !== width || screen.height !== height) { screen.width = width; screen.height = height; }
     $('#screen').show(); $('#empty').hide();
@@ -52,7 +49,6 @@ $(function () {
     });
   }
 
-  /* ---------- switching modes ---------- */
   function stopAll() {
     session++;
     if (stream) stream.getTracks().forEach(t => t.stop());
@@ -81,7 +77,6 @@ $(function () {
     if (mode === 'gallery') loadGallery();
   });
 
-  /* ---------- image ---------- */
   $('#image-run').on('click', async function () {
     const file = $('#image-file')[0].files[0];
     if (!file) return message('Choose an image first.', 'warning');
@@ -103,8 +98,7 @@ $(function () {
     } finally { if (mine === session) busy(false); }
   });
 
-  /* ---------- video file ---------- */
-  function facesAt(time) {                      // interpolate between processed frames
+  function facesAt(time) {                  
     const frames = videoData.frames;
     let low = 0, high = frames.length - 1;
     while (low < high) { const mid = (low + high + 1) >> 1; if (frames[mid].time <= time) low = mid; else high = mid - 1; }
@@ -158,7 +152,6 @@ $(function () {
   $('#play').on('click', () => (media.paused ? media.play() : media.pause()));
   $('#seek').on('input', function () { if (media.duration) media.currentTime = this.value / 1000 * media.duration; });
 
-  /* ---------- live webcam ---------- */
   function renderCamera(mine) {
     if (mine !== session || !stream) return;
     if (media.videoWidth) {
@@ -218,7 +211,6 @@ $(function () {
   });
   $('#camera-stop').on('click', stopAll);
 
-  /* ---------- enrolment ---------- */
   function showShots() {
     $('#shots').empty().append(shots.map(s => $('<img alt="Captured photo">').attr('src', s.url)));
   }
@@ -259,7 +251,6 @@ $(function () {
     finally { $(this).prop('disabled', false); }
   });
 
-  /* ---------- gallery ---------- */
   async function loadGallery() {
     try {
       const data = await $.getJSON('/gallery'), $people = $('#people').empty();
@@ -276,7 +267,6 @@ $(function () {
     } catch (error) { message(errorText(error)); }
   }
 
-  /* ---------- settings and health ---------- */
   function saveSettings() {
     $.ajax({ url: '/settings', method: 'POST', contentType: 'application/json',
       data: JSON.stringify({ frame_stride: +$('#stride').val(), threshold: +$('#threshold').val() }) })
