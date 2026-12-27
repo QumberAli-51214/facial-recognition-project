@@ -1,11 +1,3 @@
-"""Separate testing script: loads the saved model. NO training code here.
-
-    python test.py
-
-1. Picks the thresholds and identification method on VALIDATION people.
-2. Reports verification and identification on TEST people never seen before.
-3. Saves plots and tables in results/ and the chosen settings in models/config.json.
-"""
 import csv
 import json
 
@@ -25,7 +17,6 @@ from src.preprocess import to_tensor
 
 
 def make_pairs(labels, count=3000, seed=SEED):
-    """Balanced verification pairs: half same person, half different people."""
     rng = np.random.default_rng(seed)
     i, j = np.triu_indices(len(labels), 1)
     same = labels[i] == labels[j]
@@ -36,16 +27,11 @@ def make_pairs(labels, count=3000, seed=SEED):
 
 
 def best_threshold(scores_distance, truth):
-    """Distance threshold with the highest balanced accuracy."""
     fpr, tpr, thresholds = roc_curve(truth, -scores_distance)
     return float(-thresholds[np.argmax(tpr - fpr)])
 
 
 def identification_trial(vectors, labels, method, seed, gallery_people=None, gallery_samples=5):
-    """Open-set trial. Some people are enrolled, the others are strangers.
-
-    Returns, for every probe image: (distance, was nearest person correct, is enrolled).
-    """
     rng = np.random.default_rng(seed)
     identities = rng.permutation(np.unique(labels))
     eligible = [c for c in identities if (labels == c).sum() >= 3]
@@ -67,21 +53,17 @@ def identification_trial(vectors, labels, method, seed, gallery_people=None, gal
         rows.append((distances[nearest], nearest == person, known))
     return np.array(rows, dtype=float)
 
-
 def identification_scores(rows, threshold):
     distance, correct, known = rows[:, 0], rows[:, 1].astype(bool), rows[:, 2].astype(bool)
     accepted = distance <= threshold
     known_accuracy = float((accepted & correct)[known].mean())
     rejection = float((~accepted)[~known].mean()) if (~known).any() else float("nan")
-    return {"rank1": float(correct[known].mean()), "known_accuracy": known_accuracy,
-            "unknown_rejection": rejection}
-
+    return {"rank1": float(correct[known].mean()), "known_accuracy": known_accuracy, "unknown_rejection": rejection}
 
 def choose_identification(vectors, labels):
-    """Best method + threshold on validation, for a gallery the size the app really uses."""
     best, table = None, []
     for method in METHODS:
-        trials = [identification_trial(vectors, labels, method, s, gallery_people=10) for s in range(20)]   # app-sized gallery
+        trials = [identification_trial(vectors, labels, method, s, gallery_people=10) for s in range(20)]  
         candidates = []
         for threshold in np.arange(0.5, 1.45, 0.01):
             scores = [identification_scores(t, threshold) for t in trials]
@@ -95,12 +77,10 @@ def choose_identification(vectors, labels):
             best = (score, method, threshold)
     return best[1], best[2], table
 
-
 def save_plot(name):
     plt.tight_layout()
     plt.savefig(RESULTS_DIR / name, dpi=150)
     plt.close()
-
 
 def example_grid(images, pairs, distance, threshold):
     i, j, same = pairs
@@ -122,7 +102,6 @@ def example_grid(images, pairs, distance, threshold):
         axes[row, 0].set_title(f"{title}  d={distance[chosen[0]]:.2f}" if len(chosen) else title, fontsize=10, loc="left")
     save_plot("test_examples.png")
 
-
 def embedding_plot(vectors, labels, names):
     people, counts = np.unique(labels, return_counts=True)
     top = people[np.argsort(-counts)][:12]
@@ -139,7 +118,6 @@ def embedding_plot(vectors, labels, names):
         plt.legend(bbox_to_anchor=(1.01, 1), loc="upper left", fontsize=8)
         save_plot(filename)
 
-
 def main():
     RESULTS_DIR.mkdir(exist_ok=True)
     model = load_model()
@@ -149,7 +127,6 @@ def main():
     val_vectors = embed(model, to_tensor(val_images))
     test_vectors = embed(model, to_tensor(test_images))
 
-    # ---- verification ----
     vi, vj, v_same = make_pairs(val_labels)
     threshold = best_threshold(np.linalg.norm(val_vectors[vi] - val_vectors[vj], axis=1), v_same)
     pairs = make_pairs(test_labels)
@@ -173,7 +150,6 @@ def main():
     example_grid(test_images, pairs, distance, threshold)
     embedding_plot(test_vectors, test_labels, test_names)
 
-    # ---- identification ----
     method, id_threshold, table = choose_identification(val_vectors, val_labels)
     with (RESULTS_DIR / "identification_methods.csv").open("w", newline="") as stream:
         writer = csv.DictWriter(stream, fieldnames=list(table[0]))
@@ -210,7 +186,6 @@ Demo-sized gallery (10 people, up to 5 photos each)
     config.update(verification_threshold=round(threshold, 4), identification_method=method,
                   identification_threshold=id_threshold)
     CONFIG_PATH.write_text(json.dumps(config, indent=2))
-
 
 if __name__ == "__main__":
     main()
