@@ -1,11 +1,19 @@
-﻿.venv/
-data/
+.venv/
 __pycache__/
-*.py[cod]
-*.zip
-backend/gallery.json
-.ipynb_checkpoints/
-.env
+*.pyc
+.pytest_cache/
 
+# Dataset and generated data
+data/
+runs/
+lfw_home/
+
+# Generated face gallery
 backend/gallery.json
-*.zip
+
+# Trained model weights
+models/*.pth
+models/*.pt
+
+# Temporary files
+*.tmp

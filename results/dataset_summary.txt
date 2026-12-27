@@ -1,0 +1,8 @@
+People: 5749
+Images: 13233
+Image sizes: [(250, 250)]
+People with 1 image: 4069
+People with >= 2 images: 1680
+People with >= 10 images: 158
+Median images per person: 1.0
+Largest class: George W Bush (530)

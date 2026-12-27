@@ -1,0 +1,16 @@
+{
+  "embedding_size": 128,
+  "image_size": 80,
+  "crop_size": 96,
+  "crop_scale": 1.1,
+  "width": 32,
+  "margin": 0.2,
+  "normalisation": "pixel / 127.5 - 1",
+  "mining": "semi-hard",
+  "warmup_epochs": 36,
+  "triplet_epochs": 24,
+  "best_epoch": 59,
+  "verification_threshold": 1.2182,
+  "identification_method": "centroid",
+  "identification_threshold": 1.0
+}
