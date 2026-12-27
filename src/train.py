@@ -1,21 +1,9 @@
-"""Train the Siamese network with triplet loss.
-
-Stage 1 (warm-up): a temporary margin-softmax head on the TRAIN identities gives
-the network a good starting point (LFW is tiny compared with FaceNet's 200M
-images). The head is thrown away.
-Stage 2: FaceNet-style triplet loss with online semi-hard mining.
-
-    python -m src.train                      # full training
-    python -m src.train --warmup-epochs 0    # pure triplet training
-    python -m src.train --resume             # continue an interrupted run
-"""
 import argparse
 import csv
 import json
 import math
 import random
 import time
-
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -38,10 +26,7 @@ def autocast():
     supported = DEVICE.type == "cpu" or torch.cuda.is_bf16_supported()
     return torch.autocast(DEVICE.type, dtype=torch.bfloat16, enabled=supported)
 
-
 class CosineHead(torch.nn.Module):
-    """Temporary classification head (large-margin cosine) used only for warm-up."""
-
     def __init__(self, classes, scale=24.0, margin=0.25):
         super().__init__()
         self.weight = torch.nn.Parameter(torch.randn(classes, C.EMBEDDING_SIZE))
@@ -52,9 +37,7 @@ class CosineHead(torch.nn.Module):
         cosine = cosine - self.margin * F.one_hot(labels, len(self.weight))
         return F.cross_entropy(self.scale * cosine, labels)
 
-
 def balanced_pairs(labels, count=3000, seed=C.SEED):
-    """Equal numbers of same-person and different-person pairs (LFW protocol style)."""
     rng = np.random.default_rng(seed)
     i, j = np.triu_indices(len(labels), 1)
     same = labels[i] == labels[j]
@@ -62,7 +45,6 @@ def balanced_pairs(labels, count=3000, seed=C.SEED):
     count = min(count, len(positive))
     chosen = np.concatenate([rng.choice(positive, count, replace=False), rng.choice(negative, count, replace=False)])
     return i[chosen], j[chosen], same[chosen].astype(int)
-
 
 class Validator:
     def __init__(self, train_images, train_labels, val_images, val_labels):
@@ -94,13 +76,11 @@ class Validator:
         result["threshold"] = float(-thresholds[best])
         return result
 
-
 def save_model(model, extra):
     C.MODEL_DIR.mkdir(exist_ok=True)
     state = {k: v.half() if v.is_floating_point() else v for k, v in model.state_dict().items()}
     torch.save({"model_state_dict": state, "embedding_size": C.EMBEDDING_SIZE, "width": C.WIDTH,
                 "image_size": C.IMAGE_SIZE, **extra}, C.MODEL_PATH)
-
 
 def plot_history(history):
     epochs = [h["step"] for h in history]
@@ -115,7 +95,6 @@ def plot_history(history):
             plt.axvline(boundary + 0.5, color="grey", ls="--", label="Triplet fine-tuning starts")
         plt.xlabel("Epoch"); plt.ylabel(ylabel); plt.grid(alpha=.3); plt.legend(); plt.tight_layout()
         plt.savefig(C.RESULTS_DIR / filename, dpi=150); plt.close()
-
 
 def main():
     parser = argparse.ArgumentParser()
@@ -163,7 +142,6 @@ def main():
             if saved and saved["stage"] == stage:
                 optimizer.load_state_dict(saved["optimizer"])
 
-        # cosine learning-rate schedule inside each stage
         if stage == "warmup":
             progress = epoch / args.warmup_epochs
             rate = 0.1 * min(1.0, (epoch + 1) / 5) * 0.5 * (1 + math.cos(math.pi * progress))
