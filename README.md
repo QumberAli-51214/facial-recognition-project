@@ -1,90 +1,125 @@
-# facial-recognition-project
+FaceDesk: A Face Recognition Project with a Siamese Network
+The FaceDesk recognizes faces in photos, video files and in a live webcam. I built the embedding network myself and trained it from random weights on the LFW dataset using triplet loss and No pretrained face recognition model is used.
 
-End-to-end face recognition: a custom Siamese CNN trained with triplet loss on LFW, a separate test
-script, a FastAPI backend and a web front end (image, video, live webcam, enrolment, gallery).
-No pretrained face-recognition model is used. OpenCV's Haar cascade only **finds** faces.
+What This Model can do:
+1. Recognise faces in an uploaded image or video
+2. Recognise faces live from a webcam, with boxes and names
+3. Enrol a new person from photos or webcam shots, without retraining
+4. View and remove people in the gallery
+5. Label strangers as Unknown
+6. Change frame skipping and the Unknown threshold while the app is running
+7. Quick start (Windows)
 
-## Folder structure
-```
-src/         config, preprocess, model, loss, mining, dataset, prepare_data, explore, train, compare_mining, gallery
-test.py      separate testing script (no training code)
-backend/     FastAPI app (main.py) and recognizer + tracker (recognizer.py)
-frontend/    index.html, js/app.js, css/ (custom + compiled Tailwind), vendor/ (jQuery, Bootstrap)
-tailwind/    Tailwind config used to build css/tailwind.css
-models/      face_embedding.pth (weights) and config.json (preprocessing, thresholds)
-results/     plots, tables and the evaluation report
-tests/       automated tests
-```
+Note: "You need Python 3.10 to 3.12 and a modern browser. The trained model is included, so you do not need the dataset to run the app."
 
-## Install (Windows, Python 3.10 - 3.12)
-Double-click `setup.bat`, or:
-```
+To run the project:
 py -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
-```
-
-## Run the app (the trained model is included; no dataset needed)
-Double-click `start.bat`, or:
-```
 python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000
-```
-Open http://127.0.0.1:8000. Enrol yourself first (**Enrol** tab, 5-10 webcam photos), then use
-**Webcam**. Frame skipping (2-4) and the Unknown threshold can be changed on screen
-(or set `FACE_FRAME_STRIDE` before starting).
+use these commands in cmd.
 
-## Explore, train and test
-Run in this order. The first command downloads LFW (about 230 MB).
-```
-python -m src.explore            # dataset plots
-python -m src.prepare_data       # detect and crop faces -> data/lfw_faces.npz
-python test.py                   # test the saved model
-python -m src.train              # train again (overwrites models/; back it up first)
+How to use this?
+1. Enrol first:
+The gallery starts empty. Open Enrol, type a name and add atleast 10 photos with exactly one face in each. Vary the angle, expression and lighting.
+
+2. Then recognise:
+Select the Tab	What you want to do
+a. Image: Choose a photo and press Recognize image
+b. Video:	Choose a video, press Analyze video, then play or seek through it
+c. Webcam:	Press Start camera and allow camera access
+d. Gallery:	See enrolled people or remove them
+
+3. Tune if needed.
+Every Nth frame (2 to 4): a higher number is faster but updates names less often. You can also set FACE_FRAME_STRIDE before starting.
+Unknown threshold: lower is stricter. If strangers get named, lower it. If enrolled people show as Unknown, raise it or add more photos.
+
+The percentage next to a name is a match score based on distance. It is not a probability.
+
+How it works ?
+Detects the face with the Haar cascade.
+Crop a square around it, resize to 96 px, take the centre 80 px and scale to [-1, 1].
+Embed it: a small residual CNN turns the face into 128 numbers, normalised to length 1.
+Compare with the average embedding of each enrolled person.
+Decide: if the closest distance is within the threshold, show that name, otherwise Unknown.
+
+For video and webcam, a small tracker follows each face and averages its embeddings so that names flicker less.
+
+Data:
+LFW has 13,233 images of 5,749 people. It is very imbalanced that 4,069 people have only one image, while George W Bush has 530. A triplet needs two photos of the same person, so I used the 1,680 people with at least two.
+
+The split is by person, so test identities are never seen in training.
+
+Split	      People	Images
+Train	      1,311	  7,413
+Validation	134	    578
+Test	      235	    1,173
+
+Loss Function: max(0, d(a,p) - d(a,n) + 0.2), using squared distances
+Margin is 0.2 and 128-D embedding: taken from the FaceNet paper
+Stage 1, 36 epochs: warm-up with a temporary classification head, which is thrown away afterwards. LFW is small, so this gives the network a better starting point.
+Stage 2, 24 epochs: triplet loss with online semi-hard mining, using batches of 32 people with 4 images each
+
+I also compared three mining strategies (3 epochs each, triplet loss only, from random weights):
+
+Metric	Value
+Verification accuracy (3,000 same and 3,000 different pairs)	88.50%
+ROC-AUC	0.9543
+10-person gallery: rank-1 accuracy	90.45%
+10-person gallery: known person accepted and correctly named	75.80%
+10-person gallery: unknown person rejected	85.12%
+Large gallery: known person accepted and correctly named	72.45%
+Large gallery: unknown person rejected	50.85%
+
+Reproducing the results
+Run these in order, inside the virtual environment:
+python -m src.explore         # downloads LFW (about 230 MB) and makes the plots
+python -m src.prepare_data    # detects and crops faces
+python test.py                # tests the saved model
+
+test.py contains no training code. It rewrites files in results file and updates the thresholds in models/config.json.
+
+To train again (back up models/ first, as it gets overwritten):
+python -m src.train
+python test.py
 python -m src.compare_mining --epochs 3
+
+Automated tests:
 python -m pytest -q
-```
-After training, run `python test.py` again: it recalibrates the thresholds.
+Project structure
+src/         data, model, loss, mining, training and gallery logic
+test.py      separate evaluation script
+backend/     FastAPI app (main.py), recogniser and tracker (recognizer.py)
+frontend/    HTML, JavaScript (jQuery), Bootstrap, Tailwind and custom CSS
+models/      trained weights and settings
+results/     plots, tables and the evaluation report
+tests/       automated tests
+API
+Method	Path	Purpose
+GET	/health	Server status and number of enrolled people
+POST	/recognize	Recognise faces in an image (up to 10 MB)
+POST	/recognize-video	Process a video (up to 200 MB)
+WebSocket	/ws/live	Live webcam frames
+POST	/enroll	Add a person (up to 20 photos at a time)
+GET	/gallery	List enrolled people
+DELETE	/gallery/{name}	Remove a person
+GET, POST	/settings	Read or change frame stride and threshold
 
-## Method
-* **Split (identity-disjoint):** the 1680 people with 2+ images are divided into train / validation /
-  test by person (`results/identity_split.csv`). People with more than 50 images are kept in train.
-  The 4069 people with one image cannot form an anchor-positive pair and are not used.
-* **Preprocessing:** Haar detection, square crop (x1.10), 96 px, centre 80 px, scaled to [-1, 1].
-  Training and the app share the same code (`src/preprocess.py`).
-* **Network:** small residual CNN (width 32), 128-D L2-normalised embedding, shared weights.
-* **Loss:** hand-written `max(0, ||a-p||^2 - ||a-n||^2 + 0.2)`; margin and 128-D follow FaceNet.
-* **Training:** 36 warm-up epochs with a temporary margin-softmax head on training identities
-  (discarded afterwards), then 24 epochs of triplet loss with online semi-hard mining.
-  The warm-up is an addition to FaceNet, used because LFW is very small for training from scratch.
-  `--warmup-epochs 0` trains with triplet loss only.
-* **Identification:** class centroid per enrolled person, distance above the threshold = Unknown.
-  Nearest neighbour, centroid and k-NN are compared on validation (`results/identification_methods.csv`).
+FastAPI's interactive docs are at http://127.0.0.1:8000/docs.
 
-## Results (test people never seen in training)
-| Metric | Value |
-|---|---|
-| Verification accuracy (3000 same + 3000 different pairs) | 88.50 % |
-| ROC-AUC | 0.9543 |
-| 10-person gallery: rank-1 | 90.45 % |
-| 10-person gallery: known accepted and correctly named | 75.80 % |
-| 10-person gallery: unknown rejected | 85.12 % |
-| Large gallery: known accepted and correctly named | 72.45 % |
-| Large gallery: unknown rejected | 50.85 % |
+Troubleshooting
+Problem	What to try
+"Run setup.bat first"	Run setup.bat and check that it finished without errors
+Camera blocked	Allow camera access in the browser's address bar
+Camera in use	Close Zoom, Teams or other apps using it
+No face found	Use a clear, front-facing, well-lit photo
+Video will not play	Use MP4 (H.264) or WebM
+test.py says to run prepare_data	Run python -m src.prepare_data first
 
-This is not the official LFW 10-fold protocol. The identification threshold is calibrated on validation
-people for a 10-person gallery; that choice was made after a first test run with a stricter,
-large-gallery threshold, so identification figures are slightly less independent than verification.
+Limitations
+The dataset and model are small. Side poses, poor light, very small faces or a big change in appearance reduce accuracy.
+Unknown rejection gets much weaker as the gallery grows.
+There is no liveness check: a photo of a person can be recognised as that person. Do not use this for security.
+Privacy
 
-### Mining comparison (from random weights, 3 epochs, triplet loss only)
-| Mining | Validation AUC | What happens |
-|---|---|---|
-| Easy | 0.626 | loss is 0, so the network barely learns |
-| Semi-hard | 0.838 | best; stable |
-| Hard | 0.806 | high loss, learns more slowly |
-
-See `results/` for loss curves, ROC, distance histograms, t-SNE/PCA and correct/wrong examples.
-
-## Limitations
-Small dataset and model; strong side poses, poor light, glasses changes or very small faces reduce
-accuracy. There is no liveness check (a photo of a person is recognised as that person).
-`backend/gallery.json` holds biometric data: it is git-ignored; enrol only people who agree.
+Enrolled face data (embeddings and a small thumbnail) is stored locally in backend/gallery.json, which is not pushed to GitHub. Only enrol people who have agreed to it.
