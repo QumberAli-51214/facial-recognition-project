@@ -1,5 +1,5 @@
-**FaceDesk: A Face Recognition Project with a Siamese Network
-**
+FaceDesk: A Face Recognition Project with a Siamese Network
+
 The FaceDesk recognizes faces in photos, video files and in a live webcam. I built the embedding network myself and trained it from random weights on the LFW dataset using triplet loss and No pretrained face recognition model is used.
 
 What This Model can do:
