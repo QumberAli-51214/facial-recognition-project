@@ -3,7 +3,6 @@ __pycache__/
 *.pyc
 .pytest_cache/
 
-# Dataset and generated data
 data/
 runs/
 lfw_home/
