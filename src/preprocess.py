@@ -1,15 +1,8 @@
-"""Face detection (OpenCV Haar, detection only) and cropping.
-
-The SAME functions are used for training data, testing and the live app, so the
-network always sees faces framed in the same way.
-"""
 import cv2
 import numpy as np
-
 from src.config import CROP_SCALE, CROP_SIZE, IMAGE_SIZE
 
 _DETECTOR = None
-
 
 def get_detector():
     global _DETECTOR
@@ -19,9 +12,7 @@ def get_detector():
             raise RuntimeError("Could not load the OpenCV face detector")
     return _DETECTOR
 
-
 def detect_faces(rgb, min_size=48, max_side=640):
-    """Return a list of (x, y, w, h). Large images are downscaled for speed."""
     height, width = rgb.shape[:2]
     scale = min(1.0, max_side / max(height, width))
     gray = cv2.cvtColor(rgb, cv2.COLOR_RGB2GRAY)
@@ -31,9 +22,7 @@ def detect_faces(rgb, min_size=48, max_side=640):
     boxes = get_detector().detectMultiScale(gray, scaleFactor=1.1, minNeighbors=6, minSize=(minimum, minimum))
     return [tuple(int(round(v / scale)) for v in box) for box in boxes]
 
-
 def crop_face(rgb, box, size=CROP_SIZE, scale=CROP_SCALE):
-    """Square crop around the detected box (edge-padded) resized to size x size."""
     x, y, w, h = box
     side = max(2, int(round(max(w, h) * scale)))
     cx, cy = x + w / 2.0, y + h / 2.0
@@ -45,9 +34,7 @@ def crop_face(rgb, box, size=CROP_SIZE, scale=CROP_SCALE):
     interpolation = cv2.INTER_AREA if side > size else cv2.INTER_LINEAR
     return cv2.resize(patch, (size, size), interpolation=interpolation)
 
-
 def to_tensor(crops):
-    """uint8 crops [N, CROP, CROP, 3] -> centre crop, float [-1, 1], NCHW."""
     import torch
     crops = np.asarray(crops)
     if crops.ndim == 3:
