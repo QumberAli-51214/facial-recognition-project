@@ -1,25 +1,16 @@
-"""Explore LFW: people, images per person, imbalance and image sizes.
-
-    python -m src.explore
-    python -m src.explore --lfw-dir path/to/lfw_funneled
-"""
 import argparse
-
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
 from PIL import Image
-
 from src.config import RESULTS_DIR
 from src.prepare_data import find_lfw
-
 
 def save(name):
     plt.tight_layout()
     plt.savefig(RESULTS_DIR / name, dpi=150)
     plt.close()
-
 
 def main():
     parser = argparse.ArgumentParser()
@@ -63,7 +54,6 @@ def main():
     for axis, i in zip(axes.flat, rng.choice(np.flatnonzero(counts >= 2), 24, replace=False)):
         axis.imshow(Image.open(people[names[i]][0])); axis.set_title(names[i].replace("_", " "), fontsize=7); axis.axis("off")
     save("eda_samples.png")
-
 
 if __name__ == "__main__":
     main()
