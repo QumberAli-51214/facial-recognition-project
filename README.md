@@ -28,25 +28,35 @@ How to use this?
 The gallery starts empty. Open Enrol, type a name and add atleast 10 photos with exactly one face in each. Vary the angle, expression and lighting.
 
 2. Then recognise:
+
 Select the Tab	What you want to do
 a. Image	Choose a photo and press Recognize image
 b. Video	Choose a video, press Analyze video, then play or seek through it
 c. Webcam	Press Start camera and allow camera access
 d. Gallery	See enrolled people or remove them
-3. Tune if needed.
+4. Tune if needed.
+
 Every Nth frame (2 to 4): a higher number is faster but updates names less often. You can also set FACE_FRAME_STRIDE before starting.
 Unknown threshold: lower is stricter. If strangers get named, lower it. If enrolled people show as Unknown, raise it or add more photos.
 
+
 The percentage next to a name is a match score based on distance. It is not a probability.
 
+
 How it works ?
+
 Detects the face with the Haar cascade.
+
 Crop a square around it, resize to 96 px, take the centre 80 px and scale to [-1, 1].
+
 Embed it: a small residual CNN turns the face into 128 numbers, normalised to length 1.
+
 Compare with the average embedding of each enrolled person.
+
 Decide: if the closest distance is within the threshold, show that name, otherwise Unknown.
 
 For video and webcam, a small tracker follows each face and averages its embeddings so that names flicker less.
+
 
 Data:
 
@@ -68,7 +78,8 @@ Stage 2, 24 epochs: triplet loss with online semi-hard mining, using batches of 
 
 I also compared three mining strategies (3 epochs each, triplet loss only, from random weights):
 
-Metric	Value
+Metric Verification:
+
 Verification accuracy (3,000 same and 3,000 different pairs)	88.50%
 ROC-AUC	0.9543
 10-person gallery: rank-1 accuracy	90.45%
@@ -81,7 +92,9 @@ Reproducing the results
 Run these in order, inside the virtual environment:
 
 python -m src.explore         # downloads LFW (about 230 MB) and makes the plots
+
 python -m src.prepare_data    # detects and crops faces
+
 python test.py                # tests the saved model
 
 test.py contains no training code. It rewrites files in results file and updates the thresholds in models/config.json.
@@ -89,12 +102,17 @@ test.py contains no training code. It rewrites files in results file and updates
 To train again (back up models/ first, as it gets overwritten):
 
 python -m src.train
+
 python test.py
+
 python -m src.compare_mining --epochs 3
+
 
 Automated tests:
 
 python -m pytest -q
+
+
 Project structure
 src/         data, model, loss, mining, training and gallery logic
 test.py      separate evaluation script
@@ -104,6 +122,8 @@ models/      trained weights and settings
 results/     plots, tables and the evaluation report
 tests/       automated tests
 API
+
+
 Method	Path	Purpose
 GET	/health	Server status and number of enrolled people
 POST	/recognize	Recognise faces in an image (up to 10 MB)
