@@ -1,418 +1,236 @@
-import json
-import random
-from pathlib import Path
+"""Train the Siamese network with triplet loss.
 
+Stage 1 (warm-up): a temporary margin-softmax head on the TRAIN identities gives
+the network a good starting point (LFW is tiny compared with FaceNet's 200M
+images). The head is thrown away.
+Stage 2: FaceNet-style triplet loss with online semi-hard mining.
+
+    python -m src.train                      # full training
+    python -m src.train --warmup-epochs 0    # pure triplet training
+    python -m src.train --resume             # continue an interrupted run
+"""
+import argparse
+import csv
+import json
+import math
+import random
+import time
+
+import matplotlib
+matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 import numpy as np
-import pandas as pd
 import torch
+import torch.nn.functional as F
 from sklearn.metrics import roc_auc_score, roc_curve
-from tqdm import tqdm
 
-from src.config import (
-    EMBEDDING_SIZE,
-    IMAGE_SIZE,
-    LEARNING_RATE,
-    MODEL_DIR,
-    RANDOM_SEED,
-    RESULTS_DIR,
-    TRIPLET_MARGIN,
-)
-from src.dataset import create_train_loader, create_validation_loader
+from src import config as C
+from src.dataset import FaceDataset, TripletDataset, augment, load_split, pk_loader
 from src.loss import triplet_loss
-from src.model import FaceEmbeddingNet
-from src.utils import set_seed
+from src.mining import mine_triplets
+from src.model import FaceEmbeddingNet, embed
+from src.preprocess import to_tensor
 
-# --------------------------------------------------
-# CONFIGURATION
-# --------------------------------------------------
-
-EPOCHS = 30
-PATIENCE = 7
-MIN_DELTA = 0.001
-
-MARGIN = TRIPLET_MARGIN
-MINING_STRATEGY = "semi-hard"
-LR = LEARNING_RATE
-
-WEIGHT_DECAY = 1e-4
-GRAD_CLIP = 5.0
-
-DEVICE = torch.device(
-    "cuda" if torch.cuda.is_available() else "cpu"
-)
-
-MODEL_DIR.mkdir(parents=True, exist_ok=True)
-RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
 
-# --------------------------------------------------
-# VALIDATION METRICS
-# --------------------------------------------------
-
-def calculate_validation_metrics(model, loader):
-    model.eval()
-
-    all_embeddings = []
-    all_labels = []
-
-    with torch.no_grad():
-        for images, labels in loader:
-            images = images.to(DEVICE)
-
-            embeddings = model(images)
-
-            all_embeddings.append(embeddings.cpu())
-            all_labels.extend(labels.numpy().tolist())
-
-    embeddings = torch.cat(all_embeddings, dim=0)
-    labels = np.asarray(all_labels)
-
-    # Pairwise Euclidean distances.
-    distances = torch.cdist(
-        embeddings,
-        embeddings,
-        p=2
-    ).numpy()
-
-    # Upper triangle only; exclude self-pairs.
-    upper_indices = np.triu_indices(
-        len(labels),
-        k=1
-    )
-
-    pair_distances = distances[upper_indices]
-
-    pair_labels = (
-        labels[upper_indices[0]] ==
-        labels[upper_indices[1]]
-    ).astype(np.int32)
-
-    if len(np.unique(pair_labels)) < 2:
-        raise ValueError(
-            "Validation data must contain both positive and negative pairs."
-        )
-
-    # Smaller distance means more likely to be same identity.
-    auc = roc_auc_score(
-        pair_labels,
-        -pair_distances
-    )
-
-    fpr, tpr, thresholds = roc_curve(
-        pair_labels,
-        -pair_distances
-    )
-
-    # Youden's J = sensitivity - false positive rate.
-    valid = np.isfinite(thresholds)
-
-    if not np.any(valid):
-        raise ValueError("Could not calculate a finite threshold.")
-
-    j_scores = tpr[valid] - fpr[valid]
-    valid_thresholds = thresholds[valid]
-
-    best_index = np.argmax(j_scores)
-
-    # Convert similarity threshold back to distance threshold.
-    distance_threshold = -float(
-        valid_thresholds[best_index]
-    )
-
-    return {
-        "auc": float(auc),
-        "threshold": distance_threshold,
-        "embeddings": embeddings,
-        "labels": labels
-    }
+def autocast():
+    supported = DEVICE.type == "cpu" or torch.cuda.is_bf16_supported()
+    return torch.autocast(DEVICE.type, dtype=torch.bfloat16, enabled=supported)
 
 
-# --------------------------------------------------
-# MAIN TRAINING
-# --------------------------------------------------
+class CosineHead(torch.nn.Module):
+    """Temporary classification head (large-margin cosine) used only for warm-up."""
+
+    def __init__(self, classes, scale=24.0, margin=0.25):
+        super().__init__()
+        self.weight = torch.nn.Parameter(torch.randn(classes, C.EMBEDDING_SIZE))
+        self.scale, self.margin = scale, margin
+
+    def forward(self, embeddings, labels):
+        cosine = embeddings @ F.normalize(self.weight, dim=1).t()
+        cosine = cosine - self.margin * F.one_hot(labels, len(self.weight))
+        return F.cross_entropy(self.scale * cosine, labels)
+
+
+def balanced_pairs(labels, count=3000, seed=C.SEED):
+    """Equal numbers of same-person and different-person pairs (LFW protocol style)."""
+    rng = np.random.default_rng(seed)
+    i, j = np.triu_indices(len(labels), 1)
+    same = labels[i] == labels[j]
+    positive, negative = np.flatnonzero(same), np.flatnonzero(~same)
+    count = min(count, len(positive))
+    chosen = np.concatenate([rng.choice(positive, count, replace=False), rng.choice(negative, count, replace=False)])
+    return i[chosen], j[chosen], same[chosen].astype(int)
+
+
+class Validator:
+    def __init__(self, train_images, train_labels, val_images, val_labels):
+        self.val_tensor = to_tensor(val_images)
+        self.pairs = balanced_pairs(val_labels)
+        self.triplets = {name: self._fixed_triplets(images, labels) for name, images, labels in
+                         (("train", train_images, train_labels), ("val", val_images, val_labels))}
+
+    @staticmethod
+    def _fixed_triplets(images, labels, count=600):
+        dataset = TripletDataset(images, labels, length=count, seed=C.SEED)
+        parts = list(zip(*[dataset[i] for i in range(count)]))
+        return [to_tensor(torch.stack(part).permute(0, 2, 3, 1).numpy()) for part in parts]
+
+    def __call__(self, model):
+        model.eval()
+        result = {}
+        with torch.inference_mode():
+            for name, (a, p, n) in self.triplets.items():
+                result[f"{name}_loss"] = triplet_loss(model(a.to(DEVICE)), model(p.to(DEVICE)),
+                                                      model(n.to(DEVICE))).item()
+        vectors = embed(model, self.val_tensor)
+        i, j, same = self.pairs
+        distance = np.linalg.norm(vectors[i] - vectors[j], axis=1)
+        result["val_auc"] = roc_auc_score(same, -distance)
+        fpr, tpr, thresholds = roc_curve(same, -distance)
+        best = np.argmax((tpr + 1 - fpr) / 2)
+        result["val_accuracy"] = float((tpr[best] + 1 - fpr[best]) / 2)
+        result["threshold"] = float(-thresholds[best])
+        return result
+
+
+def save_model(model, extra):
+    C.MODEL_DIR.mkdir(exist_ok=True)
+    state = {k: v.half() if v.is_floating_point() else v for k, v in model.state_dict().items()}
+    torch.save({"model_state_dict": state, "embedding_size": C.EMBEDDING_SIZE, "width": C.WIDTH,
+                "image_size": C.IMAGE_SIZE, **extra}, C.MODEL_PATH)
+
+
+def plot_history(history):
+    epochs = [h["step"] for h in history]
+    boundary = sum(h["stage"] == "warmup" for h in history)
+    for filename, series, ylabel in (
+            ("training_loss.png", (("train_loss", "Train triplet loss"), ("val_loss", "Validation triplet loss")), "Triplet loss"),
+            ("validation_metrics.png", (("val_auc", "Validation ROC-AUC"), ("val_accuracy", "Validation accuracy")), "Score")):
+        plt.figure(figsize=(9, 4.8))
+        for key, label in series:
+            plt.plot(epochs, [h[key] for h in history], label=label)
+        if 0 < boundary < len(history):
+            plt.axvline(boundary + 0.5, color="grey", ls="--", label="Triplet fine-tuning starts")
+        plt.xlabel("Epoch"); plt.ylabel(ylabel); plt.grid(alpha=.3); plt.legend(); plt.tight_layout()
+        plt.savefig(C.RESULTS_DIR / filename, dpi=150); plt.close()
+
 
 def main():
-    set_seed(RANDOM_SEED)
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--warmup-epochs", type=int, default=36)
+    parser.add_argument("--triplet-epochs", type=int, default=24)
+    parser.add_argument("--resume", action="store_true")
+    parser.add_argument("--time-limit", type=float, default=0, help="stop safely after N seconds")
+    args = parser.parse_args()
+    started = time.time()
+    torch.manual_seed(C.SEED); np.random.seed(C.SEED); random.seed(C.SEED)
 
-    print("=" * 60)
-    print("FACE RECOGNITION MODEL TRAINING")
-    print("=" * 60)
+    train_images, train_labels, _ = load_split("train")
+    val_images, val_labels, _ = load_split("val")
+    classes = int(train_labels.max()) + 1
+    print(f"Device {DEVICE} | train {len(train_labels)} images / {classes} people | val {len(val_labels)} images")
 
-    print("Device:", DEVICE)
+    model = FaceEmbeddingNet().to(DEVICE).to(memory_format=torch.channels_last)
+    head = CosineHead(classes).to(DEVICE)
+    validator = Validator(train_images, train_labels, val_images, val_labels)
+    face_data = FaceDataset(train_images, train_labels)
+    triplet_batches = pk_loader(train_images, train_labels)
+    total = args.warmup_epochs + args.triplet_epochs
 
-    if DEVICE.type == "cuda":
-        print("GPU:", torch.cuda.get_device_name(0))
+    C.RUNS_DIR.mkdir(exist_ok=True)
+    state_file = C.RUNS_DIR / "state.pt"
+    history, best_score, start_epoch, optimizer, saved = [], -1.0, 0, None, None
+    if args.resume and state_file.exists():
+        saved = torch.load(state_file, weights_only=False)
+        model.load_state_dict(saved["model"]); head.load_state_dict(saved["head"])
+        history, best_score, start_epoch = saved["history"], saved["best"], saved["epoch"]
 
-    train_loader = create_train_loader()
-    val_loader = create_validation_loader()
+    for epoch in range(start_epoch, total):
+        stage = "warmup" if epoch < args.warmup_epochs else "triplet"
+        if optimizer is None or epoch == args.warmup_epochs:
+            if stage == "warmup":
+                optimizer = torch.optim.SGD(list(model.parameters()) + list(head.parameters()), lr=0.1,
+                                            momentum=0.9, weight_decay=5e-4, nesterov=True)
+            else:
+                if args.warmup_epochs and C.MODEL_PATH.exists():     # start from best warm-up weights
+                    checkpoint = torch.load(C.MODEL_PATH, map_location=DEVICE, weights_only=True)
+                    if epoch == args.warmup_epochs:
+                        model.load_state_dict(checkpoint["model_state_dict"])
+                optimizer = torch.optim.AdamW(model.parameters(), lr=1e-4 if args.warmup_epochs else 1e-3,
+                                              weight_decay=1e-4)
+            if saved and saved["stage"] == stage:
+                optimizer.load_state_dict(saved["optimizer"])
 
-    model = FaceEmbeddingNet(
-        embedding_size=EMBEDDING_SIZE
-    ).to(DEVICE)
-
-    optimizer = torch.optim.AdamW(
-        model.parameters(),
-        lr=LR,
-        weight_decay=WEIGHT_DECAY
-    )
-
-    scheduler = torch.optim.lr_scheduler.ReduceLROnPlateau(
-        optimizer,
-        mode="max",
-        factor=0.5,
-        patience=3
-    )
-
-    best_auc = -1.0
-    best_val_loss = float("inf")
-    patience_counter = 0
-
-    history = []
-
-    checkpoint_path = MODEL_DIR / "best_model.pth"
-
-    # --------------------------------------------------
-    # EPOCH LOOP
-    # --------------------------------------------------
-
-    for epoch in range(1, EPOCHS + 1):
+        # cosine learning-rate schedule inside each stage
+        if stage == "warmup":
+            progress = epoch / args.warmup_epochs
+            rate = 0.1 * min(1.0, (epoch + 1) / 5) * 0.5 * (1 + math.cos(math.pi * progress))
+        else:
+            progress = (epoch - args.warmup_epochs) / args.triplet_epochs
+            rate = (1e-4 if args.warmup_epochs else 1e-3) * 0.5 * (1 + math.cos(math.pi * progress * 0.9))
+        for group in optimizer.param_groups:
+            group["lr"] = rate
 
         model.train()
-
-        running_loss = 0.0
-        total_batches = 0
-
-        progress = tqdm(
-            train_loader,
-            desc=f"Epoch {epoch}/{EPOCHS}"
-        )
-
-        for images, labels in progress:
-
-            images = images.to(DEVICE)
-            labels = labels.to(DEVICE)
-
-            optimizer.zero_grad(set_to_none=True)
-
-            embeddings = model(images)
-
-            loss = triplet_loss(
-                embeddings,
-                labels,
-                margin=MARGIN,
-                strategy=MINING_STRATEGY
-            )
-
-            loss.backward()
-
-            torch.nn.utils.clip_grad_norm_(
-                model.parameters(),
-                max_norm=GRAD_CLIP
-            )
-
-            optimizer.step()
-
-            running_loss += loss.item()
-            total_batches += 1
-
-            progress.set_postfix(
-                loss=f"{loss.item():.4f}"
-            )
-
-        train_loss = running_loss / max(total_batches, 1)
-
-        # --------------------------------------------------
-        # VALIDATION
-        # --------------------------------------------------
-
-        metrics = calculate_validation_metrics(
-            model,
-            val_loader
-        )
-
-        val_auc = metrics["auc"]
-        val_threshold = metrics["threshold"]
-
-        # Use the entire validation embedding set for a
-        # consistent validation triplet-loss measurement.
-        model.eval()
-
-        with torch.no_grad():
-            val_embeddings = metrics["embeddings"].to(DEVICE)
-            val_labels = torch.as_tensor(
-                metrics["labels"],
-                dtype=torch.long,
-                device=DEVICE
-            )
-
-            val_loss = triplet_loss(
-                val_embeddings,
-                val_labels,
-                margin=MARGIN,
-                strategy=MINING_STRATEGY
-            ).item()
-
-        scheduler.step(val_auc)
-
-        current_lr = optimizer.param_groups[0]["lr"]
-
-        print("\n" + "-" * 60)
-        print(f"Epoch: {epoch}/{EPOCHS}")
-        print(f"Train Loss: {train_loss:.4f}")
-        print(f"Validation Loss: {val_loss:.4f}")
-        print(f"Validation AUC: {val_auc:.4f}")
-        print(f"Validation Threshold: {val_threshold:.4f}")
-        print(f"Learning Rate: {current_lr:.7f}")
-        print("-" * 60)
-
-        history.append({
-            "epoch": epoch,
-            "train_loss": train_loss,
-            "val_loss": val_loss,
-            "val_auc": val_auc,
-            "val_threshold": val_threshold,
-            "learning_rate": current_lr
-        })
-
-        # --------------------------------------------------
-        # CHECKPOINT SELECTION BY VALIDATION AUC
-        # --------------------------------------------------
-
-        improved = val_auc > best_auc + MIN_DELTA
-
-        if improved:
-            best_auc = val_auc
-            best_val_loss = val_loss
-            patience_counter = 0
-
-            torch.save(
-                {
-                    "model_state_dict": model.state_dict(),
-                    "optimizer_state_dict": optimizer.state_dict(),
-                    "epoch": epoch,
-                    "val_loss": val_loss,
-                    "val_auc": val_auc,
-                    "threshold": val_threshold,
-                    "embedding_size": EMBEDDING_SIZE,
-                    "image_size": IMAGE_SIZE,
-                    "margin": MARGIN,
-                    "mining_strategy": MINING_STRATEGY
-                },
-                checkpoint_path
-            )
-
-            print(
-                f"Saved new best model: "
-                f"validation AUC={best_auc:.4f}"
-            )
-
+        losses, active = [], 0
+        if stage == "warmup":
+            order = torch.randperm(len(face_data))
+            batches = (face_data[order[i:i + 128]] for i in range(0, len(order) - 127, 128))
         else:
-            patience_counter += 1
+            batches = iter(triplet_batches)
+        for images, labels in batches:
+            labels = labels.to(DEVICE)
+            x = augment(images.to(DEVICE)).to(memory_format=torch.channels_last)
+            optimizer.zero_grad(set_to_none=True)
+            with autocast():
+                embeddings = model(x)
+            if stage == "warmup":
+                loss = head(embeddings, labels)
+            else:
+                a, p, n = mine_triplets(embeddings, labels, "semi-hard")
+                if len(a) == 0:
+                    continue
+                active += len(a)
+                loss = triplet_loss(embeddings[a], embeddings[p], embeddings[n])
+            loss.backward()
+            torch.nn.utils.clip_grad_norm_(model.parameters(), 5.0)
+            optimizer.step()
+            losses.append(loss.item())
 
-            print(
-                f"No validation AUC improvement: "
-                f"{patience_counter}/{PATIENCE}"
-            )
+        metrics = validator(model)
+        row = {"step": epoch + 1, "stage": stage, "optimised_loss": float(np.mean(losses)),
+               "semi_hard_triplets": active, "lr": rate, **metrics}
+        history.append(row)
+        score = metrics["val_auc"] + metrics["val_accuracy"]
+        if score > best_score:
+            best_score = score
+            save_model(model, {"threshold": metrics["threshold"], "epoch": epoch + 1, "stage": stage})
+        print(f"epoch {epoch + 1:3d}/{total} {stage:7s} loss {row['optimised_loss']:.4f} "
+              f"triplet train/val {metrics['train_loss']:.4f}/{metrics['val_loss']:.4f} "
+              f"AUC {metrics['val_auc']:.4f} acc {metrics['val_accuracy']:.4f}", flush=True)
 
-        if patience_counter >= PATIENCE:
-            print("\nEarly stopping triggered.")
-            break
+        torch.save({"model": model.state_dict(), "head": head.state_dict(), "optimizer": optimizer.state_dict(),
+                    "history": history, "best": best_score, "epoch": epoch + 1, "stage": stage}, state_file)
+        if args.time_limit and time.time() - started > args.time_limit:
+            print("Time limit reached; continue with --resume")
+            return
 
-    # --------------------------------------------------
-    # SAVE TRAINING HISTORY
-    # --------------------------------------------------
-
-    history_df = pd.DataFrame(history)
-
-    history_path = RESULTS_DIR / "training_history.csv"
-    history_df.to_csv(history_path, index=False)
-
-    # --------------------------------------------------
-    # SAVE CONFIG
-    # --------------------------------------------------
-
-    config = {
-        "image_size": IMAGE_SIZE,
-        "embedding_size": EMBEDDING_SIZE,
-        "learning_rate": LR,
-        "triplet_margin": MARGIN,
-        "mining_strategy": MINING_STRATEGY,
-        "epochs_requested": EPOCHS,
-        "early_stopping_patience": PATIENCE,
-        "weight_decay": WEIGHT_DECAY,
-        "best_validation_auc": best_auc,
-        "best_validation_loss": best_val_loss,
-        "device": str(DEVICE)
-    }
-
-    config_path = MODEL_DIR / "config.json"
-
-    with open(config_path, "w") as file:
-        json.dump(config, file, indent=4)
-
-    # --------------------------------------------------
-    # PLOT TRAINING HISTORY
-    # --------------------------------------------------
-
-    plt.figure(figsize=(10, 5))
-
-    plt.plot(
-        history_df["epoch"],
-        history_df["train_loss"],
-        label="Training Loss"
-    )
-
-    plt.plot(
-        history_df["epoch"],
-        history_df["val_loss"],
-        label="Validation Loss"
-    )
-
-    plt.xlabel("Epoch")
-    plt.ylabel("Triplet Loss")
-    plt.title("Training and Validation Loss")
-    plt.legend()
-    plt.grid(alpha=0.3)
-    plt.tight_layout()
-
-    plt.savefig(
-        RESULTS_DIR / "training_loss.png",
-        dpi=200
-    )
-
-    plt.close()
-
-    plt.figure(figsize=(10, 5))
-
-    plt.plot(
-        history_df["epoch"],
-        history_df["val_auc"],
-        label="Validation ROC-AUC"
-    )
-
-    plt.xlabel("Epoch")
-    plt.ylabel("ROC-AUC")
-    plt.title("Validation ROC-AUC")
-    plt.legend()
-    plt.grid(alpha=0.3)
-    plt.tight_layout()
-
-    plt.savefig(
-        RESULTS_DIR / "validation_auc.png",
-        dpi=200
-    )
-
-    plt.close()
-
-    print("\n" + "=" * 60)
-    print("TRAINING COMPLETED")
-    print("=" * 60)
-    print("Best validation AUC:", round(best_auc, 4))
-    print("Best validation loss:", round(best_val_loss, 4))
-    print("Checkpoint:", checkpoint_path)
-    print("History:", history_path)
-    print("Config:", config_path)
+    with (C.RESULTS_DIR / "training_history.csv").open("w", newline="") as stream:
+        writer = csv.DictWriter(stream, fieldnames=list(history[0]))
+        writer.writeheader(); writer.writerows(history)
+    plot_history(history)
+    best = torch.load(C.MODEL_PATH, map_location="cpu", weights_only=True)
+    C.CONFIG_PATH.write_text(json.dumps({
+        "embedding_size": C.EMBEDDING_SIZE, "image_size": C.IMAGE_SIZE, "crop_size": C.CROP_SIZE,
+        "crop_scale": C.CROP_SCALE, "width": C.WIDTH, "margin": C.MARGIN,
+        "normalisation": "pixel / 127.5 - 1", "mining": "semi-hard",
+        "warmup_epochs": args.warmup_epochs, "triplet_epochs": args.triplet_epochs,
+        "best_epoch": best["epoch"], "verification_threshold": best["threshold"],
+        "identification_method": "nearest", "identification_threshold": best["threshold"],
+    }, indent=2))
+    print("Training finished. Now run:  python test.py")
 
 
 if __name__ == "__main__":

@@ -1,110 +1,45 @@
+"""Online triplet mining inside a P-K batch (FaceNet, section 3.2).
 
+easy      : negative already satisfies d(a,n) > d(a,p) + margin  -> loss is 0
+semi-hard : d(a,p) < d(a,n) < d(a,p) + margin                    -> FaceNet choice
+hard      : farthest positive and closest negative               -> can collapse
+"""
 import torch
 
+from src.config import MARGIN
 
-def mine_triplets(embeddings, labels, strategy="semi-hard",
-                  margin=0.2):
+STRATEGIES = ("easy", "semi-hard", "hard")
 
-    if strategy not in ["easy", "hard", "semi-hard"]:
-        raise ValueError("Unknown mining strategy")
 
-    distances = torch.cdist(embeddings, embeddings, p=2)
+def squared_distances(embeddings):
+    return torch.cdist(embeddings, embeddings).pow(2)
 
-    anchors = []
-    positives = []
-    negatives = []
 
-    for i in range(len(labels)):
+@torch.no_grad()
+def mine_triplets(embeddings, labels, strategy="semi-hard", margin=MARGIN):
+    """Return index tensors (anchor, positive, negative)."""
+    if strategy not in STRATEGIES:
+        raise ValueError(f"strategy must be one of {STRATEGIES}")
+    distances = squared_distances(embeddings.detach())
+    same = labels[:, None] == labels[None, :]
+    positive_mask = same & ~torch.eye(len(labels), dtype=torch.bool, device=labels.device)
 
-        positive_mask = (
-            (labels == labels[i]) &
-            (torch.arange(len(labels), device=labels.device) != i)
-        )
+    if strategy == "hard":
+        positive = distances.masked_fill(~positive_mask, -1.0).argmax(1)
+        negative = distances.masked_fill(same, float("inf")).argmin(1)
+        anchor = torch.arange(len(labels), device=labels.device)
+        keep = positive_mask.any(1) & (~same).any(1)
+        return anchor[keep], positive[keep], negative[keep]
 
-        negative_mask = labels != labels[i]
-
-        positive_indices = torch.where(positive_mask)[0]
-        negative_indices = torch.where(negative_mask)[0]
-
-        if len(positive_indices) == 0 or len(negative_indices) == 0:
-            continue
-
-        positive_distances = distances[i, positive_indices]
-        negative_distances = distances[i, negative_indices]
-
-        if strategy == "hard":
-
-            p_idx = positive_indices[
-                torch.argmax(positive_distances)
-            ]
-
-            n_idx = negative_indices[
-                torch.argmin(negative_distances)
-            ]
-
-        elif strategy == "easy":
-
-            p_idx = positive_indices[
-                torch.argmin(positive_distances)
-            ]
-
-            n_idx = negative_indices[
-                torch.argmax(negative_distances)
-            ]
-
-        else:
-
-            # Hardest positive
-            p_position = torch.argmax(positive_distances)
-            p_idx = positive_indices[p_position]
-
-            d_ap = positive_distances[p_position]
-
-            # Semi-hard negative:
-            # d_ap < d_an < d_ap + margin
-            semi_mask = (
-                (negative_distances > d_ap) &
-                (negative_distances < d_ap + margin)
-            )
-
-            candidates = torch.where(semi_mask)[0]
-
-            if len(candidates) > 0:
-
-                candidate_distances = negative_distances[candidates]
-
-                selected = torch.argmin(candidate_distances)
-
-                n_idx = negative_indices[candidates[selected]]
-
-            else:
-
-                # Fallback to nearest negative
-                # farther than the positive
-                valid = torch.where(negative_distances > d_ap)[0]
-
-                if len(valid) > 0:
-                    selected = valid[
-                        torch.argmin(negative_distances[valid])
-                    ]
-                    n_idx = negative_indices[selected]
-                else:
-                    n_idx = negative_indices[
-                        torch.argmin(negative_distances)
-                    ]
-
-        anchors.append(i)
-        positives.append(int(p_idx))
-        negatives.append(int(n_idx))
-
-    if not anchors:
-        empty = torch.empty(
-            0, dtype=torch.long, device=labels.device
-        )
-        return empty, empty, empty
-
-    return (
-        torch.tensor(anchors, device=labels.device),
-        torch.tensor(positives, device=labels.device),
-        torch.tensor(negatives, device=labels.device)
-    )
+    anchor, positive = positive_mask.nonzero(as_tuple=True)      # every anchor-positive pair
+    d_ap = distances[anchor, positive][:, None]
+    d_an = distances[anchor]
+    negative_mask = ~same[anchor]
+    if strategy == "semi-hard":
+        valid = negative_mask & (d_an > d_ap) & (d_an < d_ap + margin)
+        negative = d_an.masked_fill(~valid, float("inf")).argmin(1)
+    else:  # easy: a random negative that is already far enough
+        valid = negative_mask & (d_an >= d_ap + margin)
+        negative = torch.rand_like(d_an).masked_fill(~valid, -1.0).argmax(1)
+    keep = valid.any(1)
+    return anchor[keep], positive[keep], negative[keep]

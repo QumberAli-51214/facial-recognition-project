@@ -1,49 +1,16 @@
-Device: cuda
-Loaded checkpoint: /content/face_project/models/best_model.pth
-Best epoch: 27
-Loading LFW images for val...
-val: 621 images, 24 identities, augmentation=False
-Loading LFW images for test...
-test: 621 images, 24 identities, augmentation=False
+FACE VERIFICATION (test people never seen in training)
+Pairs: 6000 (3000 same / 3000 different)
+Threshold (chosen on validation): 1.2182
+Accuracy: 88.50%
+ROC-AUC: 0.9543
+True accept: 2646  False reject: 354  True reject: 2664  False accept: 336
 
-Extracting validation embeddings...
-Extracting test embeddings...
-
-Test embedding shape: (621, 128)
-Test identities: 24
-
-========== FACE VERIFICATION ==========
-Test pairs: 192510
-Verification threshold: 0.8893
-Test accuracy: 73.03%
-Test AUC: 0.7667
-Precision: 0.1844
-Recall: 0.6473
-F1 score: 0.2870
-
-Confusion Matrix:
-[[130148  46222]
- [  5693  10447]]
-
-Classification Report:
-                  precision    recall  f1-score   support
-
-Different Person       0.96      0.74      0.83    176370
-     Same Person       0.18      0.65      0.29     16140
-
-        accuracy                           0.73    192510
-       macro avg       0.57      0.69      0.56    192510
-    weighted avg       0.89      0.73      0.79    192510
-
-
-Calibrating identification threshold on validation data...
-Validation gallery identities: 18
-Validation unknown identities: 6
-Test gallery identities: 18
-Test unknown identities: 6
-
-========== FACE IDENTIFICATION ==========
-Identification threshold: 0.2541
-Known query accuracy: 28.02%
-Unknown rejection rate: 87.20%
-Overall identification accuracy: 52.53%
+FACE IDENTIFICATION (method: centroid, threshold: 1.000, average of 10 trials)
+Large gallery (60% of eligible test people, up to 5 photos each)
+  Rank-1 accuracy of known people:        77.00%
+  Known accepted AND correctly named:     72.45%
+  Unknown correctly rejected:             50.85%
+Demo-sized gallery (10 people, up to 5 photos each)
+  Rank-1 accuracy of known people:        90.45%
+  Known accepted AND correctly named:     75.80%
+  Unknown correctly rejected:             85.12%

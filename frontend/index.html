@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FaceDesk: face recognition</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/static/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="/static/css/tailwind.css">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container-xl tw-flex tw-flex-wrap tw-items-center tw-justify-between tw-gap-3 tw-py-3">
+      <div class="tw-flex tw-items-center tw-gap-3">
+        <span class="mark" aria-hidden="true"></span>
+        <div><h1 class="brand">FaceDesk</h1><p class="sub">Siamese face recognition trained on LFW</p></div>
+      </div>
+      <nav class="modes" aria-label="Mode">
+        <button class="mode active" data-mode="image">Image</button>
+        <button class="mode" data-mode="video">Video</button>
+        <button class="mode" data-mode="webcam">Webcam</button>
+        <button class="mode" data-mode="enrol">Enrol</button>
+        <button class="mode" data-mode="gallery">Gallery</button>
+      </nav>
+      <span id="health" class="health">Connecting…</span>
+    </div>
+  </header>
+
+  <main class="container-xl tw-py-4">
+    <div id="message" class="alert d-none" role="alert"></div>
+
+    <div class="row g-4" id="workbench">
+      <div class="col-lg-8">
+        <div class="toolbar" data-for="image">
+          <input class="form-control" type="file" id="image-file" accept="image/*" aria-label="Choose an image">
+          <button class="btn btn-primary" id="image-run">Recognise image</button>
+        </div>
+        <div class="toolbar d-none" data-for="video">
+          <input class="form-control" type="file" id="video-file" accept="video/*" aria-label="Choose a video">
+          <button class="btn btn-primary" id="video-run">Analyse video</button>
+        </div>
+        <div class="toolbar d-none" data-for="webcam">
+          <button class="btn btn-primary" id="camera-start">Start camera</button>
+          <button class="btn btn-outline-secondary" id="camera-stop" disabled>Stop camera</button>
+        </div>
+        <div class="stage" id="stage">
+          <canvas id="screen" width="960" height="540"></canvas>
+          <div class="empty" id="empty">Choose an image to begin.</div>
+          <div class="busy d-none" id="busy"><div class="spinner-border" role="status"></div><span>Working…</span></div>
+        </div>
+        <div class="playbar d-none" id="playbar">
+          <button class="btn btn-sm btn-outline-secondary" id="play">Pause</button>
+          <input type="range" class="form-range" id="seek" min="0" max="1000" value="0" aria-label="Video position">
+          <span id="clock">0.0 s</span>
+        </div>
+        <video id="media" playsinline hidden></video>
+      </div>
+
+      <aside class="col-lg-4">
+        <section class="side">
+          <h2>Speed</h2>
+          <div class="tw-grid tw-grid-cols-2 tw-gap-3">
+            <div class="stat"><strong id="latency">–</strong><span>model latency, ms</span></div>
+            <div class="stat"><strong id="fps">–</strong><span id="fps-label">frames per second</span></div>
+          </div>
+        </section>
+        <section class="side">
+          <h2>Faces</h2>
+          <ul class="faces" id="faces"><li class="muted">No results yet.</li></ul>
+        </section>
+        <section class="side">
+          <h2>Settings</h2>
+          <label class="form-label" for="stride">Run the model on every Nth frame</label>
+          <select class="form-select" id="stride"><option>2</option><option>3</option><option>4</option></select>
+          <label class="form-label tw-mt-3" for="threshold">Unknown threshold: <b id="threshold-value"></b></label>
+          <input type="range" class="form-range" id="threshold" min="0.4" max="1.5" step="0.01">
+          <p class="muted small">Lower is stricter: more faces are labelled Unknown.</p>
+        </section>
+      </aside>
+    </div>
+
+    <section id="enrol-view" class="d-none">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <div class="side">
+            <h2>Enrol a person</h2>
+            <p class="muted">Add 5 to 10 photos with one face each. Vary the angle, expression and light.</p>
+            <label class="form-label" for="person">Name</label>
+            <input class="form-control" id="person" maxlength="60" autocomplete="off">
+            <label class="form-label tw-mt-3" for="person-files">Photos from disk</label>
+            <input class="form-control" type="file" id="person-files" accept="image/*" multiple>
+            <button class="btn btn-primary tw-mt-4 tw-w-full" id="enrol-run">Enrol person</button>
+          </div>
+        </div>
+        <div class="col-lg-7">
+          <div class="side">
+            <h2>Or take photos with the webcam</h2>
+            <div class="stage"><video id="enrol-video" autoplay muted playsinline></video></div>
+            <div class="tw-flex tw-flex-wrap tw-gap-2 tw-mt-3">
+              <button class="btn btn-outline-secondary" id="enrol-camera">Turn camera on</button>
+              <button class="btn btn-outline-secondary" id="capture" disabled>Take photo</button>
+              <button class="btn btn-link" id="clear-shots">Clear photos</button>
+            </div>
+            <div class="shots" id="shots"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery-view" class="d-none">
+      <h2 class="view-title">People in the gallery</h2>
+      <div class="row g-3" id="people"></div>
+    </section>
+  </main>
+
+  <script src="/static/vendor/jquery.min.js"></script>
+  <script src="/static/vendor/bootstrap.bundle.min.js"></script>
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
